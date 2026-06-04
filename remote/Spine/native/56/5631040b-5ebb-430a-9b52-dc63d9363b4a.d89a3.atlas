@@ -1,0 +1,104 @@
+
+45_plant.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+basket1
+  rotate: false
+  xy: 125, 27
+  size: 137, 99
+  orig: 140, 104
+  offset: 3, 3
+  index: -1
+basket2
+  rotate: false
+  xy: 393, 42
+  size: 125, 84
+  orig: 129, 89
+  offset: 3, 1
+  index: -1
+body1
+  rotate: false
+  xy: 264, 40
+  size: 127, 86
+  orig: 129, 86
+  offset: 1, 0
+  index: -1
+body2
+  rotate: true
+  xy: 520, 44
+  size: 82, 46
+  orig: 83, 48
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: false
+  xy: 125, 4
+  size: 52, 21
+  orig: 53, 23
+  offset: 0, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 179, 10
+  size: 51, 15
+  orig: 52, 17
+  offset: 0, 1
+  index: -1
+eye3
+  rotate: false
+  xy: 232, 12
+  size: 51, 13
+  orig: 53, 14
+  offset: 1, 0
+  index: -1
+eyebrow1
+  rotate: true
+  xy: 476, 20
+  size: 20, 12
+  orig: 22, 13
+  offset: 1, 1
+  index: -1
+eyebrow2
+  rotate: false
+  xy: 264, 28
+  size: 19, 10
+  orig: 21, 12
+  offset: 1, 1
+  index: -1
+leaf1
+  rotate: false
+  xy: 285, 2
+  size: 69, 36
+  orig: 69, 36
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: false
+  xy: 419, 2
+  size: 55, 38
+  orig: 55, 38
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: false
+  xy: 520, 2
+  size: 82, 40
+  orig: 84, 41
+  offset: 1, 0
+  index: -1
+leaf4
+  rotate: false
+  xy: 356, 2
+  size: 61, 36
+  orig: 61, 38
+  offset: 0, 1
+  index: -1
+pr
+  rotate: true
+  xy: 2, 2
+  size: 124, 121
+  orig: 126, 122
+  offset: 1, 0
+  index: -1

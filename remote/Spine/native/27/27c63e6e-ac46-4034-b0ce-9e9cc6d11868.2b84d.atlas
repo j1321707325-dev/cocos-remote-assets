@@ -1,0 +1,174 @@
+
+04_plant_hybrid.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1eye0
+  rotate: false
+  xy: 112, 13
+  size: 53, 28
+  orig: 53, 28
+  offset: 0, 0
+  index: -1
+1fire1
+  rotate: false
+  xy: 587, 170
+  size: 94, 83
+  orig: 94, 83
+  offset: 0, 0
+  index: -1
+1fire10
+  rotate: true
+  xy: 498, 161
+  size: 92, 87
+  orig: 92, 87
+  offset: 0, 0
+  index: -1
+1fire11
+  rotate: true
+  xy: 683, 172
+  size: 81, 91
+  orig: 81, 91
+  offset: 0, 0
+  index: -1
+1fire12
+  rotate: false
+  xy: 588, 80
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+1fire13
+  rotate: true
+  xy: 499, 68
+  size: 91, 87
+  orig: 91, 87
+  offset: 0, 0
+  index: -1
+1fire14
+  rotate: true
+  xy: 409, 159
+  size: 94, 87
+  orig: 94, 87
+  offset: 0, 0
+  index: -1
+1fire2
+  rotate: false
+  xy: 311, 59
+  size: 93, 94
+  orig: 93, 94
+  offset: 0, 0
+  index: -1
+1fire3
+  rotate: true
+  xy: 678, 93
+  size: 75, 102
+  orig: 75, 102
+  offset: 0, 0
+  index: -1
+1fire4
+  rotate: true
+  xy: 219, 155
+  size: 98, 93
+  orig: 98, 93
+  offset: 0, 0
+  index: -1
+1fire5
+  rotate: false
+  xy: 406, 61
+  size: 91, 96
+  orig: 91, 96
+  offset: 0, 0
+  index: -1
+1fire6
+  rotate: true
+  xy: 207, 52
+  size: 91, 102
+  orig: 91, 102
+  offset: 0, 0
+  index: -1
+1fire7
+  rotate: false
+  xy: 314, 159
+  size: 93, 94
+  orig: 93, 94
+  offset: 0, 0
+  index: -1
+1fire8
+  rotate: true
+  xy: 588, 3
+  size: 75, 103
+  orig: 75, 103
+  offset: 0, 0
+  index: -1
+1fire9
+  rotate: true
+  xy: 112, 43
+  size: 100, 93
+  orig: 100, 93
+  offset: 0, 0
+  index: -1
+body1
+  rotate: false
+  xy: 2, 125
+  size: 108, 128
+  orig: 108, 128
+  offset: 0, 0
+  index: -1
+body2
+  rotate: false
+  xy: 2, 3
+  size: 108, 120
+  orig: 108, 128
+  offset: 0, 0
+  index: -1
+body3
+  rotate: true
+  xy: 112, 145
+  size: 108, 105
+  orig: 108, 128
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 218, 4
+  size: 46, 23
+  orig: 46, 23
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 167, 16
+  size: 49, 25
+  orig: 49, 25
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: true
+  xy: 267, 25
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: false
+  xy: 112, 2
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+mouth3
+  rotate: true
+  xy: 267, 5
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+water1
+  rotate: true
+  xy: 243, 5
+  size: 45, 22
+  orig: 45, 22
+  offset: 0, 0
+  index: -1

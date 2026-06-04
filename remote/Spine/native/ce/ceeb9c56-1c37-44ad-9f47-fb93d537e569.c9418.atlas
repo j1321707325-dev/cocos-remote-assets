@@ -1,0 +1,83 @@
+
+38_plant.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 140, 2
+  size: 86, 174
+  orig: 86, 174
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 127, 90
+  size: 40, 20
+  orig: 40, 20
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 169, 98
+  size: 40, 12
+  orig: 40, 12
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 169, 90
+  size: 40, 6
+  orig: 40, 7
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: false
+  xy: 2, 84
+  size: 123, 170
+  orig: 123, 170
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 127, 112
+  size: 142, 139
+  orig: 142, 139
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: false
+  xy: 268, 142
+  size: 169, 112
+  orig: 169, 117
+  offset: 0, 5
+  index: -1
+leaf4
+  rotate: false
+  xy: 439, 159
+  size: 122, 95
+  orig: 122, 95
+  offset: 0, 0
+  index: -1
+leaf5
+  rotate: false
+  xy: 316, 47
+  size: 158, 93
+  orig: 158, 93
+  offset: 0, 0
+  index: -1
+leaf6
+  rotate: false
+  xy: 2, 4
+  size: 136, 78
+  orig: 137, 78
+  offset: 1, 0
+  index: -1
+leaf7
+  rotate: true
+  xy: 476, 46
+  size: 111, 93
+  orig: 112, 93
+  offset: 1, 0
+  index: -1

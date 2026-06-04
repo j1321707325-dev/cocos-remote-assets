@@ -1,0 +1,146 @@
+
+60_plant_hybrid.png
+size: 554,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1eyebrow1
+  rotate: false
+  xy: 429, 2
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+1eyebrow2
+  rotate: false
+  xy: 195, 3
+  size: 33, 21
+  orig: 33, 21
+  offset: 0, 0
+  index: -1
+1fa1
+  rotate: true
+  xy: 483, 33
+  size: 59, 28
+  orig: 59, 28
+  offset: 0, 0
+  index: -1
+1fa2
+  rotate: true
+  xy: 396, 6
+  size: 45, 31
+  orig: 45, 31
+  offset: 0, 0
+  index: -1
+1hair1
+  rotate: false
+  xy: 353, 89
+  size: 89, 51
+  orig: 89, 51
+  offset: 0, 0
+  index: -1
+1hair2
+  rotate: false
+  xy: 164, 26
+  size: 125, 114
+  orig: 125, 114
+  offset: 0, 0
+  index: -1
+1leaf1
+  rotate: false
+  xy: 444, 94
+  size: 88, 46
+  orig: 88, 46
+  offset: 0, 0
+  index: -1
+gunzi1
+  rotate: false
+  xy: 291, 6
+  size: 72, 45
+  orig: 72, 45
+  offset: 0, 0
+  index: -1
+gunzi2
+  rotate: true
+  xy: 429, 18
+  size: 69, 52
+  orig: 69, 52
+  offset: 0, 0
+  index: -1
+gunziyidong
+  rotate: true
+  xy: 353, 53
+  size: 34, 74
+  orig: 37, 76
+  offset: 1, 1
+  index: -1
+sheng
+  rotate: false
+  xy: 534, 90
+  size: 18, 50
+  orig: 18, 50
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 9
+  size: 131, 160
+  orig: 131, 160
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 291, 53
+  size: 60, 87
+  orig: 60, 87
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: true
+  xy: 513, 46
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1
+you
+  rotate: false
+  xy: 513, 40
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: false
+  xy: 230, 6
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+zhayan
+  rotate: true
+  xy: 365, 2
+  size: 49, 29
+  orig: 49, 29
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 483, 21
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+zuo
+  rotate: false
+  xy: 2, 2
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: false
+  xy: 164, 2
+  size: 29, 22
+  orig: 29, 22
+  offset: 0, 0
+  index: -1

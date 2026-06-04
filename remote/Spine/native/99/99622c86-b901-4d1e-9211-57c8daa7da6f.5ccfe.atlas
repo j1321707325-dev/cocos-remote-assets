@@ -1,0 +1,27 @@
+
+28FX_pr5.png
+size: 120,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 94, 53
+  size: 24, 25
+  orig: 26, 27
+  offset: 1, 1
+  index: -1
+2
+  rotate: false
+  xy: 94, 26
+  size: 21, 25
+  orig: 23, 27
+  offset: 1, 1
+  index: -1
+3
+  rotate: false
+  xy: 2, 2
+  size: 90, 76
+  orig: 92, 78
+  offset: 1, 1
+  index: -1

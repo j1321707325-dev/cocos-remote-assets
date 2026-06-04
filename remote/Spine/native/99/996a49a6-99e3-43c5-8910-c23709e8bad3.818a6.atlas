@@ -1,0 +1,104 @@
+
+24_plant.png
+size: 150,1008
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skin_1/body1
+  rotate: false
+  xy: 2, 623
+  size: 145, 199
+  orig: 147, 201
+  offset: 1, 1
+  index: -1
+skin_1/d1
+  rotate: false
+  xy: 68, 3
+  size: 65, 87
+  orig: 67, 89
+  offset: 1, 1
+  index: -1
+skin_1/eye1
+  rotate: true
+  xy: 98, 97
+  size: 93, 48
+  orig: 95, 50
+  offset: 1, 1
+  index: -1
+skin_1/t1
+  rotate: false
+  xy: 2, 339
+  size: 131, 82
+  orig: 133, 84
+  offset: 1, 1
+  index: -1
+skin_1/z1
+  rotate: true
+  xy: 131, 311
+  size: 26, 16
+  orig: 28, 18
+  offset: 1, 1
+  index: -1
+skin_2/z2
+  rotate: true
+  xy: 131, 311
+  size: 26, 16
+  orig: 28, 18
+  offset: 1, 1
+  index: -1
+skin_3/z3
+  rotate: true
+  xy: 131, 311
+  size: 26, 16
+  orig: 28, 18
+  offset: 1, 1
+  index: -1
+skin_2/body2
+  rotate: false
+  xy: 2, 423
+  size: 145, 198
+  orig: 147, 200
+  offset: 1, 1
+  index: -1
+skin_2/d2
+  rotate: false
+  xy: 2, 2
+  size: 64, 88
+  orig: 66, 90
+  offset: 1, 1
+  index: -1
+skin_2/eye2
+  rotate: false
+  xy: 2, 92
+  size: 93, 48
+  orig: 95, 50
+  offset: 1, 1
+  index: -1
+skin_2/t2
+  rotate: false
+  xy: 2, 266
+  size: 127, 71
+  orig: 130, 73
+  offset: 2, 1
+  index: -1
+skin_3/body3
+  rotate: false
+  xy: 2, 824
+  size: 146, 182
+  orig: 148, 185
+  offset: 1, 1
+  index: -1
+skin_3/eye3
+  rotate: false
+  xy: 2, 142
+  size: 94, 48
+  orig: 96, 50
+  offset: 1, 1
+  index: -1
+skin_3/t3
+  rotate: false
+  xy: 2, 192
+  size: 126, 72
+  orig: 128, 74
+  offset: 1, 1
+  index: -1

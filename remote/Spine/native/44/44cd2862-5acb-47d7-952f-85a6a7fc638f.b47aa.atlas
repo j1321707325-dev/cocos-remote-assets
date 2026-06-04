@@ -1,0 +1,55 @@
+
+45_plant.png
+size: 203,261
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 84
+  size: 120, 175
+  orig: 120, 175
+  offset: 0, 0
+  index: -1
+eye
+  rotate: true
+  xy: 155, 29
+  size: 66, 29
+  orig: 66, 29
+  offset: 0, 0
+  index: -1
+moh
+  rotate: true
+  xy: 102, 3
+  size: 79, 51
+  orig: 80, 52
+  offset: 0, 0
+  index: -1
+s1
+  rotate: true
+  xy: 2, 16
+  size: 66, 98
+  orig: 66, 98
+  offset: 0, 0
+  index: -1
+s2
+  rotate: false
+  xy: 124, 177
+  size: 77, 82
+  orig: 77, 82
+  offset: 0, 0
+  index: -1
+tt
+  rotate: false
+  xy: 124, 97
+  size: 71, 78
+  orig: 71, 78
+  offset: 0, 0
+  index: -1
+z
+  rotate: false
+  xy: 2, 2
+  size: 25, 12
+  orig: 25, 12
+  offset: 0, 0
+  index: -1

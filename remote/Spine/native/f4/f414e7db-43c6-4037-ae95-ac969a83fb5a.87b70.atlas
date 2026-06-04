@@ -1,0 +1,69 @@
+
+28FX_pr9.png
+size: 177,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+9car1
+  rotate: true
+  xy: 118, 26
+  size: 25, 17
+  orig: 27, 19
+  offset: 1, 1
+  index: -1
+9s1
+  rotate: false
+  xy: 80, 2
+  size: 95, 16
+  orig: 97, 18
+  offset: 1, 1
+  index: -1
+9s2
+  rotate: false
+  xy: 65, 113
+  size: 109, 21
+  orig: 111, 23
+  offset: 1, 1
+  index: -1
+9s3
+  rotate: false
+  xy: 65, 90
+  size: 101, 21
+  orig: 103, 23
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 2, 55
+  size: 61, 79
+  orig: 63, 81
+  offset: 1, 1
+  index: -1
+body1
+  rotate: false
+  xy: 65, 57
+  size: 61, 31
+  orig: 63, 33
+  offset: 1, 1
+  index: -1
+l1
+  rotate: false
+  xy: 128, 53
+  size: 36, 35
+  orig: 38, 37
+  offset: 1, 1
+  index: -1
+l2
+  rotate: false
+  xy: 80, 20
+  size: 36, 35
+  orig: 38, 37
+  offset: 1, 1
+  index: -1
+lb
+  rotate: true
+  xy: 2, 5
+  size: 48, 76
+  orig: 50, 78
+  offset: 1, 1
+  index: -1

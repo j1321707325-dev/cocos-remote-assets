@@ -1,0 +1,167 @@
+
+03_plant.png
+size: 237,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eye1
+  rotate: true
+  xy: 73, 4
+  size: 10, 11
+  orig: 12, 13
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 217, 25
+  size: 15, 15
+  orig: 17, 17
+  offset: 1, 1
+  index: -1
+eye3
+  rotate: false
+  xy: 227, 103
+  size: 8, 9
+  orig: 10, 11
+  offset: 1, 1
+  index: -1
+eye4
+  rotate: true
+  xy: 59, 3
+  size: 11, 12
+  orig: 13, 14
+  offset: 1, 1
+  index: -1
+eyed1
+  rotate: true
+  xy: 164, 2
+  size: 21, 25
+  orig: 23, 27
+  offset: 1, 1
+  index: -1
+eyed2
+  rotate: false
+  xy: 2, 11
+  size: 34, 31
+  orig: 36, 33
+  offset: 1, 1
+  index: -1
+eyed4
+  rotate: true
+  xy: 212, 114
+  size: 25, 23
+  orig: 27, 25
+  offset: 1, 1
+  index: -1
+eyes3
+  rotate: false
+  xy: 219, 4
+  size: 16, 19
+  orig: 18, 21
+  offset: 1, 1
+  index: -1
+f1
+  rotate: false
+  xy: 2, 44
+  size: 100, 95
+  orig: 102, 97
+  offset: 1, 1
+  index: -1
+f2
+  rotate: true
+  xy: 104, 67
+  size: 72, 70
+  orig: 74, 73
+  offset: 1, 1
+  index: -1
+h1
+  rotate: false
+  xy: 101, 4
+  size: 18, 17
+  orig: 22, 20
+  offset: 2, 1
+  index: -1
+h2
+  rotate: true
+  xy: 65, 16
+  size: 26, 19
+  orig: 29, 21
+  offset: 2, 1
+  index: -1
+j1
+  rotate: true
+  xy: 104, 23
+  size: 42, 58
+  orig: 42, 58
+  offset: 0, 0
+  index: -1
+j2
+  rotate: true
+  xy: 164, 25
+  size: 40, 51
+  orig: 40, 52
+  offset: 0, 1
+  index: -1
+m1
+  rotate: true
+  xy: 191, 3
+  size: 20, 26
+  orig: 22, 28
+  offset: 1, 1
+  index: -1
+m2
+  rotate: false
+  xy: 176, 67
+  size: 36, 19
+  orig: 38, 21
+  offset: 1, 1
+  index: -1
+m3
+  rotate: true
+  xy: 38, 3
+  size: 14, 19
+  orig: 16, 21
+  offset: 1, 1
+  index: -1
+m4
+  rotate: true
+  xy: 86, 16
+  size: 26, 13
+  orig: 28, 15
+  offset: 1, 1
+  index: -1
+sq
+  rotate: true
+  xy: 217, 42
+  size: 19, 17
+  orig: 22, 19
+  offset: 2, 1
+  index: -1
+y1
+  rotate: true
+  xy: 176, 88
+  size: 51, 34
+  orig: 51, 34
+  offset: 0, 0
+  index: -1
+y2
+  rotate: false
+  xy: 38, 19
+  size: 25, 23
+  orig: 27, 26
+  offset: 1, 2
+  index: -1
+z1
+  rotate: true
+  xy: 217, 63
+  size: 23, 18
+  orig: 25, 20
+  offset: 1, 1
+  index: -1
+z2
+  rotate: true
+  xy: 212, 88
+  size: 24, 13
+  orig: 26, 15
+  offset: 1, 1
+  index: -1

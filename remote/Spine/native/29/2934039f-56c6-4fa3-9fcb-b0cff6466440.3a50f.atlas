@@ -1,0 +1,48 @@
+
+28FX_pr3.png
+size: 189,230
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3pens1
+  rotate: true
+  xy: 119, 124
+  size: 27, 31
+  orig: 29, 33
+  offset: 1, 1
+  index: -1
+3pens2
+  rotate: true
+  xy: 119, 153
+  size: 75, 67
+  orig: 77, 69
+  offset: 1, 1
+  index: -1
+3pens3
+  rotate: true
+  xy: 2, 2
+  size: 113, 109
+  orig: 117, 111
+  offset: 1, 1
+  index: -1
+3pens4
+  rotate: false
+  xy: 2, 117
+  size: 115, 111
+  orig: 117, 113
+  offset: 1, 1
+  index: -1
+an
+  rotate: true
+  xy: 152, 131
+  size: 20, 25
+  orig: 22, 27
+  offset: 1, 1
+  index: -1
+qc
+  rotate: false
+  xy: 113, 3
+  size: 74, 112
+  orig: 76, 114
+  offset: 1, 1
+  index: -1

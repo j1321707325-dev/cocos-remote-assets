@@ -1,0 +1,83 @@
+
+40_plant.png
+size: 158,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2leye1
+  rotate: false
+  xy: 130, 37
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+2leye3
+  rotate: false
+  xy: 130, 114
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+2reye1
+  rotate: false
+  xy: 130, 18
+  size: 21, 17
+  orig: 21, 17
+  offset: 0, 0
+  index: -1
+2reye3
+  rotate: true
+  xy: 129, 90
+  size: 22, 26
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+2shenti0
+  rotate: true
+  xy: 2, 55
+  size: 85, 82
+  orig: 85, 82
+  offset: 0, 0
+  index: -1
+2toufa0
+  rotate: false
+  xy: 86, 58
+  size: 58, 30
+  orig: 58, 30
+  offset: 0, 0
+  index: -1
+2youshou
+  rotate: true
+  xy: 74, 8
+  size: 45, 54
+  orig: 45, 54
+  offset: 0, 0
+  index: -1
+2zhui
+  rotate: false
+  xy: 130, 4
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+2zuoshou
+  rotate: false
+  xy: 86, 90
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+quanfeng
+  rotate: true
+  xy: 2, 2
+  size: 51, 70
+  orig: 51, 71
+  offset: 0, 0
+  index: -1
+quanfeng1
+  rotate: true
+  xy: 2, 2
+  size: 51, 70
+  orig: 51, 71
+  offset: 0, 0
+  index: -1

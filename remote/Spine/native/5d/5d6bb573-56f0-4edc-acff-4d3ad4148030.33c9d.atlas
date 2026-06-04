@@ -1,0 +1,126 @@
+
+zombieNew.png
+size: 256,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1arm1
+  rotate: false
+  xy: 1899, 774
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: false
+  xy: 1913, 778
+  size: 11, 24
+  orig: 11, 24
+  offset: 0, 0
+  index: -1
+1arm3
+  rotate: true
+  xy: 1808, 771
+  size: 9, 21
+  orig: 9, 21
+  offset: 0, 0
+  index: -1
+1arm4
+  rotate: false
+  xy: 1886, 771
+  size: 11, 22
+  orig: 12, 22
+  offset: 0, 0
+  index: -1
+1body
+  rotate: true
+  xy: 1761, 779
+  size: 52, 45
+  orig: 52, 45
+  offset: 0, 0
+  index: -1
+1eye1
+  rotate: false
+  xy: 1939, 780
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+1eye2
+  rotate: false
+  xy: 1916, 813
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+1foot1
+  rotate: false
+  xy: 1926, 794
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+1foot2
+  rotate: true
+  xy: 1872, 772
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+1hair
+  rotate: true
+  xy: 1903, 804
+  size: 27, 11
+  orig: 28, 11
+  offset: 0, 0
+  index: -1
+1head
+  rotate: true
+  xy: 1808, 782
+  size: 49, 46
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: false
+  xy: 1856, 772
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+1leg2
+  rotate: true
+  xy: 1926, 779
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+1leg3
+  rotate: true
+  xy: 1856, 789
+  size: 42, 20
+  orig: 42, 20
+  offset: 0, 0
+  index: -1
+1leg4
+  rotate: false
+  xy: 1936, 814
+  size: 11, 17
+  orig: 11, 17
+  offset: 0, 0
+  index: -1
+1leg5
+  rotate: true
+  xy: 1945, 801
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+1mouth
+  rotate: true
+  xy: 1878, 795
+  size: 36, 23
+  orig: 36, 23
+  offset: 0, 0
+  index: -1
+

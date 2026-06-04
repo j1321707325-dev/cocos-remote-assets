@@ -1,0 +1,104 @@
+
+40FX.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+40FX1
+  rotate: false
+  xy: 44, 45
+  size: 55, 34
+  orig: 55, 34
+  offset: 0, 0
+  index: -1
+40FX10
+  rotate: false
+  xy: 57, 14
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+40FX14
+  rotate: false
+  xy: 57, 14
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+40FX11
+  rotate: false
+  xy: 44, 32
+  size: 9, 11
+  orig: 9, 11
+  offset: 0, 0
+  index: -1
+40FX12
+  rotate: false
+  xy: 125, 27
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+40FX13
+  rotate: false
+  xy: 55, 32
+  size: 9, 11
+  orig: 9, 11
+  offset: 0, 0
+  index: -1
+40FX2
+  rotate: true
+  xy: 74, 6
+  size: 37, 49
+  orig: 37, 49
+  offset: 0, 0
+  index: -1
+40FX3
+  rotate: true
+  xy: 101, 45
+  size: 41, 38
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+40FX4
+  rotate: true
+  xy: 2, 32
+  size: 47, 40
+  orig: 47, 40
+  offset: 0, 0
+  index: -1
+40FX5
+  rotate: false
+  xy: 95, 88
+  size: 46, 38
+  orig: 46, 38
+  offset: 0, 0
+  index: -1
+40FX6
+  rotate: false
+  xy: 37, 12
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+40FX7
+  rotate: true
+  xy: 2, 81
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+40FX8
+  rotate: true
+  xy: 46, 88
+  size: 38, 47
+  orig: 38, 47
+  offset: 0, 0
+  index: -1
+40FX9
+  rotate: false
+  xy: 2, 2
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1

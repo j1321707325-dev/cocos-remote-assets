@@ -1,0 +1,119 @@
+
+zjplant.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1eye2
+  rotate: false
+  xy: 1140, 1815
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+1eye4
+  rotate: false
+  xy: 1140, 1789
+  size: 16, 24
+  orig: 16, 24
+  offset: 0, 0
+  index: -1
+1eye5
+  rotate: false
+  xy: 1174, 1799
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+1eye7
+  rotate: false
+  xy: 1183, 1829
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: true
+  xy: 973, 1790
+  size: 119, 88
+  orig: 119, 90
+  offset: 0, 2
+  index: -1
+1mouth1
+  rotate: false
+  xy: 1151, 1876
+  size: 25, 33
+  orig: 28, 33
+  offset: 3, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 1178, 1895
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: true
+  xy: 1158, 1792
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+eye4
+  rotate: true
+  xy: 1169, 1829
+  size: 15, 12
+  orig: 16, 13
+  offset: 1, 1
+  index: -1
+head2
+  rotate: true
+  xy: 1063, 1844
+  size: 65, 61
+  orig: 67, 61
+  offset: 1, 0
+  index: -1
+leaf1
+  rotate: true
+  xy: 1160, 1846
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: false
+  xy: 1126, 1846
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: true
+  xy: 1063, 1792
+  size: 50, 28
+  orig: 50, 28
+  offset: 0, 0
+  index: -1
+leaf4
+  rotate: false
+  xy: 1126, 1866
+  size: 23, 43
+  orig: 23, 45
+  offset: 0, 0
+  index: -1
+leaf5
+  rotate: true
+  xy: 1093, 1795
+  size: 47, 45
+  orig: 47, 45
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: true
+  xy: 1169, 1816
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,20 @@
+
+16FX_mouth.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1fx
+  rotate: true
+  xy: 2, 2
+  size: 114, 76
+  orig: 125, 87
+  offset: 5, 5
+  index: -1
+2fx
+  rotate: true
+  xy: 80, 19
+  size: 97, 47
+  orig: 107, 56
+  offset: 5, 4
+  index: -1

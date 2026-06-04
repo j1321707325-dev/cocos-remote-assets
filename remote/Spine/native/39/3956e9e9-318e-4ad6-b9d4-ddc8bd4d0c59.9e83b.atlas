@@ -1,0 +1,217 @@
+
+zjplant.png
+size: 512,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1eye1
+  rotate: true
+  xy: 1855, 974
+  size: 33, 16
+  orig: 33, 16
+  offset: 0, 0
+  index: -1
+1eye2
+  rotate: true
+  xy: 1873, 975
+  size: 32, 12
+  orig: 32, 16
+  offset: 0, 1
+  index: -1
+1eye3
+  rotate: false
+  xy: 1657, 948
+  size: 30, 5
+  orig: 30, 12
+  offset: 0, 4
+  index: -1
+1head
+  rotate: false
+  xy: 1657, 955
+  size: 70, 52
+  orig: 70, 52
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: false
+  xy: 1848, 947
+  size: 29, 25
+  orig: 29, 25
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 1834, 974
+  size: 33, 19
+  orig: 33, 19
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: true
+  xy: 1729, 956
+  size: 51, 30
+  orig: 51, 30
+  offset: 0, 0
+  index: -1
+leaf4
+  rotate: false
+  xy: 1808, 964
+  size: 24, 43
+  orig: 24, 46
+  offset: 0, 1
+  index: -1
+leaf5
+  rotate: true
+  xy: 1761, 958
+  size: 49, 45
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+petals1
+  rotate: false
+  xy: 1916, 988
+  size: 16, 19
+  orig: 16, 39
+  offset: 0, 0
+  index: -1
+petals10
+  rotate: false
+  xy: 1960, 970
+  size: 11, 17
+  orig: 11, 17
+  offset: 0, 0
+  index: -1
+petals11
+  rotate: true
+  xy: 1829, 947
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+petals12
+  rotate: false
+  xy: 1918, 947
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+petals13
+  rotate: true
+  xy: 1897, 962
+  size: 21, 13
+  orig: 21, 13
+  offset: 0, 0
+  index: -1
+petals14
+  rotate: true
+  xy: 1949, 989
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+petals15
+  rotate: true
+  xy: 1957, 947
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+petals16
+  rotate: false
+  xy: 1808, 947
+  size: 19, 15
+  orig: 19, 15
+  offset: 0, 0
+  index: -1
+petals17
+  rotate: false
+  xy: 1973, 977
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+petals18
+  rotate: false
+  xy: 1961, 992
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+petals19
+  rotate: false
+  xy: 1970, 953
+  size: 11, 15
+  orig: 11, 15
+  offset: 0, 0
+  index: -1
+petals2
+  rotate: true
+  xy: 1879, 951
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+petals20
+  rotate: false
+  xy: 1930, 967
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+petals21
+  rotate: false
+  xy: 1934, 988
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+petals3
+  rotate: true
+  xy: 1887, 985
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+petals4
+  rotate: true
+  xy: 1912, 964
+  size: 20, 16
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+petals5
+  rotate: false
+  xy: 1937, 947
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+petals6
+  rotate: true
+  xy: 1897, 947
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+petals7
+  rotate: false
+  xy: 1946, 967
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+petals8
+  rotate: false
+  xy: 1902, 986
+  size: 12, 21
+  orig: 12, 21
+  offset: 0, 0
+  index: -1
+petals9
+  rotate: true
+  xy: 1761, 947
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+

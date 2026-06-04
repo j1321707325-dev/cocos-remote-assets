@@ -1,0 +1,112 @@
+
+zjplant.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1pi1
+  rotate: false
+  xy: 1167, 1593
+  size: 96, 65
+  orig: 96, 65
+  offset: 0, 0
+  index: -1
+1pi2
+  rotate: false
+  xy: 1361, 1597
+  size: 101, 61
+  orig: 101, 61
+  offset: 0, 0
+  index: -1
+1pi3
+  rotate: false
+  xy: 1265, 1596
+  size: 94, 62
+  orig: 94, 62
+  offset: 0, 0
+  index: -1
+1pi4
+  rotate: false
+  xy: 1167, 1550
+  size: 77, 41
+  orig: 77, 41
+  offset: 0, 0
+  index: -1
+2pi1
+  rotate: true
+  xy: 1069, 1540
+  size: 27, 53
+  orig: 27, 53
+  offset: 0, 0
+  index: -1
+2pi2
+  rotate: false
+  xy: 1361, 1555
+  size: 99, 40
+  orig: 100, 40
+  offset: 1, 0
+  index: -1
+2pi3
+  rotate: false
+  xy: 1323, 1550
+  size: 31, 44
+  orig: 31, 44
+  offset: 0, 0
+  index: -1
+2pi4
+  rotate: true
+  xy: 1464, 1535
+  size: 123, 51
+  orig: 123, 51
+  offset: 0, 0
+  index: -1
+GUAN
+  rotate: false
+  xy: 1265, 1546
+  size: 56, 48
+  orig: 56, 48
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 1069, 1569
+  size: 89, 96
+  orig: 89, 96
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 1356, 1590
+  size: 3, 4
+  orig: 3, 4
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 1356, 1585
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 1157, 1535
+  size: 29, 13
+  orig: 29, 13
+  offset: 0, 0
+  index: -1
+eyebrow
+  rotate: true
+  xy: 1246, 1555
+  size: 36, 15
+  orig: 36, 15
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 1124, 1548
+  size: 31, 19
+  orig: 31, 19
+  offset: 0, 0
+  index: -1
+

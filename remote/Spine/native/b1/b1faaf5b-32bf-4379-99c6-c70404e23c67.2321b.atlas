@@ -1,0 +1,188 @@
+
+B06_zombie2.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10pr
+  rotate: true
+  xy: 2, 53
+  size: 73, 68
+  orig: 74, 70
+  offset: 1, 1
+  index: -1
+shenti
+  rotate: true
+  xy: 124, 64
+  size: 62, 59
+  orig: 62, 59
+  offset: 0, 0
+  index: -1
+shetou
+  rotate: false
+  xy: 175, 6
+  size: 19, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+tou1
+  rotate: false
+  xy: 72, 61
+  size: 50, 65
+  orig: 50, 65
+  offset: 0, 0
+  index: -1
+toufa
+  rotate: true
+  xy: 144, 11
+  size: 51, 29
+  orig: 51, 29
+  offset: 0, 0
+  index: -1
+xiaba
+  rotate: false
+  xy: 213, 65
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+youdabi1
+  rotate: false
+  xy: 225, 25
+  size: 23, 38
+  orig: 23, 38
+  offset: 0, 0
+  index: -1
+youdabi2
+  rotate: false
+  xy: 106, 7
+  size: 36, 52
+  orig: 40, 53
+  offset: 0, 1
+  index: -1
+youdatui
+  rotate: false
+  xy: 198, 2
+  size: 39, 17
+  orig: 39, 17
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 70, 8
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+youshou1
+  rotate: false
+  xy: 309, 92
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+youshou2
+  rotate: false
+  xy: 265, 14
+  size: 30, 35
+  orig: 30, 35
+  offset: 0, 0
+  index: -1
+youxiaobi1
+  rotate: false
+  xy: 244, 89
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+youxiaobi2
+  rotate: true
+  xy: 185, 84
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+youxiaotui
+  rotate: false
+  xy: 198, 21
+  size: 25, 41
+  orig: 25, 41
+  offset: 0, 0
+  index: -1
+youyi1
+  rotate: true
+  xy: 185, 64
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+zuodabi1
+  rotate: false
+  xy: 219, 88
+  size: 23, 38
+  orig: 23, 38
+  offset: 0, 0
+  index: -1
+zuodabi2
+  rotate: false
+  xy: 297, 19
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: true
+  xy: 175, 19
+  size: 43, 21
+  orig: 43, 21
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 2, 3
+  size: 48, 34
+  orig: 48, 34
+  offset: 0, 0
+  index: -1
+zuoshou1
+  rotate: false
+  xy: 275, 91
+  size: 32, 35
+  orig: 32, 35
+  offset: 0, 0
+  index: -1
+zuoshou2
+  rotate: false
+  xy: 250, 51
+  size: 28, 36
+  orig: 28, 36
+  offset: 0, 0
+  index: -1
+zuoxiaobi1
+  rotate: false
+  xy: 280, 54
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+zuoxiaobi2
+  rotate: true
+  xy: 310, 58
+  size: 32, 31
+  orig: 32, 31
+  offset: 0, 0
+  index: -1
+zuoxiaotui
+  rotate: false
+  xy: 38, 5
+  size: 30, 46
+  orig: 30, 46
+  offset: 0, 0
+  index: -1
+zuoyi1
+  rotate: true
+  xy: 239, 2
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1

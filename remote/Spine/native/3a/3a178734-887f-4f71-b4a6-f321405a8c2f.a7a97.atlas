@@ -1,0 +1,48 @@
+
+09_plant.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 109, 21
+  size: 66, 52
+  orig: 66, 52
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 177, 27
+  size: 15, 14
+  orig: 17, 16
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 177, 12
+  size: 15, 13
+  orig: 17, 15
+  offset: 1, 1
+  index: -1
+eye3
+  rotate: false
+  xy: 193, 29
+  size: 15, 13
+  orig: 17, 15
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 105, 71
+  orig: 107, 73
+  offset: 1, 1
+  index: -1
+mouth1
+  rotate: false
+  xy: 177, 44
+  size: 16, 29
+  orig: 18, 31
+  offset: 1, 1
+  index: -1

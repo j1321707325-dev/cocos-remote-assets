@@ -1,0 +1,181 @@
+
+44_plant.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2eye1
+  rotate: false
+  xy: 2, 186
+  size: 47, 27
+  orig: 47, 27
+  offset: 0, 0
+  index: -1
+2eye2
+  rotate: false
+  xy: 51, 183
+  size: 47, 27
+  orig: 47, 27
+  offset: 0, 0
+  index: -1
+2eyebrow
+  rotate: false
+  xy: 2, 245
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1
+2eyebrow1
+  rotate: false
+  xy: 34, 241
+  size: 14, 11
+  orig: 14, 11
+  offset: 0, 0
+  index: -1
+2hair1
+  rotate: true
+  xy: 208, 189
+  size: 33, 44
+  orig: 33, 44
+  offset: 0, 0
+  index: -1
+2head
+  rotate: false
+  xy: 159, 11
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+2leaf1
+  rotate: false
+  xy: 51, 212
+  size: 51, 24
+  orig: 51, 24
+  offset: 0, 0
+  index: -1
+2leaf2
+  rotate: false
+  xy: 131, 231
+  size: 36, 21
+  orig: 36, 22
+  offset: 0, 1
+  index: -1
+2leaf3
+  rotate: false
+  xy: 2, 215
+  size: 47, 23
+  orig: 47, 23
+  offset: 0, 0
+  index: -1
+2leg1
+  rotate: true
+  xy: 2, 144
+  size: 37, 96
+  orig: 37, 96
+  offset: 0, 0
+  index: -1
+2leg2
+  rotate: true
+  xy: 2, 79
+  size: 63, 66
+  orig: 64, 66
+  offset: 0, 0
+  index: -1
+2pr
+  rotate: false
+  xy: 66, 238
+  size: 37, 14
+  orig: 37, 14
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 100, 176
+  size: 47, 27
+  orig: 47, 27
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 149, 174
+  size: 48, 28
+  orig: 48, 28
+  offset: 0, 0
+  index: -1
+eyebrow
+  rotate: false
+  xy: 18, 244
+  size: 14, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+eyebrow1
+  rotate: false
+  xy: 50, 240
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 70, 16
+  size: 87, 75
+  orig: 87, 75
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 145, 93
+  size: 69, 55
+  orig: 69, 56
+  offset: 0, 1
+  index: -1
+leaf1
+  rotate: false
+  xy: 104, 205
+  size: 52, 24
+  orig: 52, 24
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: false
+  xy: 169, 230
+  size: 37, 22
+  orig: 37, 23
+  offset: 0, 1
+  index: -1
+leaf3
+  rotate: false
+  xy: 158, 204
+  size: 48, 24
+  orig: 48, 24
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: true
+  xy: 100, 134
+  size: 40, 43
+  orig: 40, 43
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: true
+  xy: 199, 150
+  size: 37, 49
+  orig: 37, 49
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: false
+  xy: 208, 224
+  size: 31, 28
+  orig: 31, 28
+  offset: 0, 0
+  index: -1
+pr
+  rotate: true
+  xy: 105, 235
+  size: 17, 24
+  orig: 17, 24
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,160 @@
+
+24_plant_hybrid.png
+size: 402,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1body1
+  rotate: false
+  xy: 2, 115
+  size: 109, 150
+  orig: 109, 150
+  offset: 0, 0
+  index: -1
+1eye1
+  rotate: false
+  xy: 242, 49
+  size: 46, 23
+  orig: 46, 23
+  offset: 0, 0
+  index: -1
+1hat1
+  rotate: false
+  xy: 2, 47
+  size: 98, 66
+  orig: 98, 66
+  offset: 0, 0
+  index: -1
+1ice1
+  rotate: false
+  xy: 2, 2
+  size: 36, 43
+  orig: 36, 43
+  offset: 0, 0
+  index: -1
+1ice2
+  rotate: false
+  xy: 279, 13
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+1ice3
+  rotate: true
+  xy: 157, 21
+  size: 36, 44
+  orig: 36, 44
+  offset: 0, 0
+  index: -1
+1ice4
+  rotate: false
+  xy: 203, 28
+  size: 37, 44
+  orig: 37, 44
+  offset: 0, 0
+  index: -1
+1ice5
+  rotate: true
+  xy: 242, 20
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+1mouth1
+  rotate: true
+  xy: 312, 83
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+1mouth2
+  rotate: false
+  xy: 312, 110
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+1pr1
+  rotate: true
+  xy: 224, 74
+  size: 62, 86
+  orig: 62, 86
+  offset: 0, 0
+  index: -1
+2body1
+  rotate: false
+  xy: 113, 123
+  size: 109, 142
+  orig: 109, 150
+  offset: 0, 0
+  index: -1
+2eye1
+  rotate: false
+  xy: 91, 2
+  size: 49, 25
+  orig: 49, 25
+  offset: 0, 0
+  index: -1
+2hat1
+  rotate: true
+  xy: 334, 167
+  size: 98, 66
+  orig: 98, 66
+  offset: 0, 0
+  index: -1
+2mouth1
+  rotate: true
+  xy: 102, 100
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+2pr1
+  rotate: true
+  xy: 113, 59
+  size: 62, 86
+  orig: 62, 86
+  offset: 0, 0
+  index: -1
+3body1
+  rotate: false
+  xy: 224, 138
+  size: 108, 127
+  orig: 108, 150
+  offset: 0, 0
+  index: -1
+3eye1
+  rotate: false
+  xy: 40, 8
+  size: 49, 37
+  orig: 49, 37
+  offset: 0, 0
+  index: -1
+3hat1
+  rotate: false
+  xy: 312, 3
+  size: 84, 75
+  orig: 86, 75
+  offset: 2, 0
+  index: -1
+3mouth1
+  rotate: false
+  xy: 201, 107
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+3pr1
+  rotate: false
+  xy: 334, 80
+  size: 62, 85
+  orig: 62, 85
+  offset: 0, 0
+  index: -1
+eye0
+  rotate: false
+  xy: 102, 29
+  size: 53, 28
+  orig: 53, 28
+  offset: 0, 0
+  index: -1

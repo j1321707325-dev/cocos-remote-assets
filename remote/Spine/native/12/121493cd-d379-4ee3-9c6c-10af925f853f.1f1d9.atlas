@@ -1,0 +1,62 @@
+
+28FX_pr2.png
+size: 395,79
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2feitu1
+  rotate: false
+  xy: 359, 2
+  size: 31, 38
+  orig: 33, 40
+  offset: 1, 1
+  index: -1
+2feitu2
+  rotate: false
+  xy: 370, 42
+  size: 23, 35
+  orig: 25, 37
+  offset: 1, 1
+  index: -1
+2feitu3
+  rotate: true
+  xy: 155, 39
+  size: 38, 102
+  orig: 40, 104
+  offset: 1, 1
+  index: -1
+2feitu4
+  rotate: true
+  xy: 155, 3
+  size: 34, 110
+  orig: 36, 112
+  offset: 1, 1
+  index: -1
+2feitu5
+  rotate: true
+  xy: 259, 43
+  size: 34, 109
+  orig: 36, 111
+  offset: 1, 1
+  index: -1
+2feitu6
+  rotate: true
+  xy: 267, 7
+  size: 34, 90
+  orig: 36, 92
+  offset: 1, 1
+  index: -1
+zz
+  rotate: true
+  xy: 2, 2
+  size: 75, 81
+  orig: 75, 81
+  offset: 0, 0
+  index: -1
+zz1
+  rotate: false
+  xy: 85, 6
+  size: 68, 71
+  orig: 70, 73
+  offset: 1, 1
+  index: -1

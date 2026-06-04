@@ -1,0 +1,272 @@
+
+Zombie_bungi.png
+size: 1105,195
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6body1
+  rotate: false
+  xy: 533, 45
+  size: 173, 148
+  orig: 180, 156
+  offset: 4, 4
+  index: -1
+6head1
+  rotate: false
+  xy: 354, 45
+  size: 177, 148
+  orig: 183, 155
+  offset: 3, 2
+  index: -1
+6yan1
+  rotate: false
+  xy: 577, 2
+  size: 61, 41
+  orig: 64, 43
+  offset: 1, 1
+  index: -1
+6yan10
+  rotate: false
+  xy: 1013, 160
+  size: 32, 33
+  orig: 34, 35
+  offset: 1, 1
+  index: -1
+6yan11
+  rotate: false
+  xy: 1047, 161
+  size: 29, 32
+  orig: 32, 34
+  offset: 2, 1
+  index: -1
+6yan12
+  rotate: false
+  xy: 1048, 92
+  size: 29, 29
+  orig: 31, 31
+  offset: 1, 1
+  index: -1
+6yan13
+  rotate: false
+  xy: 1076, 131
+  size: 26, 28
+  orig: 28, 30
+  offset: 1, 1
+  index: -1
+6yan14
+  rotate: false
+  xy: 1078, 166
+  size: 25, 27
+  orig: 28, 30
+  offset: 2, 1
+  index: -1
+6yan15
+  rotate: true
+  xy: 346, 2
+  size: 23, 27
+  orig: 25, 30
+  offset: 1, 1
+  index: -1
+6yan16
+  rotate: false
+  xy: 1073, 65
+  size: 22, 25
+  orig: 24, 28
+  offset: 1, 1
+  index: -1
+6yan17
+  rotate: true
+  xy: 1048, 70
+  size: 20, 23
+  orig: 23, 27
+  offset: 1, 2
+  index: -1
+6yan18
+  rotate: false
+  xy: 1073, 40
+  size: 18, 23
+  orig: 21, 27
+  offset: 2, 2
+  index: -1
+6yan2
+  rotate: false
+  xy: 871, 65
+  size: 65, 42
+  orig: 67, 45
+  offset: 1, 2
+  index: -1
+6yan3
+  rotate: false
+  xy: 938, 65
+  size: 54, 42
+  orig: 57, 44
+  offset: 1, 1
+  index: -1
+6yan4
+  rotate: false
+  xy: 994, 70
+  size: 52, 43
+  orig: 56, 46
+  offset: 2, 2
+  index: -1
+6yan5
+  rotate: true
+  xy: 640, 5
+  size: 38, 42
+  orig: 41, 44
+  offset: 1, 1
+  index: -1
+6yan6
+  rotate: false
+  xy: 684, 3
+  size: 38, 40
+  orig: 41, 42
+  offset: 2, 1
+  index: -1
+6yan7
+  rotate: false
+  xy: 780, 5
+  size: 37, 38
+  orig: 40, 40
+  offset: 2, 1
+  index: -1
+6yan8
+  rotate: false
+  xy: 1001, 31
+  size: 35, 37
+  orig: 38, 39
+  offset: 2, 1
+  index: -1
+6yan9
+  rotate: false
+  xy: 1038, 32
+  size: 33, 36
+  orig: 36, 38
+  offset: 2, 1
+  index: -1
+arm1
+  rotate: true
+  xy: 724, 16
+  size: 27, 54
+  orig: 29, 56
+  offset: 1, 1
+  index: -1
+arm2
+  rotate: true
+  xy: 254, 4
+  size: 21, 47
+  orig: 23, 50
+  offset: 1, 2
+  index: -1
+body2
+  rotate: true
+  xy: 2, 7
+  size: 186, 185
+  orig: 188, 187
+  offset: 1, 1
+  index: -1
+daizi1
+  rotate: true
+  xy: 481, 6
+  size: 37, 94
+  orig: 39, 96
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: true
+  xy: 796, 62
+  size: 131, 73
+  orig: 133, 75
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: true
+  xy: 708, 45
+  size: 148, 86
+  orig: 150, 88
+  offset: 1, 1
+  index: -1
+hand1
+  rotate: false
+  xy: 1013, 123
+  size: 30, 35
+  orig: 32, 37
+  offset: 1, 1
+  index: -1
+hand2
+  rotate: false
+  xy: 1045, 123
+  size: 29, 35
+  orig: 31, 37
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 189, 27
+  size: 163, 166
+  orig: 165, 168
+  offset: 1, 1
+  index: -1
+j1
+  rotate: false
+  xy: 1051, 3
+  size: 41, 27
+  orig: 43, 29
+  offset: 1, 1
+  index: -1
+j2
+  rotate: true
+  xy: 303, 2
+  size: 23, 41
+  orig: 25, 43
+  offset: 1, 1
+  index: -1
+mmm
+  rotate: false
+  xy: 819, 15
+  size: 121, 45
+  orig: 123, 47
+  offset: 1, 1
+  index: -1
+t1
+  rotate: true
+  xy: 948, 115
+  size: 78, 63
+  orig: 80, 65
+  offset: 1, 1
+  index: -1
+t2
+  rotate: true
+  xy: 871, 109
+  size: 84, 75
+  orig: 86, 77
+  offset: 1, 1
+  index: -1
+ttt1
+  rotate: true
+  xy: 189, 2
+  size: 23, 63
+  orig: 25, 65
+  offset: 1, 1
+  index: -1
+ttt2
+  rotate: false
+  xy: 1001, 5
+  size: 48, 24
+  orig: 50, 26
+  offset: 1, 1
+  index: -1
+xz
+  rotate: false
+  xy: 942, 5
+  size: 57, 58
+  orig: 59, 60
+  offset: 1, 1
+  index: -1
+zzzz
+  rotate: false
+  xy: 375, 7
+  size: 104, 36
+  orig: 106, 38
+  offset: 1, 1
+  index: -1

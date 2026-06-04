@@ -1,0 +1,174 @@
+
+B14_zombie.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1body
+  rotate: false
+  xy: 192, 67
+  size: 60, 59
+  orig: 60, 59
+  offset: 0, 0
+  index: -1
+1chin
+  rotate: true
+  xy: 128, 91
+  size: 35, 23
+  orig: 35, 23
+  offset: 0, 0
+  index: -1
+1foot1
+  rotate: false
+  xy: 104, 36
+  size: 49, 23
+  orig: 49, 23
+  offset: 0, 0
+  index: -1
+1foot2
+  rotate: false
+  xy: 104, 15
+  size: 40, 19
+  orig: 40, 19
+  offset: 0, 0
+  index: -1
+1hand2
+  rotate: false
+  xy: 232, 20
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 2, 2
+  size: 65, 52
+  orig: 65, 52
+  offset: 0, 0
+  index: -1
+1head2
+  rotate: true
+  xy: 69, 61
+  size: 65, 57
+  orig: 69, 57
+  offset: 4, 0
+  index: -1
+1leg2
+  rotate: false
+  xy: 215, 42
+  size: 18, 23
+  orig: 19, 25
+  offset: 0, 2
+  index: -1
+1leg4
+  rotate: true
+  xy: 155, 42
+  size: 23, 36
+  orig: 23, 36
+  offset: 0, 0
+  index: -1
+1leg5
+  rotate: true
+  xy: 69, 5
+  size: 8, 30
+  orig: 8, 30
+  offset: 0, 0
+  index: -1
+1leg6
+  rotate: false
+  xy: 153, 102
+  size: 30, 24
+  orig: 30, 24
+  offset: 0, 0
+  index: -1
+1leg7
+  rotate: true
+  xy: 216, 15
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+1leg8
+  rotate: true
+  xy: 146, 10
+  size: 24, 44
+  orig: 24, 44
+  offset: 0, 0
+  index: -1
+2head1
+  rotate: false
+  xy: 2, 56
+  size: 65, 70
+  orig: 65, 70
+  offset: 0, 0
+  index: -1
+4arm1
+  rotate: false
+  xy: 153, 71
+  size: 21, 29
+  orig: 21, 29
+  offset: 0, 0
+  index: -1
+4arm2
+  rotate: false
+  xy: 192, 17
+  size: 22, 23
+  orig: 25, 27
+  offset: 3, 4
+  index: -1
+4arm3
+  rotate: true
+  xy: 176, 72
+  size: 28, 13
+  orig: 28, 13
+  offset: 0, 0
+  index: -1
+4arm5
+  rotate: false
+  xy: 235, 41
+  size: 16, 24
+  orig: 16, 24
+  offset: 0, 0
+  index: -1
+4hand1
+  rotate: true
+  xy: 128, 61
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+4hand2
+  rotate: false
+  xy: 193, 42
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+hand8
+  rotate: true
+  xy: 101, 3
+  size: 10, 21
+  orig: 10, 21
+  offset: 0, 0
+  index: -1
+wenhao
+  rotate: false
+  xy: 69, 15
+  size: 33, 44
+  orig: 33, 44
+  offset: 0, 0
+  index: -1
+youshou1
+  rotate: true
+  xy: 124, 6
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+zuoxiuzi
+  rotate: false
+  xy: 132, 7
+  size: 3, 6
+  orig: 3, 6
+  offset: 0, 0
+  index: -1

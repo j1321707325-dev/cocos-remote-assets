@@ -1,0 +1,90 @@
+
+08_plant.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 84, 3
+  size: 22, 39
+  orig: 22, 39
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 108, 3
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 2, 2
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 43, 6
+  size: 17, 10
+  orig: 17, 10
+  offset: 0, 0
+  index: -1
+eyebrow
+  rotate: true
+  xy: 28, 13
+  size: 25, 13
+  orig: 25, 13
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 66
+  size: 85, 50
+  orig: 85, 50
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 89, 44
+  size: 72, 37
+  orig: 72, 37
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: false
+  xy: 2, 40
+  size: 54, 24
+  orig: 54, 24
+  offset: 0, 0
+  index: -1
+leaf6
+  rotate: true
+  xy: 2, 16
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+leaf7
+  rotate: false
+  xy: 108, 23
+  size: 16, 19
+  orig: 16, 19
+  offset: 0, 0
+  index: -1
+leaf8
+  rotate: false
+  xy: 58, 44
+  size: 27, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+leaf9
+  rotate: false
+  xy: 58, 18
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1

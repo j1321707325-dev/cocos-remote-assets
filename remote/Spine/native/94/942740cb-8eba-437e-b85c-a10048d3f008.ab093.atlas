@@ -1,0 +1,174 @@
+
+04_plant.png
+size: 775,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body_1/body1
+  rotate: true
+  xy: 332, 3
+  size: 136, 175
+  orig: 138, 177
+  offset: 1, 1
+  index: -1
+body_1/eye1
+  rotate: false
+  xy: 759, 50
+  size: 7, 8
+  orig: 9, 10
+  offset: 1, 1
+  index: -1
+body_4/eye7
+  rotate: false
+  xy: 759, 50
+  size: 7, 8
+  orig: 9, 10
+  offset: 1, 1
+  index: -1
+body_1/eye11
+  rotate: false
+  xy: 723, 16
+  size: 34, 34
+  orig: 36, 36
+  offset: 1, 1
+  index: -1
+body_4/eye77
+  rotate: false
+  xy: 723, 16
+  size: 34, 34
+  orig: 36, 36
+  offset: 1, 1
+  index: -1
+body_1/eye2
+  rotate: false
+  xy: 756, 60
+  size: 8, 8
+  orig: 10, 10
+  offset: 1, 1
+  index: -1
+body_4/eye8
+  rotate: false
+  xy: 756, 60
+  size: 8, 8
+  orig: 10, 10
+  offset: 1, 1
+  index: -1
+body_1/eye22
+  rotate: false
+  xy: 686, 52
+  size: 42, 42
+  orig: 44, 44
+  offset: 1, 1
+  index: -1
+body_4/eye88
+  rotate: false
+  xy: 686, 52
+  size: 42, 42
+  orig: 44, 44
+  offset: 1, 1
+  index: -1
+body_1/z1
+  rotate: false
+  xy: 730, 70
+  size: 24, 15
+  orig: 26, 17
+  offset: 1, 1
+  index: -1
+body_2/body2
+  rotate: true
+  xy: 2, 2
+  size: 137, 165
+  orig: 139, 167
+  offset: 1, 1
+  index: -1
+body_2/eye3
+  rotate: false
+  xy: 756, 70
+  size: 13, 17
+  orig: 14, 17
+  offset: 1, 0
+  index: -1
+body_2/eye33
+  rotate: false
+  xy: 686, 16
+  size: 35, 34
+  orig: 37, 36
+  offset: 1, 1
+  index: -1
+body_3/eye55
+  rotate: false
+  xy: 686, 16
+  size: 35, 34
+  orig: 37, 36
+  offset: 1, 1
+  index: -1
+body_2/eye4
+  rotate: false
+  xy: 754, 89
+  size: 15, 21
+  orig: 16, 21
+  offset: 1, 0
+  index: -1
+body_2/eye44
+  rotate: true
+  xy: 686, 96
+  size: 43, 42
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+body_3/eye66
+  rotate: true
+  xy: 686, 96
+  size: 43, 42
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+body_2/z2
+  rotate: false
+  xy: 730, 53
+  size: 24, 15
+  orig: 26, 17
+  offset: 1, 1
+  index: -1
+body_3/z3
+  rotate: false
+  xy: 730, 53
+  size: 24, 15
+  orig: 26, 17
+  offset: 1, 1
+  index: -1
+body_3/body3
+  rotate: true
+  xy: 169, 2
+  size: 137, 161
+  orig: 139, 163
+  offset: 1, 1
+  index: -1
+body_3/eye5
+  rotate: false
+  xy: 730, 112
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+body_3/eye6
+  rotate: false
+  xy: 730, 87
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+body_4/body4
+  rotate: true
+  xy: 509, 3
+  size: 136, 175
+  orig: 138, 177
+  offset: 1, 1
+  index: -1
+body_4/z4
+  rotate: true
+  xy: 758, 115
+  size: 24, 15
+  orig: 26, 17
+  offset: 1, 1
+  index: -1

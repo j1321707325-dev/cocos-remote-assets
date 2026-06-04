@@ -1,0 +1,174 @@
+
+54_plant_hybrid.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+54FX11
+  rotate: true
+  xy: 97, 2
+  size: 57, 45
+  orig: 65, 52
+  offset: 7, 1
+  index: -1
+54FX12
+  rotate: true
+  xy: 79, 61
+  size: 65, 50
+  orig: 65, 52
+  offset: 0, 1
+  index: -1
+54FX13
+  rotate: true
+  xy: 167, 6
+  size: 54, 39
+  orig: 65, 52
+  offset: 10, 1
+  index: -1
+54FX14
+  rotate: false
+  xy: 2, 3
+  size: 53, 42
+  orig: 65, 52
+  offset: 11, 1
+  index: -1
+54FX2
+  rotate: false
+  xy: 242, 22
+  size: 142, 23
+  orig: 142, 23
+  offset: 0, 0
+  index: -1
+Glow05
+  rotate: false
+  xy: 266, 97
+  size: 29, 29
+  orig: 33, 33
+  offset: 2, 2
+  index: -1
+ball1
+  rotate: false
+  xy: 79, 51
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+ball2
+  rotate: false
+  xy: 217, 68
+  size: 7, 8
+  orig: 7, 8
+  offset: 0, 0
+  index: -1
+body1
+  rotate: false
+  xy: 2, 47
+  size: 75, 79
+  orig: 75, 79
+  offset: 0, 0
+  index: -1
+body2
+  rotate: false
+  xy: 234, 87
+  size: 30, 39
+  orig: 30, 39
+  offset: 0, 0
+  index: -1
+eyel1
+  rotate: true
+  xy: 282, 66
+  size: 29, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+eyel2
+  rotate: true
+  xy: 307, 67
+  size: 28, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+eyel3
+  rotate: true
+  xy: 297, 97
+  size: 29, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+eyel4
+  rotate: true
+  xy: 57, 3
+  size: 42, 38
+  orig: 44, 38
+  offset: 1, 0
+  index: -1
+eyer1
+  rotate: false
+  xy: 322, 102
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+eyer2
+  rotate: false
+  xy: 332, 76
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+eyer3
+  rotate: false
+  xy: 348, 102
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+eyer4
+  rotate: false
+  xy: 242, 47
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+light1
+  rotate: false
+  xy: 195, 78
+  size: 37, 48
+  orig: 40, 50
+  offset: 2, 1
+  index: -1
+light2
+  rotate: false
+  xy: 208, 22
+  size: 32, 41
+  orig: 34, 43
+  offset: 1, 1
+  index: -1
+light3
+  rotate: true
+  xy: 131, 62
+  size: 64, 62
+  orig: 66, 66
+  offset: 1, 2
+  index: -1
+mouth1
+  rotate: false
+  xy: 195, 65
+  size: 20, 11
+  orig: 20, 11
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: false
+  xy: 208, 3
+  size: 38, 17
+  orig: 38, 17
+  offset: 0, 0
+  index: -1
+yanpi
+  rotate: true
+  xy: 144, 5
+  size: 55, 21
+  orig: 55, 21
+  offset: 0, 0
+  index: -1

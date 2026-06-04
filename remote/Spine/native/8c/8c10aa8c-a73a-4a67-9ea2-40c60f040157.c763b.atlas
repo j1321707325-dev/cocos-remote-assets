@@ -1,0 +1,90 @@
+
+46_plant.png
+size: 445,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1tie1
+  rotate: false
+  xy: 356, 52
+  size: 87, 87
+  orig: 89, 87
+  offset: 1, 0
+  index: -1
+1tie2
+  rotate: true
+  xy: 261, 45
+  size: 94, 93
+  orig: 96, 95
+  offset: 1, 1
+  index: -1
+1tie3
+  rotate: false
+  xy: 161, 41
+  size: 98, 98
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+2light1
+  rotate: true
+  xy: 290, 13
+  size: 30, 27
+  orig: 34, 30
+  offset: 2, 2
+  index: -1
+2light2
+  rotate: false
+  xy: 195, 8
+  size: 31, 31
+  orig: 36, 35
+  offset: 2, 2
+  index: -1
+2light3
+  rotate: false
+  xy: 161, 2
+  size: 32, 37
+  orig: 36, 41
+  offset: 2, 2
+  index: -1
+eye1
+  rotate: false
+  xy: 319, 19
+  size: 25, 24
+  orig: 25, 24
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 260, 10
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+qz
+  rotate: true
+  xy: 2, 4
+  size: 135, 157
+  orig: 135, 157
+  offset: 0, 0
+  index: -1
+tt
+  rotate: false
+  xy: 356, 2
+  size: 76, 48
+  orig: 76, 48
+  offset: 0, 0
+  index: -1
+ttt
+  rotate: false
+  xy: 228, 9
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+z
+  rotate: false
+  xy: 319, 4
+  size: 19, 13
+  orig: 21, 15
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,153 @@
+
+54_plant_hybrid.png
+size: 364,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+54FX11
+  rotate: true
+  xy: 266, 3
+  size: 66, 52
+  orig: 75, 60
+  offset: 8, 1
+  index: -1
+54FX12
+  rotate: true
+  xy: 100, 64
+  size: 75, 58
+  orig: 75, 60
+  offset: 0, 1
+  index: -1
+54FX13
+  rotate: true
+  xy: 169, 2
+  size: 62, 45
+  orig: 75, 60
+  offset: 12, 1
+  index: -1
+54FX14
+  rotate: true
+  xy: 216, 3
+  size: 61, 48
+  orig: 75, 60
+  offset: 13, 1
+  index: -1
+ball1
+  rotate: false
+  xy: 334, 90
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+ball2
+  rotate: false
+  xy: 343, 81
+  size: 6, 7
+  orig: 6, 7
+  offset: 0, 0
+  index: -1
+body1
+  rotate: false
+  xy: 2, 31
+  size: 96, 108
+  orig: 96, 108
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 160, 66
+  size: 73, 65
+  orig: 73, 65
+  offset: 0, 0
+  index: -1
+chuizi
+  rotate: false
+  xy: 227, 71
+  size: 52, 68
+  orig: 52, 68
+  offset: 0, 0
+  index: -1
+eyebrow1
+  rotate: true
+  xy: 100, 33
+  size: 29, 14
+  orig: 29, 14
+  offset: 0, 0
+  index: -1
+eyebrow2
+  rotate: false
+  xy: 281, 71
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+eyel1
+  rotate: true
+  xy: 334, 116
+  size: 23, 22
+  orig: 23, 22
+  offset: 0, 0
+  index: -1
+eyel2
+  rotate: false
+  xy: 301, 72
+  size: 22, 12
+  orig: 22, 12
+  offset: 0, 0
+  index: -1
+eyer1
+  rotate: false
+  xy: 320, 4
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+eyer2
+  rotate: false
+  xy: 325, 75
+  size: 16, 9
+  orig: 16, 9
+  offset: 0, 0
+  index: -1
+light1
+  rotate: false
+  xy: 2, 2
+  size: 164, 27
+  orig: 164, 27
+  offset: 0, 0
+  index: -1
+light2
+  rotate: false
+  xy: 320, 24
+  size: 35, 46
+  orig: 37, 48
+  offset: 1, 1
+  index: -1
+light3
+  rotate: true
+  xy: 281, 86
+  size: 53, 51
+  orig: 54, 53
+  offset: 0, 1
+  index: -1
+mouth1
+  rotate: true
+  xy: 334, 100
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: false
+  xy: 339, 8
+  size: 23, 14
+  orig: 23, 14
+  offset: 0, 0
+  index: -1
+yanpi
+  rotate: false
+  xy: 116, 35
+  size: 51, 27
+  orig: 51, 27
+  offset: 0, 0
+  index: -1

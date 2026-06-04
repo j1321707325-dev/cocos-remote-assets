@@ -1,0 +1,83 @@
+
+82_plant_hybrid.png
+size: 256,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1
+  rotate: false
+  xy: 2, 16
+  size: 120, 45
+  orig: 120, 45
+  offset: 0, 0
+  index: -1
+ci1
+  rotate: false
+  xy: 156, 3
+  size: 25, 27
+  orig: 25, 27
+  offset: 0, 0
+  index: -1
+ci2
+  rotate: true
+  xy: 124, 2
+  size: 24, 30
+  orig: 24, 30
+  offset: 0, 0
+  index: -1
+ci3
+  rotate: false
+  xy: 124, 28
+  size: 29, 33
+  orig: 29, 33
+  offset: 0, 0
+  index: -1
+ci4
+  rotate: false
+  xy: 183, 4
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+ci5
+  rotate: false
+  xy: 155, 32
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+ci6
+  rotate: true
+  xy: 186, 37
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+ci7
+  rotate: true
+  xy: 208, 13
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 2, 6
+  size: 38, 8
+  orig: 38, 8
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 42, 8
+  size: 38, 6
+  orig: 38, 6
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 42, 2
+  size: 38, 4
+  orig: 38, 4
+  offset: 0, 0
+  index: -1

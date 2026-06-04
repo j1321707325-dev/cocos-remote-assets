@@ -1,0 +1,202 @@
+
+A02_boss.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 144, 3
+  size: 33, 37
+  orig: 33, 37
+  offset: 0, 0
+  index: -1
+arm2
+  rotate: false
+  xy: 388, 100
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+arm3
+  rotate: false
+  xy: 359, 94
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+arm4
+  rotate: true
+  xy: 371, 23
+  size: 31, 27
+  orig: 31, 27
+  offset: 0, 0
+  index: -1
+arm5
+  rotate: false
+  xy: 80, 3
+  size: 16, 34
+  orig: 16, 34
+  offset: 0, 0
+  index: -1
+beard
+  rotate: true
+  xy: 325, 54
+  size: 30, 24
+  orig: 30, 24
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 256, 54
+  size: 67, 72
+  orig: 67, 72
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 98, 2
+  size: 38, 44
+  orig: 38, 44
+  offset: 0, 0
+  index: -1
+boji1
+  rotate: false
+  xy: 174, 46
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+boji2
+  rotate: false
+  xy: 90, 42
+  size: 82, 84
+  orig: 82, 84
+  offset: 0, 0
+  index: -1
+boji3
+  rotate: true
+  xy: 2, 39
+  size: 87, 86
+  orig: 87, 86
+  offset: 0, 0
+  index: -1
+eyebrow1
+  rotate: true
+  xy: 407, 14
+  size: 21, 15
+  orig: 21, 15
+  offset: 0, 0
+  index: -1
+eyebrow2
+  rotate: false
+  xy: 390, 4
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+foot1
+  rotate: true
+  xy: 34, 2
+  size: 35, 18
+  orig: 35, 18
+  offset: 0, 0
+  index: -1
+foot2
+  rotate: true
+  xy: 237, 3
+  size: 41, 18
+  orig: 41, 18
+  offset: 0, 0
+  index: -1
+hair1
+  rotate: true
+  xy: 179, 2
+  size: 42, 33
+  orig: 42, 33
+  offset: 0, 0
+  index: -1
+hair2
+  rotate: false
+  xy: 54, 3
+  size: 24, 34
+  orig: 24, 34
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: true
+  xy: 385, 64
+  size: 28, 24
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+hand2
+  rotate: false
+  xy: 351, 56
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+hand3
+  rotate: true
+  xy: 344, 2
+  size: 12, 21
+  orig: 12, 22
+  offset: 0, 1
+  index: -1
+hand4
+  rotate: true
+  xy: 400, 37
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+hand5
+  rotate: true
+  xy: 371, 2
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 257, 3
+  size: 61, 49
+  orig: 69, 54
+  offset: 4, 4
+  index: -1
+leg1
+  rotate: false
+  xy: 325, 86
+  size: 32, 40
+  orig: 32, 40
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: false
+  xy: 320, 9
+  size: 22, 43
+  orig: 22, 43
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: false
+  xy: 214, 3
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+leg4
+  rotate: true
+  xy: 2, 2
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 344, 16
+  size: 36, 25
+  orig: 36, 25
+  offset: 0, 0
+  index: -1

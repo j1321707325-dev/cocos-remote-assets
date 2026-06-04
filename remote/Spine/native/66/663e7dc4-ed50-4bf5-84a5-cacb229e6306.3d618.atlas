@@ -1,0 +1,174 @@
+
+02_plant_hybrid.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1hair1
+  rotate: false
+  xy: 316, 17
+  size: 61, 36
+  orig: 61, 36
+  offset: 0, 0
+  index: -1
+1hair2
+  rotate: true
+  xy: 187, 32
+  size: 94, 51
+  orig: 94, 51
+  offset: 0, 0
+  index: -1
+2hair1
+  rotate: true
+  xy: 354, 65
+  size: 61, 36
+  orig: 61, 36
+  offset: 0, 0
+  index: -1
+2hair2
+  rotate: true
+  xy: 240, 32
+  size: 94, 51
+  orig: 94, 51
+  offset: 0, 0
+  index: -1
+biyan1
+  rotate: false
+  xy: 41, 2
+  size: 8, 3
+  orig: 8, 3
+  offset: 0, 0
+  index: -1
+biyan2
+  rotate: false
+  xy: 41, 2
+  size: 8, 3
+  orig: 8, 3
+  offset: 0, 0
+  index: -1
+guangliandan1
+  rotate: false
+  xy: 79, 3
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+guangliandan2
+  rotate: false
+  xy: 79, 3
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+guangshengti
+  rotate: true
+  xy: 2, 6
+  size: 14, 37
+  orig: 25, 47
+  offset: 4, 5
+  index: -1
+guangyouyue
+  rotate: false
+  xy: 273, 4
+  size: 41, 26
+  orig: 83, 44
+  offset: 3, 13
+  index: -1
+guangzuoyue
+  rotate: true
+  xy: 379, 22
+  size: 41, 26
+  orig: 47, 33
+  offset: 3, 3
+  index: -1
+huaban
+  rotate: true
+  xy: 2, 22
+  size: 104, 91
+  orig: 116, 100
+  offset: 8, 3
+  index: -1
+huabanguang
+  rotate: true
+  xy: 95, 22
+  size: 104, 90
+  orig: 123, 113
+  offset: 8, 9
+  index: -1
+lian
+  rotate: true
+  xy: 293, 55
+  size: 71, 59
+  orig: 74, 75
+  offset: 3, 10
+  index: -1
+liandan1
+  rotate: false
+  xy: 126, 6
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+liandan2
+  rotate: false
+  xy: 126, 6
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+shengti
+  rotate: true
+  xy: 41, 7
+  size: 13, 36
+  orig: 20, 48
+  offset: 5, 7
+  index: -1
+yanji1
+  rotate: false
+  xy: 141, 11
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+yanji2
+  rotate: false
+  xy: 141, 11
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+youyue
+  rotate: false
+  xy: 231, 3
+  size: 40, 27
+  orig: 52, 42
+  offset: 7, 6
+  index: -1
+zhayanjing1
+  rotate: true
+  xy: 97, 2
+  size: 8, 4
+  orig: 8, 4
+  offset: 0, 0
+  index: -1
+zhayanjing2
+  rotate: true
+  xy: 97, 2
+  size: 8, 4
+  orig: 8, 4
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 97, 12
+  size: 27, 8
+  orig: 30, 13
+  offset: 2, 2
+  index: -1
+zuoyue
+  rotate: false
+  xy: 187, 4
+  size: 42, 26
+  orig: 57, 41
+  offset: 7, 7
+  index: -1

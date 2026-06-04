@@ -1,0 +1,286 @@
+
+27_zombie_hybrid2.png
+size: 661,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+15hat01
+  rotate: true
+  xy: 363, 5
+  size: 63, 60
+  orig: 67, 61
+  offset: 4, 0
+  index: -1
+15hat1
+  rotate: false
+  xy: 220, 70
+  size: 99, 69
+  orig: 99, 70
+  offset: 0, 0
+  index: -1
+15hat2
+  rotate: false
+  xy: 321, 70
+  size: 99, 69
+  orig: 99, 70
+  offset: 0, 0
+  index: -1
+15hat3
+  rotate: false
+  xy: 422, 71
+  size: 99, 68
+  orig: 99, 69
+  offset: 0, 0
+  index: -1
+1arm1
+  rotate: true
+  xy: 599, 39
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: false
+  xy: 572, 40
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+1body1
+  rotate: true
+  xy: 315, 2
+  size: 66, 46
+  orig: 67, 46
+  offset: 0, 0
+  index: -1
+1body2
+  rotate: false
+  xy: 523, 66
+  size: 49, 30
+  orig: 49, 30
+  offset: 0, 0
+  index: -1
+1eye1
+  rotate: false
+  xy: 2, 5
+  size: 90, 41
+  orig: 90, 41
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 2, 48
+  size: 116, 91
+  orig: 116, 91
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: true
+  xy: 425, 2
+  size: 26, 39
+  orig: 26, 39
+  offset: 0, 0
+  index: -1
+1leg2
+  rotate: false
+  xy: 94, 7
+  size: 24, 39
+  orig: 24, 39
+  offset: 0, 0
+  index: -1
+1mouth1
+  rotate: true
+  xy: 638, 81
+  size: 25, 13
+  orig: 25, 13
+  offset: 0, 0
+  index: -1
+1mouth3
+  rotate: true
+  xy: 622, 41
+  size: 22, 12
+  orig: 22, 12
+  offset: 0, 0
+  index: -1
+1teats
+  rotate: false
+  xy: 535, 2
+  size: 33, 29
+  orig: 33, 29
+  offset: 0, 0
+  index: -1
+2eye1
+  rotate: false
+  xy: 523, 98
+  size: 90, 41
+  orig: 90, 41
+  offset: 0, 0
+  index: -1
+2mouth1
+  rotate: false
+  xy: 149, 31
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+3eye1
+  rotate: false
+  xy: 220, 2
+  size: 93, 66
+  orig: 93, 66
+  offset: 0, 0
+  index: -1
+3mouth1
+  rotate: false
+  xy: 496, 2
+  size: 37, 29
+  orig: 37, 29
+  offset: 0, 0
+  index: -1
+6body1
+  rotate: false
+  xy: 425, 30
+  size: 55, 39
+  orig: 57, 41
+  offset: 1, 1
+  index: -1
+6head1
+  rotate: false
+  xy: 120, 57
+  size: 98, 82
+  orig: 103, 85
+  offset: 3, 1
+  index: -1
+6mouth1
+  rotate: false
+  xy: 599, 2
+  size: 14, 9
+  orig: 14, 9
+  offset: 0, 0
+  index: -1
+6yan1
+  rotate: false
+  xy: 615, 108
+  size: 44, 31
+  orig: 44, 31
+  offset: 0, 0
+  index: -1
+6yan10
+  rotate: false
+  xy: 599, 13
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+6yan11
+  rotate: true
+  xy: 120, 2
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+6yan12
+  rotate: false
+  xy: 616, 85
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+6yan13
+  rotate: true
+  xy: 616, 65
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+6yan14
+  rotate: false
+  xy: 623, 19
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+6yan15
+  rotate: false
+  xy: 643, 59
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+6yan16
+  rotate: true
+  xy: 623, 2
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+6yan17
+  rotate: true
+  xy: 636, 43
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+6yan18
+  rotate: false
+  xy: 643, 23
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+6yan2
+  rotate: false
+  xy: 523, 33
+  size: 47, 31
+  orig: 47, 31
+  offset: 0, 0
+  index: -1
+6yan3
+  rotate: false
+  xy: 574, 65
+  size: 40, 31
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+6yan4
+  rotate: false
+  xy: 482, 37
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+6yan5
+  rotate: false
+  xy: 120, 24
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+6yan6
+  rotate: false
+  xy: 570, 2
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+6yan7
+  rotate: true
+  xy: 466, 2
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+6yan8
+  rotate: false
+  xy: 149, 2
+  size: 25, 27
+  orig: 25, 27
+  offset: 0, 0
+  index: -1
+6yan9
+  rotate: true
+  xy: 179, 32
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1

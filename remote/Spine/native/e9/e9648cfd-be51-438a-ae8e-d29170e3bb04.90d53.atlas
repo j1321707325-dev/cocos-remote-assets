@@ -1,0 +1,118 @@
+
+48_plant.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+car1
+  rotate: false
+  xy: 676, 186
+  size: 290, 68
+  orig: 290, 68
+  offset: 0, 0
+  index: -1
+car2
+  rotate: false
+  xy: 676, 116
+  size: 290, 68
+  orig: 290, 68
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 968, 185
+  size: 69, 39
+  orig: 69, 39
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 968, 114
+  size: 69, 39
+  orig: 69, 39
+  offset: 0, 0
+  index: -1
+head1
+  rotate: true
+  xy: 129, 4
+  size: 250, 127
+  orig: 251, 128
+  offset: 0, 1
+  index: -1
+head2
+  rotate: true
+  xy: 2, 2
+  size: 252, 125
+  orig: 254, 126
+  offset: 1, 0
+  index: -1
+head3
+  rotate: true
+  xy: 381, 97
+  size: 157, 104
+  orig: 158, 104
+  offset: 0, 0
+  index: -1
+head3g
+  rotate: true
+  xy: 487, 97
+  size: 157, 104
+  orig: 158, 104
+  offset: 0, 0
+  index: -1
+head4
+  rotate: true
+  xy: 593, 99
+  size: 155, 81
+  orig: 156, 82
+  offset: 0, 1
+  index: -1
+head4g
+  rotate: false
+  xy: 654, 16
+  size: 155, 81
+  orig: 156, 82
+  offset: 0, 1
+  index: -1
+leaf
+  rotate: true
+  xy: 811, 53
+  size: 59, 39
+  orig: 60, 40
+  offset: 0, 1
+  index: -1
+lun1
+  rotate: true
+  xy: 381, 2
+  size: 93, 96
+  orig: 94, 97
+  offset: 0, 1
+  index: -1
+lun2
+  rotate: true
+  xy: 381, 2
+  size: 93, 96
+  orig: 94, 97
+  offset: 0, 1
+  index: -1
+lun3
+  rotate: false
+  xy: 567, 8
+  size: 85, 87
+  orig: 86, 88
+  offset: 0, 1
+  index: -1
+lun4
+  rotate: false
+  xy: 479, 8
+  size: 86, 87
+  orig: 86, 88
+  offset: 0, 1
+  index: -1
+pr
+  rotate: true
+  xy: 258, 7
+  size: 247, 121
+  orig: 247, 121
+  offset: 0, 0
+  index: -1

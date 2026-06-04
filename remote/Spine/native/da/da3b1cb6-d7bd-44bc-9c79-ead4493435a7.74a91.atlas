@@ -1,0 +1,21 @@
+
+zjplant.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box1
+  rotate: false
+  xy: 1803, 1170
+  size: 117, 120
+  orig: 119, 121
+  offset: 0, 1
+  index: -1
+box2
+  rotate: false
+  xy: 1675, 1139
+  size: 126, 151
+  orig: 128, 153
+  offset: 1, 1
+  index: -1
+

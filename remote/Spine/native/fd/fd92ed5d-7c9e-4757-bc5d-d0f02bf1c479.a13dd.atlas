@@ -1,0 +1,34 @@
+
+01FX_blow.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1teats
+  rotate: true
+  xy: 2, 2
+  size: 33, 29
+  orig: 33, 29
+  offset: 0, 0
+  index: -1
+yanwu0
+  rotate: false
+  xy: 2, 37
+  size: 47, 37
+  orig: 47, 37
+  offset: 0, 0
+  index: -1
+yanwu1
+  rotate: false
+  xy: 33, 11
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+yanwu2
+  rotate: true
+  xy: 51, 36
+  size: 38, 37
+  orig: 39, 37
+  offset: 0, 0
+  index: -1

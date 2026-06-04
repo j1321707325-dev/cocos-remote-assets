@@ -1,0 +1,83 @@
+
+10FX_tu.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s1
+  rotate: false
+  xy: 31, 40
+  size: 6, 4
+  orig: 6, 5
+  offset: 0, 0
+  index: -1
+s2
+  rotate: false
+  xy: 31, 34
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+s3
+  rotate: true
+  xy: 54, 43
+  size: 10, 6
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+s4
+  rotate: false
+  xy: 53, 36
+  size: 6, 5
+  orig: 6, 5
+  offset: 0, 0
+  index: -1
+s5
+  rotate: false
+  xy: 54, 55
+  size: 8, 7
+  orig: 10, 7
+  offset: 1, 0
+  index: -1
+tu1
+  rotate: false
+  xy: 2, 47
+  size: 17, 15
+  orig: 17, 19
+  offset: 0, 2
+  index: -1
+tu2
+  rotate: true
+  xy: 2, 34
+  size: 11, 14
+  orig: 17, 18
+  offset: 3, 2
+  index: -1
+tu3
+  rotate: false
+  xy: 18, 34
+  size: 11, 10
+  orig: 17, 14
+  offset: 3, 2
+  index: -1
+tu4
+  rotate: false
+  xy: 39, 49
+  size: 13, 13
+  orig: 17, 16
+  offset: 2, 2
+  index: -1
+tu5
+  rotate: false
+  xy: 21, 46
+  size: 16, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+tu6
+  rotate: true
+  xy: 39, 36
+  size: 11, 12
+  orig: 17, 16
+  offset: 3, 2
+  index: -1

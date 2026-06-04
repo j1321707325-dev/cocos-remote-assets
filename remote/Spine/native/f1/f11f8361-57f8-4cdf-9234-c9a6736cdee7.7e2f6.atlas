@@ -1,0 +1,139 @@
+
+08_plant.png
+size: 314,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1gun1
+  rotate: true
+  xy: 207, 44
+  size: 48, 33
+  orig: 48, 33
+  offset: 0, 0
+  index: -1
+1gun2
+  rotate: false
+  xy: 153, 10
+  size: 50, 22
+  orig: 50, 22
+  offset: 0, 0
+  index: -1
+1sheng
+  rotate: true
+  xy: 285, 6
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+2gun1
+  rotate: false
+  xy: 242, 44
+  size: 31, 48
+  orig: 31, 48
+  offset: 0, 0
+  index: -1
+2gun2
+  rotate: false
+  xy: 239, 2
+  size: 44, 40
+  orig: 44, 40
+  offset: 0, 0
+  index: -1
+2sheng
+  rotate: true
+  xy: 285, 24
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+gunziyidong
+  rotate: false
+  xy: 166, 42
+  size: 19, 50
+  orig: 19, 50
+  offset: 0, 0
+  index: -1
+gunziyidong2
+  rotate: false
+  xy: 187, 42
+  size: 18, 50
+  orig: 20, 50
+  offset: 1, 0
+  index: -1
+sheng
+  rotate: true
+  xy: 153, 4
+  size: 4, 33
+  orig: 4, 33
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 5
+  size: 87, 120
+  orig: 87, 120
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 124, 34
+  size: 40, 58
+  orig: 40, 58
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 124, 2
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+shoubi
+  rotate: true
+  xy: 205, 2
+  size: 38, 32
+  orig: 38, 32
+  offset: 0, 0
+  index: -1
+you
+  rotate: false
+  xy: 188, 5
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: false
+  xy: 284, 45
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+zhayan
+  rotate: true
+  xy: 275, 59
+  size: 33, 20
+  orig: 33, 20
+  offset: 0, 0
+  index: -1
+zui
+  rotate: true
+  xy: 275, 44
+  size: 13, 7
+  orig: 13, 7
+  offset: 0, 0
+  index: -1
+zuo
+  rotate: false
+  xy: 193, 5
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: true
+  xy: 297, 72
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1

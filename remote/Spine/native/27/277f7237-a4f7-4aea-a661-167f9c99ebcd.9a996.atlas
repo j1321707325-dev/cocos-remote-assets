@@ -1,0 +1,13 @@
+
+26FX_Z.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Z
+  rotate: false
+  xy: 2, 2
+  size: 43, 54
+  orig: 47, 58
+  offset: 2, 2
+  index: -1

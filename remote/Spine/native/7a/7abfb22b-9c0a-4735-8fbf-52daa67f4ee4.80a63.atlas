@@ -1,0 +1,27 @@
+
+17FX_rain.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+water1
+  rotate: false
+  xy: 318, 27
+  size: 117, 694
+  orig: 118, 697
+  offset: 0, 1
+  index: -1
+water2
+  rotate: false
+  xy: 153, 28
+  size: 163, 693
+  orig: 163, 714
+  offset: 0, 14
+  index: -1
+water3
+  rotate: false
+  xy: 2, 2
+  size: 149, 719
+  orig: 149, 720
+  offset: 0, 1
+  index: -1

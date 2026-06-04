@@ -1,0 +1,133 @@
+
+pzaBullet.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cloud1
+  rotate: true
+  xy: 284, 323
+  size: 158, 153
+  orig: 167, 162
+  offset: 5, 4
+  index: -1
+cloud10
+  rotate: true
+  xy: 374, 3
+  size: 158, 148
+  orig: 168, 157
+  offset: 5, 5
+  index: -1
+cloud11
+  rotate: true
+  xy: 368, 163
+  size: 158, 153
+  orig: 167, 162
+  offset: 5, 4
+  index: -1
+cloud12
+  rotate: false
+  xy: 439, 323
+  size: 151, 158
+  orig: 159, 167
+  offset: 4, 5
+  index: -1
+cloud13
+  rotate: true
+  xy: 813, 175
+  size: 151, 145
+  orig: 160, 153
+  offset: 4, 4
+  index: -1
+cloud2
+  rotate: false
+  xy: 680, 11
+  size: 142, 153
+  orig: 150, 161
+  offset: 4, 4
+  index: -1
+cloud3
+  rotate: false
+  xy: 592, 324
+  size: 154, 157
+  orig: 163, 167
+  offset: 4, 5
+  index: -1
+cloud4
+  rotate: false
+  xy: 524, 4
+  size: 154, 157
+  orig: 163, 167
+  offset: 4, 5
+  index: -1
+cloud5
+  rotate: false
+  xy: 523, 163
+  size: 143, 158
+  orig: 152, 166
+  offset: 4, 4
+  index: -1
+cloud6
+  rotate: false
+  xy: 523, 163
+  size: 143, 158
+  orig: 152, 166
+  offset: 4, 4
+  index: -1
+cloud7
+  rotate: false
+  xy: 748, 328
+  size: 152, 153
+  orig: 162, 162
+  offset: 5, 5
+  index: -1
+cloud8
+  rotate: false
+  xy: 214, 113
+  size: 152, 159
+  orig: 161, 169
+  offset: 4, 5
+  index: -1
+cloud9
+  rotate: true
+  xy: 668, 166
+  size: 156, 143
+  orig: 164, 151
+  offset: 4, 4
+  index: -1
+dong
+  rotate: false
+  xy: 214, 4
+  size: 158, 107
+  orig: 166, 115
+  offset: 4, 4
+  index: -1
+x1
+  rotate: true
+  xy: 3, 3
+  size: 211, 106
+  orig: 220, 115
+  offset: 5, 5
+  index: -1
+x2
+  rotate: true
+  xy: 111, 6
+  size: 208, 101
+  orig: 218, 110
+  offset: 5, 5
+  index: -1
+x3
+  rotate: true
+  xy: 179, 274
+  size: 207, 103
+  orig: 218, 111
+  offset: 4, 4
+  index: -1
+yanzhu
+  rotate: false
+  xy: 3, 216
+  size: 174, 265
+  orig: 184, 285
+  offset: 6, 9
+  index: -1
+

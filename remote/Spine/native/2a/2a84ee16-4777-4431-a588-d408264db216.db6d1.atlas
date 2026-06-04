@@ -1,0 +1,308 @@
+
+zombieNew.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1arm1
+  rotate: true
+  xy: 1850, 1617
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: false
+  xy: 1956, 1590
+  size: 16, 34
+  orig: 16, 34
+  offset: 0, 0
+  index: -1
+1arm3
+  rotate: false
+  xy: 1895, 1573
+  size: 19, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+1arm4
+  rotate: true
+  xy: 1809, 1571
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+1arm5
+  rotate: false
+  xy: 1868, 1591
+  size: 13, 24
+  orig: 13, 24
+  offset: 0, 0
+  index: -1
+1arm6
+  rotate: false
+  xy: 1962, 1626
+  size: 8, 27
+  orig: 8, 27
+  offset: 0, 0
+  index: -1
+1arm7
+  rotate: false
+  xy: 1952, 1553
+  size: 20, 35
+  orig: 25, 35
+  offset: 5, 0
+  index: -1
+1body
+  rotate: true
+  xy: 1788, 1666
+  size: 54, 63
+  orig: 54, 64
+  offset: 0, 1
+  index: -1
+1chin
+  rotate: false
+  xy: 1753, 1632
+  size: 33, 22
+  orig: 33, 22
+  offset: 0, 0
+  index: -1
+1foot1
+  rotate: false
+  xy: 1917, 1630
+  size: 43, 23
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+1foot2
+  rotate: true
+  xy: 1721, 1570
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+1hand1
+  rotate: false
+  xy: 1753, 1605
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+1hand2
+  rotate: false
+  xy: 1821, 1559
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+1hand3
+  rotate: false
+  xy: 1741, 1553
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: true
+  xy: 1918, 1655
+  size: 65, 47
+  orig: 65, 47
+  offset: 0, 0
+  index: -1
+1head2
+  rotate: false
+  xy: 1721, 1656
+  size: 65, 64
+  orig: 65, 64
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: true
+  xy: 1842, 1564
+  size: 26, 21
+  orig: 26, 21
+  offset: 0, 0
+  index: -1
+1leg2
+  rotate: true
+  xy: 1891, 1553
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+1leg3
+  rotate: false
+  xy: 1916, 1562
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+1leg4
+  rotate: true
+  xy: 1916, 1584
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+1leg5
+  rotate: false
+  xy: 1887, 1614
+  size: 7, 28
+  orig: 7, 28
+  offset: 0, 0
+  index: -1
+1leg6
+  rotate: false
+  xy: 1721, 1604
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+1leg7
+  rotate: true
+  xy: 1841, 1538
+  size: 24, 13
+  orig: 24, 13
+  offset: 0, 0
+  index: -1
+1leg8
+  rotate: false
+  xy: 1826, 1622
+  size: 22, 42
+  orig: 22, 42
+  offset: 0, 0
+  index: -1
+1tie
+  rotate: false
+  xy: 1896, 1600
+  size: 18, 38
+  orig: 18, 38
+  offset: 0, 0
+  index: -1
+2arm2
+  rotate: false
+  xy: 1721, 1537
+  size: 17, 31
+  orig: 17, 31
+  offset: 0, 0
+  index: -1
+2arm5
+  rotate: false
+  xy: 1901, 1640
+  size: 14, 27
+  orig: 14, 27
+  offset: 0, 0
+  index: -1
+2body
+  rotate: true
+  xy: 1853, 1669
+  size: 51, 63
+  orig: 51, 64
+  offset: 0, 1
+  index: -1
+2foot1
+  rotate: false
+  xy: 1853, 1644
+  size: 46, 23
+  orig: 46, 23
+  offset: 0, 0
+  index: -1
+2hand2
+  rotate: true
+  xy: 1865, 1547
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+2leg4
+  rotate: true
+  xy: 1788, 1612
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+2leg6
+  rotate: false
+  xy: 1721, 1629
+  size: 30, 25
+  orig: 30, 25
+  offset: 0, 0
+  index: -1
+2leg8
+  rotate: true
+  xy: 1916, 1608
+  size: 20, 38
+  orig: 22, 38
+  offset: 0, 0
+  index: -1
+2tie
+  rotate: false
+  xy: 1821, 1585
+  size: 19, 35
+  orig: 19, 35
+  offset: 0, 0
+  index: -1
+4arm1
+  rotate: true
+  xy: 1788, 1637
+  size: 27, 36
+  orig: 28, 36
+  offset: 1, 0
+  index: -1
+4arm2
+  rotate: false
+  xy: 1781, 1586
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+4arm3
+  rotate: false
+  xy: 1778, 1564
+  size: 29, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+4arm4
+  rotate: false
+  xy: 1809, 1591
+  size: 10, 19
+  orig: 10, 19
+  offset: 0, 0
+  index: -1
+4arm5
+  rotate: true
+  xy: 1751, 1579
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+4hand1
+  rotate: true
+  xy: 1842, 1592
+  size: 23, 24
+  orig: 23, 32
+  offset: 0, 4
+  index: -1
+4hand1-1
+  rotate: true
+  xy: 1883, 1598
+  size: 14, 10
+  orig: 14, 10
+  offset: 0, 0
+  index: -1
+4hand2
+  rotate: false
+  xy: 1865, 1567
+  size: 24, 22
+  orig: 24, 22
+  offset: 0, 0
+  index: -1
+pr4
+  rotate: false
+  xy: 1916, 1549
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+

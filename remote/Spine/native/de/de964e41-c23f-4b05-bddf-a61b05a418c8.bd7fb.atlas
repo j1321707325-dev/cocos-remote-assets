@@ -1,0 +1,90 @@
+
+45_plant.png
+size: 297,123
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10
+  rotate: true
+  xy: 2, 3
+  size: 118, 107
+  orig: 118, 107
+  offset: 0, 0
+  index: -1
+2leye1
+  rotate: false
+  xy: 272, 2
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+2leye3
+  rotate: false
+  xy: 272, 24
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+2reye1
+  rotate: false
+  xy: 250, 52
+  size: 22, 17
+  orig: 22, 17
+  offset: 0, 0
+  index: -1
+2reye3
+  rotate: false
+  xy: 172, 6
+  size: 27, 27
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+2shenti0
+  rotate: true
+  xy: 111, 35
+  size: 86, 83
+  orig: 86, 83
+  offset: 0, 0
+  index: -1
+2toufa0
+  rotate: false
+  xy: 111, 2
+  size: 59, 31
+  orig: 59, 31
+  offset: 0, 0
+  index: -1
+2youshou
+  rotate: true
+  xy: 216, 3
+  size: 45, 54
+  orig: 45, 54
+  offset: 0, 0
+  index: -1
+2zhui
+  rotate: false
+  xy: 196, 36
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+2zuoshou
+  rotate: false
+  xy: 250, 71
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+quanfeng
+  rotate: false
+  xy: 196, 50
+  size: 52, 71
+  orig: 54, 74
+  offset: 1, 2
+  index: -1
+quanfeng1
+  rotate: false
+  xy: 196, 50
+  size: 52, 71
+  orig: 54, 74
+  offset: 1, 2
+  index: -1

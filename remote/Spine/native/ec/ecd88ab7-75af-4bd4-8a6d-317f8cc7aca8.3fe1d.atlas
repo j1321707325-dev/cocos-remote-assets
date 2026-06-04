@@ -1,0 +1,41 @@
+
+35_FX.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1box1
+  rotate: true
+  xy: 2, 65
+  size: 89, 90
+  orig: 91, 92
+  offset: 1, 1
+  index: -1
+1box2
+  rotate: false
+  xy: 65, 156
+  size: 89, 57
+  orig: 91, 59
+  offset: 1, 1
+  index: -1
+1box3
+  rotate: false
+  xy: 156, 142
+  size: 89, 71
+  orig: 91, 73
+  offset: 1, 1
+  index: -1
+1box4
+  rotate: false
+  xy: 2, 162
+  size: 61, 51
+  orig: 63, 53
+  offset: 1, 1
+  index: -1
+1light1
+  rotate: true
+  xy: 94, 2
+  size: 138, 139
+  orig: 155, 154
+  offset: 11, 9
+  index: -1

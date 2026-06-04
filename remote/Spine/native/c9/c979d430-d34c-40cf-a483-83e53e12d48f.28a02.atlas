@@ -1,0 +1,97 @@
+
+53_plant.png
+size: 189,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2quanfeng1
+  rotate: true
+  xy: 151, 97
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+ball
+  rotate: false
+  xy: 183, 92
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+ball2
+  rotate: false
+  xy: 183, 87
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 151, 80
+  size: 30, 15
+  orig: 30, 15
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 164, 46
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1
+lingjin
+  rotate: false
+  xy: 45, 10
+  size: 53, 35
+  orig: 53, 35
+  offset: 0, 0
+  index: -1
+quanfeng1
+  rotate: false
+  xy: 138, 3
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+quanfeng2
+  rotate: false
+  xy: 106, 39
+  size: 56, 39
+  orig: 57, 39
+  offset: 1, 0
+  index: -1
+shenti1
+  rotate: true
+  xy: 2, 47
+  size: 92, 102
+  orig: 92, 102
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: true
+  xy: 106, 80
+  size: 59, 43
+  orig: 59, 43
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 2, 8
+  size: 37, 41
+  orig: 37, 41
+  offset: 0, 0
+  index: -1
+zhui
+  rotate: false
+  xy: 164, 39
+  size: 14, 5
+  orig: 14, 5
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 100, 2
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1

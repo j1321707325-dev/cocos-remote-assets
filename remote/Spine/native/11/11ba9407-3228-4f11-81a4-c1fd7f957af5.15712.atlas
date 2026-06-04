@@ -1,0 +1,48 @@
+
+28_plant.png
+size: 160,134
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 106, 79
+  size: 48, 53
+  orig: 51, 55
+  offset: 1, 1
+  index: -1
+eye
+  rotate: true
+  xy: 138, 34
+  size: 43, 20
+  orig: 45, 22
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 2, 31
+  size: 102, 101
+  orig: 106, 103
+  offset: 3, 1
+  index: -1
+j
+  rotate: true
+  xy: 2, 8
+  size: 21, 85
+  orig: 23, 87
+  offset: 1, 1
+  index: -1
+y1
+  rotate: false
+  xy: 89, 2
+  size: 41, 27
+  orig: 43, 29
+  offset: 1, 1
+  index: -1
+y2
+  rotate: false
+  xy: 106, 37
+  size: 30, 40
+  orig: 32, 42
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,83 @@
+
+15_plant_hybrid.png
+size: 215,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ball1
+  rotate: false
+  xy: 171, 8
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+ball2
+  rotate: false
+  xy: 171, 2
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+body1
+  rotate: false
+  xy: 126, 46
+  size: 72, 60
+  orig: 72, 60
+  offset: 0, 0
+  index: -1
+eye0
+  rotate: false
+  xy: 126, 5
+  size: 43, 19
+  orig: 43, 19
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 126, 5
+  size: 43, 19
+  orig: 43, 19
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 200, 65
+  size: 41, 12
+  orig: 41, 14
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 171, 14
+  size: 41, 10
+  orig: 41, 10
+  offset: 0, 0
+  index: -1
+eyebrow1
+  rotate: false
+  xy: 126, 30
+  size: 29, 14
+  orig: 29, 14
+  offset: 0, 0
+  index: -1
+eyebrow2
+  rotate: false
+  xy: 157, 32
+  size: 23, 12
+  orig: 23, 12
+  offset: 0, 0
+  index: -1
+hair1
+  rotate: false
+  xy: 2, 6
+  size: 122, 100
+  orig: 122, 100
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 200, 26
+  size: 37, 13
+  orig: 37, 13
+  offset: 0, 0
+  index: -1

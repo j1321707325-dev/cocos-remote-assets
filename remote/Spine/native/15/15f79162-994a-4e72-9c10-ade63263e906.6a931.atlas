@@ -1,0 +1,55 @@
+
+15_plant.png
+size: 309,123
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 158, 28
+  size: 91, 93
+  orig: 93, 95
+  offset: 1, 1
+  index: -1
+eye
+  rotate: false
+  xy: 158, 5
+  size: 86, 21
+  orig: 88, 23
+  offset: 1, 1
+  index: -1
+s1
+  rotate: true
+  xy: 293, 59
+  size: 17, 7
+  orig: 19, 9
+  offset: 1, 1
+  index: -1
+s2
+  rotate: true
+  xy: 293, 40
+  size: 17, 7
+  orig: 19, 9
+  offset: 1, 1
+  index: -1
+t
+  rotate: false
+  xy: 2, 2
+  size: 154, 119
+  orig: 156, 121
+  offset: 1, 1
+  index: -1
+t1
+  rotate: true
+  xy: 251, 5
+  size: 116, 40
+  orig: 118, 42
+  offset: 1, 1
+  index: -1
+z
+  rotate: true
+  xy: 293, 78
+  size: 43, 14
+  orig: 45, 17
+  offset: 1, 1
+  index: -1

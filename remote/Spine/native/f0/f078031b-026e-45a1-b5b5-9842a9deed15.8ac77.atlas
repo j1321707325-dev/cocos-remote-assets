@@ -1,0 +1,118 @@
+
+B18_zombie.png
+size: 77,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1head1
+  rotate: false
+  xy: 2, 123
+  size: 72, 47
+  orig: 72, 48
+  offset: 0, 1
+  index: -1
+1head2
+  rotate: false
+  xy: 2, 2
+  size: 72, 66
+  orig: 72, 66
+  offset: 0, 0
+  index: -1
+1mouth
+  rotate: false
+  xy: 38, 256
+  size: 37, 22
+  orig: 37, 22
+  offset: 0, 0
+  index: -1
+arm1
+  rotate: true
+  xy: 34, 172
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+arm2
+  rotate: true
+  xy: 2, 307
+  size: 15, 22
+  orig: 15, 22
+  offset: 0, 0
+  index: -1
+arm4
+  rotate: false
+  xy: 2, 284
+  size: 34, 21
+  orig: 34, 21
+  offset: 0, 0
+  index: -1
+arm5
+  rotate: true
+  xy: 26, 307
+  size: 15, 23
+  orig: 15, 23
+  offset: 0, 0
+  index: -1
+body1
+  rotate: true
+  xy: 2, 70
+  size: 51, 70
+  orig: 51, 70
+  offset: 0, 0
+  index: -1
+foot1
+  rotate: false
+  xy: 32, 203
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+foot2
+  rotate: false
+  xy: 33, 230
+  size: 34, 24
+  orig: 34, 24
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: true
+  xy: 2, 259
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+hand3
+  rotate: true
+  xy: 51, 303
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: true
+  xy: 2, 175
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: true
+  xy: 38, 280
+  size: 21, 31
+  orig: 21, 31
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: false
+  xy: 2, 205
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+leg4
+  rotate: true
+  xy: 2, 234
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1

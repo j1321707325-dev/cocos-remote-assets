@@ -1,0 +1,48 @@
+
+21_plant.png
+size: 226,130
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 5
+  size: 123, 178
+  orig: 125, 182
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: false
+  xy: 182, 86
+  size: 42, 42
+  orig: 44, 44
+  offset: 1, 1
+  index: -1
+eye11
+  rotate: false
+  xy: 212, 76
+  size: 8, 8
+  orig: 10, 10
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: true
+  xy: 212, 67
+  size: 7, 8
+  orig: 9, 10
+  offset: 1, 1
+  index: -1
+eye22
+  rotate: false
+  xy: 182, 2
+  size: 34, 34
+  orig: 36, 36
+  offset: 1, 1
+  index: -1
+z
+  rotate: true
+  xy: 182, 38
+  size: 46, 28
+  orig: 48, 30
+  offset: 1, 1
+  index: -1

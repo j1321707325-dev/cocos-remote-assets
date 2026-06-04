@@ -1,0 +1,104 @@
+
+49_plant.png
+size: 243,417
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 194, 386
+  size: 37, 29
+  orig: 37, 29
+  offset: 0, 0
+  index: -1
+10
+  rotate: true
+  xy: 123, 2
+  size: 98, 115
+  orig: 98, 115
+  offset: 0, 0
+  index: -1
+body1
+  rotate: true
+  xy: 143, 298
+  size: 86, 94
+  orig: 86, 94
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 2, 236
+  size: 95, 122
+  orig: 95, 122
+  offset: 0, 0
+  index: -1
+body3
+  rotate: true
+  xy: 2, 137
+  size: 97, 119
+  orig: 97, 119
+  offset: 0, 0
+  index: -1
+body4
+  rotate: true
+  xy: 123, 102
+  size: 97, 113
+  orig: 97, 113
+  offset: 0, 0
+  index: -1
+body5
+  rotate: true
+  xy: 126, 201
+  size: 95, 115
+  orig: 95, 115
+  offset: 0, 0
+  index: -1
+body6
+  rotate: true
+  xy: 2, 38
+  size: 97, 119
+  orig: 97, 119
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 19, 395
+  size: 50, 20
+  orig: 50, 20
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 141, 390
+  size: 51, 25
+  orig: 51, 29
+  offset: 0, 0
+  index: -1
+eyebrow
+  rotate: false
+  xy: 71, 394
+  size: 68, 21
+  orig: 69, 21
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 44, 333
+  size: 97, 55
+  orig: 97, 55
+  offset: 0, 0
+  index: -1
+hand3
+  rotate: true
+  xy: 2, 354
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 2, 408
+  size: 15, 7
+  orig: 15, 7
+  offset: 0, 0
+  index: -1

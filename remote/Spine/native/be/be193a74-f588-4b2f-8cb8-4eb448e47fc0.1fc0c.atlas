@@ -1,0 +1,153 @@
+
+B20_zombie.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1arm1
+  rotate: true
+  xy: 27, 4
+  size: 45, 71
+  orig: 45, 71
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: false
+  xy: 266, 30
+  size: 10, 29
+  orig: 10, 29
+  offset: 0, 0
+  index: -1
+1arm3
+  rotate: false
+  xy: 259, 2
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+1arm5
+  rotate: false
+  xy: 253, 30
+  size: 11, 29
+  orig: 11, 29
+  offset: 0, 0
+  index: -1
+1arm6
+  rotate: true
+  xy: 206, 2
+  size: 12, 23
+  orig: 12, 23
+  offset: 0, 0
+  index: -1
+1arm7
+  rotate: false
+  xy: 303, 12
+  size: 21, 24
+  orig: 23, 24
+  offset: 2, 0
+  index: -1
+1body
+  rotate: true
+  xy: 219, 61
+  size: 65, 64
+  orig: 65, 68
+  offset: 0, 4
+  index: -1
+1chin1
+  rotate: true
+  xy: 206, 16
+  size: 33, 22
+  orig: 33, 22
+  offset: 0, 0
+  index: -1
+1chin2
+  rotate: false
+  xy: 100, 5
+  size: 52, 44
+  orig: 52, 44
+  offset: 0, 0
+  index: -1
+1foot1
+  rotate: true
+  xy: 2, 3
+  size: 46, 23
+  orig: 46, 23
+  offset: 0, 0
+  index: -1
+1foot2
+  rotate: true
+  xy: 186, 11
+  size: 38, 18
+  orig: 38, 18
+  offset: 0, 0
+  index: -1
+1hand1
+  rotate: false
+  xy: 231, 2
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+1hand2
+  rotate: false
+  xy: 328, 44
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+1hand3
+  rotate: false
+  xy: 302, 38
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 285, 65
+  size: 58, 61
+  orig: 58, 61
+  offset: 0, 0
+  index: -1
+1kua
+  rotate: true
+  xy: 154, 9
+  size: 40, 30
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: false
+  xy: 278, 32
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+1leg4
+  rotate: false
+  xy: 230, 30
+  size: 21, 29
+  orig: 21, 29
+  offset: 0, 0
+  index: -1
+1leg6
+  rotate: false
+  xy: 326, 14
+  size: 20, 22
+  orig: 21, 24
+  offset: 1, 1
+  index: -1
+1leg8
+  rotate: false
+  xy: 282, 4
+  size: 19, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+fx01
+  rotate: true
+  xy: 2, 51
+  size: 75, 215
+  orig: 75, 216
+  offset: 0, 1
+  index: -1

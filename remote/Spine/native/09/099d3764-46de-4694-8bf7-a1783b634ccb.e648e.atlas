@@ -1,0 +1,48 @@
+
+37_plant.png
+size: 559,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skin_1/body1
+  rotate: true
+  xy: 2, 2
+  size: 149, 181
+  orig: 151, 183
+  offset: 1, 1
+  index: -1
+skin_1/eye1
+  rotate: false
+  xy: 477, 3
+  size: 80, 34
+  orig: 82, 36
+  offset: 1, 1
+  index: -1
+skin_2/body2
+  rotate: true
+  xy: 185, 2
+  size: 149, 157
+  orig: 151, 159
+  offset: 1, 1
+  index: -1
+skin_2/eye2
+  rotate: true
+  xy: 519, 71
+  size: 80, 34
+  orig: 82, 36
+  offset: 1, 1
+  index: -1
+skin_3/body3
+  rotate: true
+  xy: 344, 2
+  size: 149, 131
+  orig: 151, 133
+  offset: 1, 1
+  index: -1
+skin_3/eye3
+  rotate: true
+  xy: 477, 39
+  size: 112, 40
+  orig: 114, 42
+  offset: 1, 1
+  index: -1

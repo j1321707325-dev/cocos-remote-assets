@@ -1,0 +1,34 @@
+
+31_plant.png
+size: 314,134
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 162, 7
+  size: 125, 78
+  orig: 125, 78
+  offset: 0, 0
+  index: -1
+body1
+  rotate: true
+  xy: 2, 2
+  size: 130, 78
+  orig: 130, 78
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 82, 2
+  size: 130, 78
+  orig: 130, 78
+  offset: 0, 0
+  index: -1
+body3
+  rotate: true
+  xy: 242, 2
+  size: 130, 70
+  orig: 130, 77
+  offset: 0, 0
+  index: -1

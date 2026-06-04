@@ -1,0 +1,287 @@
+
+zjplant.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 752, 326
+  size: 185, 130
+  orig: 186, 132
+  offset: 1, 1
+  index: -1
+ball1
+  rotate: false
+  xy: 914, 269
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+ball2
+  rotate: false
+  xy: 752, 283
+  size: 41, 41
+  orig: 46, 45
+  offset: 2, 2
+  index: -1
+body1
+  rotate: true
+  xy: 910, 299
+  size: 91, 45
+  orig: 91, 45
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 884, 347
+  size: 12, 23
+  orig: 14, 23
+  offset: 2, 0
+  index: -1
+clod1
+  rotate: true
+  xy: 973, 292
+  size: 15, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+clod10
+  rotate: false
+  xy: 961, 259
+  size: 16, 11
+  orig: 16, 11
+  offset: 0, 0
+  index: -1
+clod11
+  rotate: true
+  xy: 975, 275
+  size: 15, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+clod2
+  rotate: true
+  xy: 944, 279
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+clod3
+  rotate: true
+  xy: 1001, 299
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+clod4
+  rotate: true
+  xy: 774, 262
+  size: 19, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+clod5
+  rotate: true
+  xy: 974, 327
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+clod6
+  rotate: true
+  xy: 988, 327
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+clod7
+  rotate: false
+  xy: 994, 267
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+clod8
+  rotate: true
+  xy: 884, 327
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+clod9
+  rotate: true
+  xy: 961, 272
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+guang
+  rotate: true
+  xy: 884, 392
+  size: 119, 81
+  orig: 119, 81
+  offset: 0, 0
+  index: -1
+head01
+  rotate: true
+  xy: 957, 344
+  size: 46, 45
+  orig: 46, 46
+  offset: 0, 1
+  index: -1
+shitou10
+  rotate: true
+  xy: 957, 290
+  size: 16, 14
+  orig: 20, 19
+  offset: 2, 3
+  index: -1
+shitou13
+  rotate: false
+  xy: 973, 309
+  size: 15, 15
+  orig: 20, 19
+  offset: 3, 2
+  index: -1
+shitou15
+  rotate: true
+  xy: 944, 261
+  size: 16, 15
+  orig: 20, 19
+  offset: 2, 2
+  index: -1
+shitou4
+  rotate: false
+  xy: 957, 308
+  size: 14, 16
+  orig: 20, 22
+  offset: 3, 3
+  index: -1
+shitou6
+  rotate: false
+  xy: 979, 259
+  size: 13, 14
+  orig: 20, 21
+  offset: 3, 3
+  index: -1
+shitou7
+  rotate: true
+  xy: 990, 312
+  size: 13, 10
+  orig: 20, 16
+  offset: 4, 3
+  index: -1
+tu34
+  rotate: true
+  xy: 823, 288
+  size: 36, 33
+  orig: 37, 35
+  offset: 0, 1
+  index: -1
+zha10
+  rotate: false
+  xy: 858, 290
+  size: 17, 34
+  orig: 17, 36
+  offset: 0, 1
+  index: -1
+zha11
+  rotate: true
+  xy: 814, 259
+  size: 23, 36
+  orig: 24, 38
+  offset: 1, 1
+  index: -1
+zha12
+  rotate: true
+  xy: 681, 259
+  size: 20, 37
+  orig: 21, 38
+  offset: 0, 1
+  index: -1
+zha14
+  rotate: false
+  xy: 988, 279
+  size: 12, 12
+  orig: 12, 14
+  offset: 0, 1
+  index: -1
+zha16
+  rotate: true
+  xy: 720, 259
+  size: 20, 25
+  orig: 21, 27
+  offset: 0, 1
+  index: -1
+zha2
+  rotate: false
+  xy: 884, 260
+  size: 28, 30
+  orig: 30, 32
+  offset: 1, 1
+  index: -1
+zha20
+  rotate: true
+  xy: 957, 326
+  size: 16, 15
+  orig: 18, 16
+  offset: 1, 1
+  index: -1
+zha21
+  rotate: true
+  xy: 877, 292
+  size: 32, 31
+  orig: 33, 32
+  offset: 1, 0
+  index: -1
+zha23
+  rotate: true
+  xy: 884, 361
+  size: 29, 23
+  orig: 31, 24
+  offset: 1, 0
+  index: -1
+zha24
+  rotate: false
+  xy: 852, 263
+  size: 30, 23
+  orig: 30, 25
+  offset: 0, 1
+  index: -1
+zha3
+  rotate: true
+  xy: 747, 260
+  size: 19, 25
+  orig: 21, 26
+  offset: 1, 0
+  index: -1
+zha5
+  rotate: false
+  xy: 986, 293
+  size: 13, 14
+  orig: 15, 14
+  offset: 1, 0
+  index: -1
+zha8
+  rotate: true
+  xy: 787, 263
+  size: 18, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+zha9
+  rotate: false
+  xy: 795, 284
+  size: 26, 40
+  orig: 27, 41
+  offset: 0, 1
+  index: -1
+zi
+  rotate: true
+  xy: 681, 281
+  size: 230, 69
+  orig: 231, 70
+  offset: 0, 1
+  index: -1
+

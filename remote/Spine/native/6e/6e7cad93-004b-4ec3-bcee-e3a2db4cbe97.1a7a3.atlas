@@ -1,0 +1,48 @@
+
+13_plant.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 93, 34
+  size: 57, 81
+  orig: 58, 82
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 176, 73
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 176, 59
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: true
+  xy: 176, 21
+  size: 36, 11
+  orig: 36, 11
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 89, 89
+  orig: 89, 89
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 93, 27
+  size: 5, 6
+  orig: 5, 6
+  offset: 0, 0
+  index: -1

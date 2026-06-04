@@ -1,0 +1,90 @@
+
+19_plant.png
+size: 157,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 133
+  size: 131, 153
+  orig: 133, 155
+  offset: 1, 1
+  index: -1
+ddd
+  rotate: false
+  xy: 2, 72
+  size: 58, 59
+  orig: 60, 61
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: false
+  xy: 26, 4
+  size: 8, 10
+  orig: 10, 12
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 2, 2
+  size: 10, 12
+  orig: 12, 14
+  offset: 1, 1
+  index: -1
+eye3
+  rotate: false
+  xy: 14, 2
+  size: 10, 12
+  orig: 12, 14
+  offset: 1, 1
+  index: -1
+eye4
+  rotate: false
+  xy: 36, 4
+  size: 8, 10
+  orig: 10, 12
+  offset: 1, 1
+  index: -1
+j
+  rotate: false
+  xy: 99, 74
+  size: 51, 23
+  orig: 53, 25
+  offset: 1, 1
+  index: -1
+t1
+  rotate: true
+  xy: 57, 16
+  size: 54, 50
+  orig: 56, 52
+  offset: 1, 1
+  index: -1
+t2
+  rotate: false
+  xy: 109, 33
+  size: 40, 39
+  orig: 42, 41
+  offset: 1, 1
+  index: -1
+t3
+  rotate: true
+  xy: 2, 16
+  size: 54, 53
+  orig: 56, 55
+  offset: 1, 1
+  index: -1
+y1
+  rotate: true
+  xy: 62, 83
+  size: 48, 35
+  orig: 50, 37
+  offset: 1, 1
+  index: -1
+y2
+  rotate: false
+  xy: 99, 99
+  size: 50, 32
+  orig: 52, 34
+  offset: 1, 1
+  index: -1

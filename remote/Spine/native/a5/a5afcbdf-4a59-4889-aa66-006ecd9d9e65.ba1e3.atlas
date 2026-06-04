@@ -1,0 +1,174 @@
+
+A06_boss.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 2, 2
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+arm2
+  rotate: false
+  xy: 417, 12
+  size: 16, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+arm3
+  rotate: true
+  xy: 401, 9
+  size: 19, 14
+  orig: 19, 15
+  offset: 0, 1
+  index: -1
+arm4
+  rotate: false
+  xy: 435, 13
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 653, 23
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+ch1
+  rotate: true
+  xy: 160, 15
+  size: 111, 148
+  orig: 114, 156
+  offset: 1, 8
+  index: -1
+ch2
+  rotate: true
+  xy: 2, 16
+  size: 110, 156
+  orig: 110, 156
+  offset: 0, 0
+  index: -1
+ch3
+  rotate: true
+  xy: 310, 30
+  size: 96, 138
+  orig: 99, 153
+  offset: 0, 12
+  index: -1
+cloak
+  rotate: false
+  xy: 653, 72
+  size: 51, 54
+  orig: 51, 54
+  offset: 0, 0
+  index: -1
+clothes1
+  rotate: false
+  xy: 450, 4
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+clothes2
+  rotate: true
+  xy: 22, 4
+  size: 10, 21
+  orig: 10, 21
+  offset: 0, 0
+  index: -1
+foot1
+  rotate: false
+  xy: 45, 5
+  size: 14, 9
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+foot2
+  rotate: true
+  xy: 98, 3
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: true
+  xy: 74, 2
+  size: 12, 10
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+hand2
+  rotate: false
+  xy: 108, 5
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+hand3
+  rotate: true
+  xy: 119, 7
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+head1
+  rotate: true
+  xy: 526, 45
+  size: 81, 72
+  orig: 81, 72
+  offset: 0, 0
+  index: -1
+head2
+  rotate: true
+  xy: 450, 45
+  size: 81, 74
+  orig: 81, 74
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: false
+  xy: 86, 2
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: true
+  xy: 360, 5
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: false
+  xy: 61, 3
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+leg4
+  rotate: true
+  xy: 383, 11
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: false
+  xy: 310, 4
+  size: 48, 24
+  orig: 48, 24
+  offset: 0, 0
+  index: -1
+pr1
+  rotate: false
+  xy: 600, 33
+  size: 51, 93
+  orig: 51, 93
+  offset: 0, 0
+  index: -1

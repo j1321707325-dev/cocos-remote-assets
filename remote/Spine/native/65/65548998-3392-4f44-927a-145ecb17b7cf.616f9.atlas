@@ -1,0 +1,55 @@
+
+40_plant.png
+size: 194,263
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 142
+  size: 119, 175
+  orig: 121, 177
+  offset: 1, 1
+  index: -1
+eye
+  rotate: true
+  xy: 163, 6
+  size: 67, 29
+  orig: 69, 31
+  offset: 1, 1
+  index: -1
+moh
+  rotate: false
+  xy: 2, 6
+  size: 79, 50
+  orig: 79, 52
+  offset: 0, 1
+  index: -1
+s1
+  rotate: true
+  xy: 82, 75
+  size: 65, 98
+  orig: 67, 100
+  offset: 1, 1
+  index: -1
+s2
+  rotate: false
+  xy: 2, 58
+  size: 78, 82
+  orig: 80, 84
+  offset: 1, 1
+  index: -1
+tt
+  rotate: true
+  xy: 83, 2
+  size: 71, 78
+  orig: 73, 80
+  offset: 1, 1
+  index: -1
+z
+  rotate: true
+  xy: 179, 237
+  size: 24, 12
+  orig: 26, 14
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,125 @@
+
+20FX_Cinders.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1
+  rotate: true
+  xy: 2, 25
+  size: 85, 142
+  orig: 85, 142
+  offset: 0, 0
+  index: -1
+body10
+  rotate: true
+  xy: 382, 194
+  size: 60, 142
+  orig: 62, 143
+  offset: 1, 1
+  index: -1
+body2
+  rotate: false
+  xy: 2, 112
+  size: 89, 142
+  orig: 89, 143
+  offset: 0, 1
+  index: -1
+body3
+  rotate: true
+  xy: 146, 37
+  size: 73, 143
+  orig: 73, 143
+  offset: 0, 0
+  index: -1
+body4
+  rotate: true
+  xy: 93, 179
+  size: 75, 143
+  orig: 75, 143
+  offset: 0, 0
+  index: -1
+body5
+  rotate: true
+  xy: 238, 182
+  size: 72, 142
+  orig: 72, 143
+  offset: 0, 1
+  index: -1
+body6
+  rotate: true
+  xy: 291, 43
+  size: 72, 143
+  orig: 72, 143
+  offset: 0, 0
+  index: -1
+body7
+  rotate: true
+  xy: 93, 112
+  size: 65, 142
+  orig: 67, 143
+  offset: 1, 1
+  index: -1
+body8
+  rotate: true
+  xy: 237, 117
+  size: 60, 142
+  orig: 62, 143
+  offset: 1, 1
+  index: -1
+body9
+  rotate: true
+  xy: 381, 120
+  size: 60, 142
+  orig: 62, 143
+  offset: 1, 1
+  index: -1
+di1
+  rotate: false
+  xy: 436, 15
+  size: 63, 40
+  orig: 64, 40
+  offset: 0, 0
+  index: -1
+di2
+  rotate: false
+  xy: 159, 9
+  size: 91, 26
+  orig: 91, 27
+  offset: 0, 1
+  index: -1
+eye1
+  rotate: false
+  xy: 252, 13
+  size: 45, 22
+  orig: 45, 22
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 111, 2
+  size: 46, 21
+  orig: 47, 23
+  offset: 1, 1
+  index: -1
+hair
+  rotate: false
+  xy: 299, 21
+  size: 48, 20
+  orig: 50, 21
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 436, 57
+  size: 57, 61
+  orig: 58, 61
+  offset: 0, 0
+  index: -1
+hui1
+  rotate: true
+  xy: 2, 12
+  size: 11, 107
+  orig: 11, 107
+  offset: 0, 0
+  index: -1

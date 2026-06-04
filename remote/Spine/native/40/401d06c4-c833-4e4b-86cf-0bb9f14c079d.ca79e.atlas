@@ -1,0 +1,89 @@
+137_plant_hybrid.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1fx1
+  rotate: false
+  xy: 2, 2
+  size: 21, 46
+  orig: 23, 48
+  offset: 1, 1
+  index: -1
+1fx2
+  rotate: true
+  xy: 79, 33
+  size: 15, 51
+  orig: 17, 54
+  offset: 1, 1
+  index: -1
+1fx3
+  rotate: true
+  xy: 25, 33
+  size: 15, 52
+  orig: 17, 55
+  offset: 1, 1
+  index: -1
+1fx4
+  rotate: true
+  xy: 25, 16
+  size: 15, 52
+  orig: 17, 55
+  offset: 1, 1
+  index: -1
+1head
+  rotate: false
+  xy: 2, 50
+  size: 73, 76
+  orig: 73, 76
+  offset: 0, 0
+  index: -1
+2head
+  rotate: false
+  xy: 77, 50
+  size: 73, 76
+  orig: 73, 76
+  offset: 0, 0
+  index: -1
+3head
+  rotate: false
+  xy: 152, 50
+  size: 73, 76
+  orig: 73, 76
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 123, 15
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 54, 3
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: false
+  xy: 79, 17
+  size: 42, 14
+  orig: 42, 14
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: false
+  xy: 25, 3
+  size: 27, 11
+  orig: 27, 11
+  offset: 0, 0
+  index: -1
+mouth3
+  rotate: true
+  xy: 67, 7
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,126 @@
+
+zombieNew.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Z
+  rotate: false
+  xy: 1028, 1170
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+car1
+  rotate: true
+  xy: 1347, 1158
+  size: 27, 100
+  orig: 27, 100
+  offset: 0, 0
+  index: -1
+car2
+  rotate: true
+  xy: 1449, 1159
+  size: 26, 77
+  orig: 26, 83
+  offset: 0, 6
+  index: -1
+car3
+  rotate: false
+  xy: 1549, 1212
+  size: 240, 67
+  orig: 240, 67
+  offset: 0, 0
+  index: -1
+chin
+  rotate: true
+  xy: 993, 1157
+  size: 22, 33
+  orig: 22, 33
+  offset: 0, 0
+  index: -1
+fx1
+  rotate: false
+  xy: 1791, 1222
+  size: 34, 57
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+fx2
+  rotate: false
+  xy: 1528, 1158
+  size: 65, 27
+  orig: 65, 27
+  offset: 0, 0
+  index: -1
+hair1
+  rotate: true
+  xy: 943, 1160
+  size: 19, 48
+  orig: 19, 51
+  offset: 0, 0
+  index: -1
+hair2
+  rotate: false
+  xy: 1595, 1155
+  size: 67, 55
+  orig: 67, 55
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 1728, 1162
+  size: 48, 57
+  orig: 48, 57
+  offset: 0, 0
+  index: -1
+pr1
+  rotate: false
+  xy: 1664, 1164
+  size: 62, 46
+  orig: 62, 46
+  offset: 0, 0
+  index: -1
+quilt1
+  rotate: false
+  xy: 1347, 1187
+  size: 200, 92
+  orig: 200, 92
+  offset: 0, 0
+  index: -1
+quilt2
+  rotate: false
+  xy: 943, 1181
+  size: 200, 98
+  orig: 200, 98
+  offset: 0, 0
+  index: -1
+qulit3
+  rotate: false
+  xy: 1145, 1182
+  size: 200, 97
+  orig: 200, 97
+  offset: 0, 0
+  index: -1
+wheel1
+  rotate: false
+  xy: 1787, 1162
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+wheel2
+  rotate: false
+  xy: 1787, 1162
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+wheel3
+  rotate: false
+  xy: 1787, 1162
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+

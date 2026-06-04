@@ -1,0 +1,83 @@
+
+FX3_flower.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1head1
+  rotate: false
+  xy: 30, 2
+  size: 74, 64
+  orig: 82, 72
+  offset: 4, 4
+  index: -1
+2body
+  rotate: true
+  xy: 31, 71
+  size: 20, 56
+  orig: 29, 64
+  offset: 5, 4
+  index: -1
+2ye1
+  rotate: false
+  xy: 2, 47
+  size: 26, 25
+  orig: 34, 33
+  offset: 4, 4
+  index: -1
+2ye2
+  rotate: false
+  xy: 2, 74
+  size: 27, 23
+  orig: 36, 34
+  offset: 4, 7
+  index: -1
+2ye3
+  rotate: true
+  xy: 89, 68
+  size: 23, 24
+  orig: 31, 32
+  offset: 4, 4
+  index: -1
+s1
+  rotate: false
+  xy: 43, 95
+  size: 17, 15
+  orig: 25, 23
+  offset: 4, 4
+  index: -1
+s2
+  rotate: false
+  xy: 13, 99
+  size: 13, 11
+  orig: 21, 19
+  offset: 4, 4
+  index: -1
+s3
+  rotate: false
+  xy: 84, 93
+  size: 24, 17
+  orig: 32, 25
+  offset: 4, 4
+  index: -1
+s4
+  rotate: false
+  xy: 62, 94
+  size: 20, 16
+  orig: 28, 24
+  offset: 4, 4
+  index: -1
+s5
+  rotate: false
+  xy: 2, 104
+  size: 9, 6
+  orig: 17, 14
+  offset: 4, 4
+  index: -1
+s6
+  rotate: false
+  xy: 28, 99
+  size: 13, 11
+  orig: 21, 19
+  offset: 4, 4
+  index: -1

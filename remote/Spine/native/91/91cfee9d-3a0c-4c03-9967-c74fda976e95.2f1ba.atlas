@@ -1,0 +1,174 @@
+
+49FX.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+49FX0
+  rotate: true
+  xy: 2, 12
+  size: 114, 108
+  orig: 116, 110
+  offset: 1, 1
+  index: -1
+49FX1
+  rotate: false
+  xy: 197, 40
+  size: 37, 42
+  orig: 39, 45
+  offset: 1, 2
+  index: -1
+49FX10
+  rotate: false
+  xy: 308, 64
+  size: 29, 30
+  orig: 33, 32
+  offset: 2, 1
+  index: -1
+49FX11
+  rotate: false
+  xy: 156, 83
+  size: 39, 43
+  orig: 41, 45
+  offset: 1, 1
+  index: -1
+49FX12
+  rotate: false
+  xy: 197, 84
+  size: 38, 42
+  orig: 40, 44
+  offset: 1, 1
+  index: -1
+49FX13
+  rotate: false
+  xy: 160, 2
+  size: 38, 31
+  orig: 41, 33
+  offset: 1, 1
+  index: -1
+49FX14
+  rotate: true
+  xy: 340, 39
+  size: 23, 21
+  orig: 26, 23
+  offset: 1, 1
+  index: -1
+49FX15
+  rotate: true
+  xy: 279, 2
+  size: 24, 36
+  orig: 26, 39
+  offset: 1, 1
+  index: -1
+49FX16
+  rotate: false
+  xy: 339, 64
+  size: 27, 30
+  orig: 29, 32
+  offset: 1, 1
+  index: -1
+49FX17
+  rotate: true
+  xy: 272, 93
+  size: 33, 32
+  orig: 35, 35
+  offset: 1, 2
+  index: -1
+49FX19
+  rotate: false
+  xy: 338, 96
+  size: 29, 30
+  orig: 31, 32
+  offset: 1, 1
+  index: -1
+49FX2
+  rotate: false
+  xy: 276, 60
+  size: 30, 31
+  orig: 32, 34
+  offset: 1, 2
+  index: -1
+49FX20
+  rotate: false
+  xy: 310, 31
+  size: 28, 31
+  orig: 30, 33
+  offset: 1, 1
+  index: -1
+49FX21
+  rotate: false
+  xy: 306, 96
+  size: 30, 30
+  orig: 32, 33
+  offset: 1, 1
+  index: -1
+49FX22
+  rotate: false
+  xy: 317, 2
+  size: 22, 27
+  orig: 24, 29
+  offset: 1, 1
+  index: -1
+49FX23
+  rotate: false
+  xy: 236, 43
+  size: 38, 39
+  orig: 41, 41
+  offset: 1, 1
+  index: -1
+49FX3
+  rotate: false
+  xy: 237, 90
+  size: 33, 36
+  orig: 35, 38
+  offset: 1, 1
+  index: -1
+49FX4
+  rotate: false
+  xy: 241, 4
+  size: 36, 37
+  orig: 38, 41
+  offset: 1, 2
+  index: -1
+49FX5
+  rotate: true
+  xy: 160, 35
+  size: 46, 35
+  orig: 48, 38
+  offset: 1, 2
+  index: -1
+49FX6
+  rotate: true
+  xy: 112, 72
+  size: 54, 42
+  orig: 56, 45
+  offset: 1, 2
+  index: -1
+49FX7
+  rotate: true
+  xy: 200, 3
+  size: 35, 39
+  orig: 37, 41
+  offset: 1, 1
+  index: -1
+49FX8
+  rotate: false
+  xy: 112, 24
+  size: 46, 46
+  orig: 48, 48
+  offset: 1, 1
+  index: -1
+49FX9
+  rotate: true
+  xy: 279, 28
+  size: 30, 29
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+49FX18
+  rotate: true
+  xy: 279, 28
+  size: 30, 29
+  orig: 32, 32
+  offset: 1, 1
+  index: -1

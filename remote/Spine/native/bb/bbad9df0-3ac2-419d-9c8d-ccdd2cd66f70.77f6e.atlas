@@ -1,0 +1,41 @@
+
+88_plant_hybrid.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sweet1
+  rotate: false
+  xy: 2, 2
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+sweet2
+  rotate: true
+  xy: 58, 33
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1
+sweet3
+  rotate: false
+  xy: 36, 6
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+sweet4
+  rotate: false
+  xy: 2, 37
+  size: 54, 38
+  orig: 54, 38
+  offset: 0, 0
+  index: -1
+sweet5
+  rotate: false
+  xy: 63, 4
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1

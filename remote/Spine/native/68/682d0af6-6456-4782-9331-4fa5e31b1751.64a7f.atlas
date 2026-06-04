@@ -1,0 +1,90 @@
+
+29_plant.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2eye1
+  rotate: true
+  xy: 120, 47
+  size: 16, 14
+  orig: 18, 16
+  offset: 1, 1
+  index: -1
+2eye2
+  rotate: true
+  xy: 124, 68
+  size: 16, 14
+  orig: 18, 15
+  offset: 1, 1
+  index: -1
+2eye3
+  rotate: false
+  xy: 103, 43
+  size: 15, 12
+  orig: 17, 13
+  offset: 1, 1
+  index: -1
+2head
+  rotate: true
+  xy: 55, 57
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 107, 86
+  size: 23, 40
+  orig: 23, 40
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 107, 65
+  size: 19, 15
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 83, 43
+  size: 18, 12
+  orig: 19, 14
+  offset: 1, 1
+  index: -1
+eye3
+  rotate: true
+  xy: 132, 109
+  size: 17, 10
+  orig: 18, 12
+  offset: 1, 1
+  index: -1
+eyebrow
+  rotate: false
+  xy: 55, 42
+  size: 26, 13
+  orig: 27, 15
+  offset: 0, 1
+  index: -1
+head
+  rotate: true
+  xy: 2, 40
+  size: 86, 51
+  orig: 86, 51
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: false
+  xy: 59, 2
+  size: 73, 38
+  orig: 73, 38
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: false
+  xy: 2, 12
+  size: 55, 26
+  orig: 55, 26
+  offset: 0, 0
+  index: -1

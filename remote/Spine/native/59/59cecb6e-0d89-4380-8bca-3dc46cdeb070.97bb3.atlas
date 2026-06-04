@@ -1,0 +1,83 @@
+
+02FX_Grass.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+grass1
+  rotate: false
+  xy: 2, 28
+  size: 93, 91
+  orig: 95, 91
+  offset: 1, 0
+  index: -1
+grass2
+  rotate: false
+  xy: 1102, 1167
+  size: 78, 157
+  orig: 79, 157
+  offset: 1, 0
+  index: -1
+stone1
+  rotate: false
+  xy: 2, 2
+  size: 25, 24
+  orig: 27, 26
+  offset: 1, 1
+  index: -1
+stone2
+  rotate: false
+  xy: 1102, 1114
+  size: 21, 23
+  orig: 25, 26
+  offset: 2, 1
+  index: -1
+stone3
+  rotate: false
+  xy: 1131, 1146
+  size: 22, 19
+  orig: 26, 21
+  offset: 2, 1
+  index: -1
+stone4
+  rotate: false
+  xy: 1182, 1299
+  size: 26, 25
+  orig: 28, 27
+  offset: 1, 1
+  index: -1
+stone5
+  rotate: false
+  xy: 1102, 1139
+  size: 27, 26
+  orig: 30, 28
+  offset: 2, 1
+  index: -1
+stone6
+  rotate: false
+  xy: 97, 94
+  size: 23, 25
+  orig: 25, 28
+  offset: 1, 1
+  index: -1
+turf1
+  rotate: false
+  xy: 2, 121
+  size: 1079, 162
+  orig: 1087, 163
+  offset: 0, 0
+  index: -1
+turf2
+  rotate: false
+  xy: 2, 285
+  size: 1091, 399
+  orig: 1092, 399
+  offset: 0, 0
+  index: -1
+turf3
+  rotate: false
+  xy: 2, 686
+  size: 1098, 638
+  orig: 1099, 638
+  offset: 0, 0
+  index: -1

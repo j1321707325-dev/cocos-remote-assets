@@ -1,0 +1,70 @@
+
+zjplant.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 1015, 3
+  size: 192, 120
+  orig: 192, 120
+  offset: 0, 0
+  index: -1
+body1
+  rotate: false
+  xy: 1412, 14
+  size: 200, 109
+  orig: 200, 111
+  offset: 0, 0
+  index: -1
+body2
+  rotate: false
+  xy: 1209, 13
+  size: 201, 110
+  orig: 201, 120
+  offset: 0, 0
+  index: -1
+body3
+  rotate: false
+  xy: 1614, 15
+  size: 201, 108
+  orig: 201, 119
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: false
+  xy: 1817, 24
+  size: 26, 47
+  orig: 26, 47
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: true
+  xy: 1851, 86
+  size: 37, 32
+  orig: 37, 33
+  offset: 0, 1
+  index: -1
+mouth3
+  rotate: false
+  xy: 1845, 24
+  size: 26, 47
+  orig: 26, 47
+  offset: 0, 0
+  index: -1
+mouth4
+  rotate: true
+  xy: 1873, 47
+  size: 37, 32
+  orig: 37, 33
+  offset: 0, 1
+  index: -1
+mouth5
+  rotate: true
+  xy: 1817, 73
+  size: 50, 32
+  orig: 50, 32
+  offset: 0, 0
+  index: -1
+

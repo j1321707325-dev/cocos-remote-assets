@@ -1,0 +1,146 @@
+
+107_plant_hybrid.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1fx1
+  rotate: true
+  xy: 143, 5
+  size: 36, 77
+  orig: 38, 81
+  offset: 1, 2
+  index: -1
+1fx2
+  rotate: false
+  xy: 58, 39
+  size: 28, 87
+  orig: 30, 92
+  offset: 1, 2
+  index: -1
+1fx3
+  rotate: false
+  xy: 2, 38
+  size: 27, 88
+  orig: 29, 93
+  offset: 1, 2
+  index: -1
+1fx4
+  rotate: false
+  xy: 31, 38
+  size: 25, 88
+  orig: 28, 93
+  offset: 1, 2
+  index: -1
+2body
+  rotate: true
+  xy: 2, 3
+  size: 33, 59
+  orig: 33, 59
+  offset: 0, 0
+  index: -1
+2head1
+  rotate: false
+  xy: 88, 43
+  size: 76, 83
+  orig: 76, 83
+  offset: 0, 0
+  index: -1
+2head2
+  rotate: true
+  xy: 166, 44
+  size: 82, 57
+  orig: 82, 57
+  offset: 0, 0
+  index: -1
+2head3
+  rotate: true
+  xy: 225, 63
+  size: 63, 56
+  orig: 63, 56
+  offset: 0, 0
+  index: -1
+2t
+  rotate: false
+  xy: 283, 72
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+arm1
+  rotate: false
+  xy: 97, 2
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: false
+  xy: 283, 98
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: true
+  xy: 292, 49
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 269, 2
+  size: 10, 19
+  orig: 10, 19
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: false
+  xy: 225, 45
+  size: 18, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+leaf4
+  rotate: true
+  xy: 292, 31
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+leaf5
+  rotate: true
+  xy: 269, 14
+  size: 47, 21
+  orig: 47, 21
+  offset: 0, 0
+  index: -1
+leaf6
+  rotate: true
+  xy: 245, 9
+  size: 52, 22
+  orig: 52, 22
+  offset: 0, 0
+  index: -1
+leaf7
+  rotate: true
+  xy: 122, 4
+  size: 37, 19
+  orig: 37, 19
+  offset: 0, 0
+  index: -1
+leaf8
+  rotate: true
+  xy: 222, 10
+  size: 32, 19
+  orig: 33, 19
+  offset: 0, 0
+  index: -1
+tongue
+  rotate: false
+  xy: 63, 2
+  size: 32, 35
+  orig: 32, 36
+  offset: 0, 1
+  index: -1

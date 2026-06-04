@@ -1,0 +1,168 @@
+
+zjplant.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1
+  rotate: false
+  xy: 571, 829
+  size: 131, 194
+  orig: 131, 194
+  offset: 0, 0
+  index: -1
+body2
+  rotate: false
+  xy: 704, 830
+  size: 131, 193
+  orig: 131, 193
+  offset: 0, 0
+  index: -1
+body3
+  rotate: false
+  xy: 837, 833
+  size: 131, 190
+  orig: 131, 190
+  offset: 0, 0
+  index: -1
+ci1
+  rotate: false
+  xy: 654, 786
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+ci2
+  rotate: false
+  xy: 611, 779
+  size: 41, 48
+  orig: 41, 48
+  offset: 0, 0
+  index: -1
+ci3
+  rotate: true
+  xy: 1066, 987
+  size: 36, 20
+  orig: 36, 20
+  offset: 0, 0
+  index: -1
+ci4
+  rotate: false
+  xy: 689, 786
+  size: 25, 41
+  orig: 25, 41
+  offset: 0, 0
+  index: -1
+ci5
+  rotate: false
+  xy: 571, 776
+  size: 38, 51
+  orig: 38, 51
+  offset: 0, 0
+  index: -1
+ci6
+  rotate: false
+  xy: 1048, 803
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+ci7
+  rotate: true
+  xy: 1048, 774
+  size: 27, 38
+  orig: 27, 38
+  offset: 0, 0
+  index: -1
+ci8
+  rotate: true
+  xy: 1066, 958
+  size: 27, 22
+  orig: 27, 22
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 984, 780
+  size: 61, 37
+  orig: 61, 37
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 1023, 780
+  size: 61, 23
+  orig: 61, 23
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 716, 772
+  size: 60, 15
+  orig: 60, 15
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 970, 843
+  size: 180, 94
+  orig: 181, 94
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: false
+  xy: 654, 771
+  size: 11, 13
+  orig: 11, 14
+  offset: 0, 1
+  index: -1
+mouth2
+  rotate: false
+  xy: 836, 789
+  size: 30, 39
+  orig: 30, 39
+  offset: 0, 0
+  index: -1
+tears
+  rotate: true
+  xy: 667, 776
+  size: 8, 29
+  orig: 8, 29
+  offset: 0, 0
+  index: -1
+xx1
+  rotate: true
+  xy: 868, 772
+  size: 59, 58
+  orig: 59, 58
+  offset: 0, 0
+  index: -1
+xx2
+  rotate: true
+  xy: 716, 789
+  size: 39, 58
+  orig: 39, 58
+  offset: 0, 0
+  index: -1
+xx3
+  rotate: false
+  xy: 928, 773
+  size: 26, 58
+  orig: 26, 58
+  offset: 0, 0
+  index: -1
+xx4
+  rotate: false
+  xy: 956, 773
+  size: 26, 58
+  orig: 26, 58
+  offset: 0, 0
+  index: -1
+xx5
+  rotate: true
+  xy: 776, 789
+  size: 39, 58
+  orig: 39, 58
+  offset: 0, 0
+  index: -1
+

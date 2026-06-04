@@ -1,0 +1,363 @@
+
+Dave.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 10
+  size: 113, 112
+  orig: 114, 113
+  offset: 1, 1
+  index: -1
+11
+  rotate: false
+  xy: 238, 198
+  size: 141, 140
+  orig: 142, 142
+  offset: 0, 1
+  index: -1
+图层 11
+  rotate: false
+  xy: 727, 699
+  size: 51, 27
+  orig: 51, 27
+  offset: 0, 0
+  index: -1
+图层 11 副本 4
+  rotate: true
+  xy: 250, 525
+  size: 224, 167
+  orig: 224, 168
+  offset: 0, 0
+  index: -1
+图层 14
+  rotate: true
+  xy: 346, 20
+  size: 51, 18
+  orig: 51, 18
+  offset: 0, 0
+  index: -1
+图层 14 副本 2
+  rotate: true
+  xy: 188, 2
+  size: 64, 43
+  orig: 64, 44
+  offset: 0, 0
+  index: -1
+图层 15
+  rotate: true
+  xy: 684, 55
+  size: 54, 31
+  orig: 54, 31
+  offset: 0, 0
+  index: -1
+图层 15 副本 2
+  rotate: true
+  xy: 511, 71
+  size: 63, 36
+  orig: 64, 36
+  offset: 1, 0
+  index: -1
+图层 16
+  rotate: false
+  xy: 636, 54
+  size: 26, 30
+  orig: 26, 31
+  offset: 0, 1
+  index: -1
+图层 17
+  rotate: false
+  xy: 780, 699
+  size: 43, 27
+  orig: 44, 27
+  offset: 1, 0
+  index: -1
+图层 17 副本 2
+  rotate: true
+  xy: 440, 136
+  size: 202, 109
+  orig: 202, 109
+  offset: 0, 0
+  index: -1
+图层 18 副本 2
+  rotate: true
+  xy: 670, 535
+  size: 159, 168
+  orig: 159, 168
+  offset: 0, 0
+  index: -1
+图层 19 副本 3
+  rotate: false
+  xy: 603, 53
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+图层 19 副本 4
+  rotate: false
+  xy: 805, 276
+  size: 27, 26
+  orig: 27, 27
+  offset: 0, 1
+  index: -1
+图层 21 副本 2
+  rotate: true
+  xy: 270, 73
+  size: 123, 99
+  orig: 123, 99
+  offset: 0, 0
+  index: -1
+图层 23 副本 2
+  rotate: true
+  xy: 117, 2
+  size: 120, 69
+  orig: 121, 70
+  offset: 1, 0
+  index: -1
+图层 26 副本 2
+  rotate: false
+  xy: 188, 68
+  size: 48, 54
+  orig: 49, 54
+  offset: 1, 0
+  index: -1
+图层 27 副本 2
+  rotate: false
+  xy: 419, 530
+  size: 249, 164
+  orig: 249, 164
+  offset: 0, 0
+  index: -1
+图层 29 副本 2
+  rotate: true
+  xy: 2, 403
+  size: 346, 246
+  orig: 346, 246
+  offset: 0, 0
+  index: -1
+图层 31 副本
+  rotate: false
+  xy: 660, 304
+  size: 224, 224
+  orig: 224, 224
+  offset: 0, 0
+  index: -1
+图层 31 副本 4
+  rotate: true
+  xy: 865, 729
+  size: 153, 154
+  orig: 153, 154
+  offset: 0, 0
+  index: -1
+图层 34 副本
+  rotate: true
+  xy: 840, 530
+  size: 196, 54
+  orig: 196, 55
+  offset: 0, 1
+  index: -1
+图层 6
+  rotate: true
+  xy: 551, 95
+  size: 146, 77
+  orig: 146, 77
+  offset: 0, 0
+  index: -1
+图层 7 副本 3
+  rotate: true
+  xy: 422, 696
+  size: 323, 252
+  orig: 323, 252
+  offset: 0, 0
+  index: -1
+图层 9 副本 3
+  rotate: false
+  xy: 250, 340
+  size: 408, 183
+  orig: 408, 183
+  offset: 0, 0
+  index: -1
+图层28
+  rotate: true
+  xy: 744, 229
+  size: 73, 59
+  orig: 75, 60
+  offset: 1, 0
+  index: -1
+图层29
+  rotate: false
+  xy: 676, 698
+  size: 49, 28
+  orig: 50, 29
+  offset: 0, 1
+  index: -1
+图层41
+  rotate: true
+  xy: 511, 21
+  size: 48, 36
+  orig: 49, 37
+  offset: 1, 0
+  index: -1
+图层41(2)
+  rotate: false
+  xy: 366, 11
+  size: 50, 35
+  orig: 50, 36
+  offset: 0, 0
+  index: -1
+图层57
+  rotate: true
+  xy: 440, 56
+  size: 78, 69
+  orig: 79, 70
+  offset: 1, 1
+  index: -1
+图层64
+  rotate: false
+  xy: 2, 751
+  size: 418, 268
+  orig: 418, 268
+  offset: 0, 0
+  index: -1
+图层65
+  rotate: true
+  xy: 238, 6
+  size: 190, 30
+  orig: 191, 30
+  offset: 1, 0
+  index: -1
+图层651
+  rotate: true
+  xy: 381, 121
+  size: 217, 57
+  orig: 218, 59
+  offset: 1, 1
+  index: -1
+图层66
+  rotate: false
+  xy: 689, 152
+  size: 53, 58
+  orig: 53, 58
+  offset: 0, 0
+  index: -1
+图层66(2)
+  rotate: false
+  xy: 630, 86
+  size: 52, 58
+  orig: 54, 58
+  offset: 1, 0
+  index: -1
+图层69
+  rotate: false
+  xy: 676, 884
+  size: 234, 135
+  orig: 235, 135
+  offset: 0, 0
+  index: -1
+图层71
+  rotate: false
+  xy: 676, 728
+  size: 187, 154
+  orig: 188, 154
+  offset: 0, 0
+  index: -1
+图层73
+  rotate: false
+  xy: 912, 885
+  size: 93, 134
+  orig: 94, 134
+  offset: 0, 0
+  index: -1
+图层75
+  rotate: false
+  xy: 437, 5
+  size: 65, 49
+  orig: 65, 51
+  offset: 0, 1
+  index: -1
+图层751
+  rotate: true
+  xy: 804, 161
+  size: 66, 49
+  orig: 66, 49
+  offset: 0, 0
+  index: -1
+图层77
+  rotate: true
+  xy: 551, 243
+  size: 95, 94
+  orig: 96, 94
+  offset: 1, 0
+  index: -1
+图层771
+  rotate: false
+  xy: 647, 212
+  size: 95, 90
+  orig: 96, 92
+  offset: 0, 1
+  index: -1
+图层79
+  rotate: true
+  xy: 744, 102
+  size: 65, 52
+  orig: 67, 54
+  offset: 1, 1
+  index: -1
+图层791
+  rotate: false
+  xy: 630, 146
+  size: 57, 64
+  orig: 60, 65
+  offset: 2, 0
+  index: -1
+图层81
+  rotate: true
+  xy: 270, 11
+  size: 60, 74
+  orig: 60, 76
+  offset: 0, 1
+  index: -1
+图层811
+  rotate: true
+  xy: 371, 48
+  size: 71, 64
+  orig: 72, 64
+  offset: 1, 0
+  index: -1
+坚果
+  rotate: false
+  xy: 2, 124
+  size: 234, 277
+  orig: 325, 325
+  offset: 44, 15
+  index: -1
+椭圆 2
+  rotate: false
+  xy: 684, 111
+  size: 32, 33
+  orig: 34, 34
+  offset: 1, 0
+  index: -1
+椭圆 21
+  rotate: false
+  xy: 834, 276
+  size: 27, 26
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+椭圆 3
+  rotate: false
+  xy: 549, 41
+  size: 52, 52
+  orig: 54, 55
+  offset: 1, 1
+  index: -1
+椭圆 31
+  rotate: false
+  xy: 744, 169
+  size: 58, 58
+  orig: 62, 60
+  offset: 2, 0
+  index: -1

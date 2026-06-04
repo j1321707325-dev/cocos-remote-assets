@@ -1,0 +1,62 @@
+
+26_plant.png
+size: 246,61
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1f
+  rotate: false
+  xy: 182, 26
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+1h
+  rotate: true
+  xy: 217, 21
+  size: 38, 27
+  orig: 38, 27
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 182, 14
+  size: 27, 10
+  orig: 27, 10
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 216, 12
+  size: 27, 7
+  orig: 27, 7
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 182, 6
+  size: 27, 6
+  orig: 27, 6
+  offset: 0, 0
+  index: -1
+foot
+  rotate: true
+  xy: 100, 6
+  size: 53, 80
+  orig: 53, 80
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 96, 57
+  orig: 96, 57
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 211, 17
+  size: 7, 3
+  orig: 7, 3
+  offset: 0, 0
+  index: -1

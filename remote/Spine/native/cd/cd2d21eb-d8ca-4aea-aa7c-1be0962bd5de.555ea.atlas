@@ -1,0 +1,97 @@
+
+31_plant.png
+size: 298,133
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2st
+  rotate: false
+  xy: 2, 72
+  size: 122, 59
+  orig: 122, 59
+  offset: 0, 0
+  index: -1
+2y1
+  rotate: false
+  xy: 211, 2
+  size: 65, 9
+  orig: 65, 9
+  offset: 0, 0
+  index: -1
+3st
+  rotate: false
+  xy: 126, 35
+  size: 122, 59
+  orig: 122, 59
+  offset: 0, 0
+  index: -1
+3y1
+  rotate: false
+  xy: 126, 8
+  size: 83, 25
+  orig: 83, 25
+  offset: 0, 0
+  index: -1
+4st
+  rotate: true
+  xy: 259, 13
+  size: 118, 33
+  orig: 118, 33
+  offset: 0, 0
+  index: -1
+h1
+  rotate: false
+  xy: 278, 2
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+h2
+  rotate: false
+  xy: 278, 2
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+l
+  rotate: false
+  xy: 126, 96
+  size: 131, 35
+  orig: 131, 35
+  offset: 0, 0
+  index: -1
+st
+  rotate: false
+  xy: 2, 11
+  size: 122, 59
+  orig: 122, 59
+  offset: 0, 0
+  index: -1
+y1
+  rotate: true
+  xy: 250, 43
+  size: 51, 7
+  orig: 51, 7
+  offset: 0, 0
+  index: -1
+y2
+  rotate: false
+  xy: 2, 4
+  size: 51, 5
+  orig: 51, 5
+  offset: 0, 0
+  index: -1
+y3
+  rotate: true
+  xy: 294, 80
+  size: 51, 2
+  orig: 51, 2
+  offset: 0, 0
+  index: -1
+z
+  rotate: false
+  xy: 211, 14
+  size: 46, 19
+  orig: 46, 19
+  offset: 0, 0
+  index: -1

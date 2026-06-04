@@ -1,0 +1,153 @@
+
+08_plant.png
+size: 506,125
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1
+  rotate: true
+  xy: 2, 13
+  size: 110, 164
+  orig: 110, 164
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 168, 39
+  size: 84, 154
+  orig: 85, 154
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 21, 4
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+eye11
+  rotate: true
+  xy: 382, 40
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 2, 3
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+eye22
+  rotate: true
+  xy: 365, 2
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 30, 5
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+eye33
+  rotate: true
+  xy: 387, 3
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+eye4
+  rotate: true
+  xy: 12, 3
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1
+eye44
+  rotate: false
+  xy: 404, 41
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+m1
+  rotate: false
+  xy: 365, 18
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+m2
+  rotate: false
+  xy: 324, 39
+  size: 28, 15
+  orig: 28, 15
+  offset: 0, 0
+  index: -1
+m3
+  rotate: true
+  xy: 387, 19
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+m4
+  rotate: false
+  xy: 354, 40
+  size: 26, 14
+  orig: 26, 14
+  offset: 0, 0
+  index: -1
+s1
+  rotate: true
+  xy: 324, 56
+  size: 67, 63
+  orig: 67, 63
+  offset: 0, 0
+  index: -1
+s2
+  rotate: false
+  xy: 419, 3
+  size: 63, 57
+  orig: 63, 57
+  offset: 0, 0
+  index: -1
+t
+  rotate: false
+  xy: 168, 7
+  size: 143, 30
+  orig: 143, 30
+  offset: 0, 0
+  index: -1
+t1
+  rotate: true
+  xy: 313, 5
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+t2
+  rotate: true
+  xy: 339, 5
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+z1
+  rotate: true
+  xy: 389, 62
+  size: 61, 60
+  orig: 61, 60
+  offset: 0, 0
+  index: -1
+z2
+  rotate: true
+  xy: 451, 68
+  size: 55, 53
+  orig: 55, 53
+  offset: 0, 0
+  index: -1

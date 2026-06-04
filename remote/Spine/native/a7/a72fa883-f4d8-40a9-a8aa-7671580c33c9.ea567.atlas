@@ -1,0 +1,62 @@
+
+11_plant.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 83, 42
+  size: 83, 55
+  orig: 85, 57
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: false
+  xy: 2, 4
+  size: 31, 16
+  orig: 33, 18
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 83, 28
+  size: 31, 12
+  orig: 33, 14
+  offset: 1, 1
+  index: -1
+eye3
+  rotate: false
+  xy: 90, 16
+  size: 30, 10
+  orig: 32, 12
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 2, 22
+  size: 103, 79
+  orig: 105, 81
+  offset: 1, 1
+  index: -1
+mouth1
+  rotate: true
+  xy: 61, 5
+  size: 15, 27
+  orig: 17, 29
+  offset: 1, 1
+  index: -1
+mouth2
+  rotate: true
+  xy: 35, 2
+  size: 18, 24
+  orig: 20, 26
+  offset: 1, 1
+  index: -1
+mouth3
+  rotate: true
+  xy: 122, 23
+  size: 17, 14
+  orig: 19, 16
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,27 @@
+
+01FX_Sunlight.png
+size: 340,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gy
+  rotate: false
+  xy: 2, 2
+  size: 144, 144
+  orig: 148, 148
+  offset: 2, 2
+  index: -1
+ty
+  rotate: true
+  xy: 148, 19
+  size: 127, 114
+  orig: 129, 116
+  offset: 1, 1
+  index: -1
+ty1
+  rotate: true
+  xy: 264, 70
+  size: 76, 74
+  orig: 78, 76
+  offset: 1, 1
+  index: -1

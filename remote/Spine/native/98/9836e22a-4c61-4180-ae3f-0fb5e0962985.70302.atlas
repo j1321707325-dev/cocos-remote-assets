@@ -1,0 +1,48 @@
+
+03_plant_hybrid.png
+size: 243,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1hair1
+  rotate: false
+  xy: 204, 4
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+1hair2
+  rotate: false
+  xy: 154, 2
+  size: 34, 20
+  orig: 34, 20
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 2, 3
+  size: 84, 73
+  orig: 84, 73
+  offset: 0, 0
+  index: -1
+1head2
+  rotate: true
+  xy: 88, 2
+  size: 74, 64
+  orig: 74, 64
+  offset: 0, 0
+  index: -1
+1lea2
+  rotate: true
+  xy: 154, 24
+  size: 52, 48
+  orig: 52, 48
+  offset: 0, 0
+  index: -1
+1leaf1
+  rotate: true
+  xy: 204, 31
+  size: 45, 32
+  orig: 45, 32
+  offset: 0, 0
+  index: -1

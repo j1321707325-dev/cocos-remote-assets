@@ -1,0 +1,146 @@
+
+07_plant.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 146, 6
+  size: 25, 44
+  orig: 27, 45
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 200, 56
+  size: 40, 70
+  orig: 41, 70
+  offset: 0, 0
+  index: -1
+c1
+  rotate: true
+  xy: 260, 3
+  size: 18, 23
+  orig: 20, 24
+  offset: 1, 1
+  index: -1
+c2
+  rotate: false
+  xy: 235, 2
+  size: 23, 19
+  orig: 24, 20
+  offset: 1, 1
+  index: -1
+c3
+  rotate: true
+  xy: 242, 71
+  size: 25, 20
+  orig: 26, 20
+  offset: 1, 0
+  index: -1
+c4
+  rotate: true
+  xy: 272, 104
+  size: 22, 17
+  orig: 23, 17
+  offset: 1, 0
+  index: -1
+hand1
+  rotate: false
+  xy: 235, 23
+  size: 30, 31
+  orig: 32, 33
+  offset: 1, 1
+  index: -1
+head1
+  rotate: true
+  xy: 72, 43
+  size: 83, 58
+  orig: 84, 60
+  offset: 1, 1
+  index: -1
+head2
+  rotate: true
+  xy: 2, 29
+  size: 97, 68
+  orig: 97, 69
+  offset: 0, 0
+  index: -1
+head3
+  rotate: true
+  xy: 132, 52
+  size: 74, 66
+  orig: 75, 67
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: true
+  xy: 264, 72
+  size: 24, 15
+  orig: 25, 17
+  offset: 1, 1
+  index: -1
+leaf2
+  rotate: true
+  xy: 72, 30
+  size: 11, 20
+  orig: 12, 22
+  offset: 0, 1
+  index: -1
+leaf3
+  rotate: true
+  xy: 267, 50
+  size: 20, 18
+  orig: 22, 19
+  offset: 1, 0
+  index: -1
+leaf4
+  rotate: true
+  xy: 267, 30
+  size: 18, 17
+  orig: 19, 17
+  offset: 1, 0
+  index: -1
+leaf5
+  rotate: false
+  xy: 65, 2
+  size: 55, 25
+  orig: 55, 25
+  offset: 0, 0
+  index: -1
+leaf6
+  rotate: false
+  xy: 2, 2
+  size: 61, 25
+  orig: 61, 26
+  offset: 0, 0
+  index: -1
+leaf7
+  rotate: true
+  xy: 173, 7
+  size: 43, 22
+  orig: 43, 23
+  offset: 0, 1
+  index: -1
+leaf8
+  rotate: true
+  xy: 122, 4
+  size: 37, 22
+  orig: 38, 22
+  offset: 0, 0
+  index: -1
+t
+  rotate: false
+  xy: 242, 98
+  size: 28, 28
+  orig: 30, 29
+  offset: 1, 0
+  index: -1
+tongue
+  rotate: false
+  xy: 197, 9
+  size: 36, 41
+  orig: 38, 42
+  offset: 1, 1
+  index: -1

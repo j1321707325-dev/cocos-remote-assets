@@ -1,0 +1,146 @@
+
+B08_zombie.png
+size: 392,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuizi
+  rotate: true
+  xy: 185, 2
+  size: 35, 42
+  orig: 35, 42
+  offset: 0, 0
+  index: -1
+kua
+  rotate: false
+  xy: 185, 39
+  size: 38, 39
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 67, 10
+  size: 57, 68
+  orig: 57, 68
+  offset: 0, 0
+  index: -1
+tou1
+  rotate: true
+  xy: 126, 15
+  size: 63, 57
+  orig: 66, 57
+  offset: 0, 0
+  index: -1
+tou2
+  rotate: false
+  xy: 2, 8
+  size: 63, 70
+  orig: 63, 70
+  offset: 0, 0
+  index: -1
+xiaba
+  rotate: true
+  xy: 339, 27
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+youdabi
+  rotate: false
+  xy: 371, 54
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+youdatui
+  rotate: true
+  xy: 268, 55
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: false
+  xy: 229, 4
+  size: 39, 19
+  orig: 39, 19
+  offset: 0, 0
+  index: -1
+youshou1
+  rotate: false
+  xy: 371, 29
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+youshou2
+  rotate: true
+  xy: 334, 2
+  size: 22, 24
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+youxiaobi
+  rotate: false
+  xy: 305, 2
+  size: 27, 21
+  orig: 27, 21
+  offset: 0, 0
+  index: -1
+youxiaotui
+  rotate: false
+  xy: 341, 55
+  size: 19, 23
+  orig: 19, 24
+  offset: 0, 1
+  index: -1
+zuodabi
+  rotate: true
+  xy: 270, 5
+  size: 18, 33
+  orig: 18, 33
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: true
+  xy: 307, 55
+  size: 23, 32
+  orig: 23, 32
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: false
+  xy: 229, 25
+  size: 45, 21
+  orig: 45, 21
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 276, 25
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+zuoshou1
+  rotate: false
+  xy: 308, 26
+  size: 29, 27
+  orig: 29, 27
+  offset: 0, 0
+  index: -1
+zuoxiaobi
+  rotate: false
+  xy: 225, 48
+  size: 41, 30
+  orig: 41, 30
+  offset: 0, 0
+  index: -1
+zuoxiaotui
+  rotate: false
+  xy: 360, 2
+  size: 20, 23
+  orig: 20, 24
+  offset: 0, 1
+  index: -1

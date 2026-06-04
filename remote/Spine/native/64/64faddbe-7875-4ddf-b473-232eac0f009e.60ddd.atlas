@@ -1,0 +1,90 @@
+
+10_plant.png
+size: 270,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eye1
+  rotate: false
+  xy: 2, 2
+  size: 6, 6
+  orig: 8, 8
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 2, 2
+  size: 6, 6
+  orig: 8, 8
+  offset: 1, 1
+  index: -1
+eye11
+  rotate: false
+  xy: 162, 10
+  size: 15, 20
+  orig: 17, 22
+  offset: 1, 1
+  index: -1
+eye22
+  rotate: false
+  xy: 162, 10
+  size: 15, 20
+  orig: 17, 22
+  offset: 1, 1
+  index: -1
+fff
+  rotate: true
+  xy: 117, 32
+  size: 75, 70
+  orig: 77, 72
+  offset: 1, 1
+  index: -1
+hhh
+  rotate: false
+  xy: 2, 10
+  size: 113, 97
+  orig: 115, 99
+  offset: 1, 1
+  index: -1
+nz
+  rotate: true
+  xy: 222, 14
+  size: 39, 35
+  orig: 41, 37
+  offset: 1, 1
+  index: -1
+s1
+  rotate: true
+  xy: 179, 15
+  size: 15, 8
+  orig: 17, 10
+  offset: 1, 1
+  index: -1
+s2
+  rotate: true
+  xy: 179, 15
+  size: 15, 8
+  orig: 17, 10
+  offset: 1, 1
+  index: -1
+y1
+  rotate: true
+  xy: 189, 3
+  size: 50, 31
+  orig: 50, 31
+  offset: 0, 0
+  index: -1
+y2
+  rotate: false
+  xy: 117, 3
+  size: 43, 27
+  orig: 43, 27
+  offset: 0, 0
+  index: -1
+zz
+  rotate: true
+  xy: 189, 55
+  size: 52, 79
+  orig: 55, 81
+  offset: 2, 1
+  index: -1

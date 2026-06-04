@@ -1,0 +1,69 @@
+
+34_plant.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1body
+  rotate: false
+  xy: 731, 41
+  size: 142, 104
+  orig: 142, 104
+  offset: 0, 0
+  index: -1
+1head
+  rotate: false
+  xy: 212, 14
+  size: 169, 131
+  orig: 169, 131
+  offset: 0, 0
+  index: -1
+2head
+  rotate: false
+  xy: 383, 14
+  size: 169, 131
+  orig: 169, 131
+  offset: 0, 0
+  index: -1
+3body
+  rotate: false
+  xy: 554, 34
+  size: 175, 111
+  orig: 175, 111
+  offset: 0, 0
+  index: -1
+3head
+  rotate: false
+  xy: 2, 2
+  size: 208, 143
+  orig: 209, 143
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: false
+  xy: 875, 33
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: false
+  xy: 875, 56
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+leaf3
+  rotate: true
+  xy: 731, 12
+  size: 27, 15
+  orig: 27, 15
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 875, 79
+  size: 66, 23
+  orig: 66, 23
+  offset: 0, 0
+  index: -1

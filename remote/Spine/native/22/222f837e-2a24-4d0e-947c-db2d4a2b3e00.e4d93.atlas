@@ -1,0 +1,27 @@
+
+35FX1.png
+size: 64,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+35FX1
+  rotate: false
+  xy: 2, 24
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1
+35FX2
+  rotate: false
+  xy: 2, 2
+  size: 23, 20
+  orig: 25, 22
+  offset: 1, 1
+  index: -1
+35FX3
+  rotate: false
+  xy: 2, 2
+  size: 23, 20
+  orig: 25, 22
+  offset: 1, 1
+  index: -1

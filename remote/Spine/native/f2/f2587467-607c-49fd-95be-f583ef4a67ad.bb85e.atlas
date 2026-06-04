@@ -1,0 +1,14 @@
+
+pzaBullet.png
+size: 32,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+09FXpr
+  rotate: false
+  xy: 128, 485
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+

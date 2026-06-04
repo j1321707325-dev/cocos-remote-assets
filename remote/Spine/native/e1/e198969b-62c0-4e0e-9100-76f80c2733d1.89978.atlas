@@ -1,0 +1,77 @@
+
+pzaBullet.png
+size: 64,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+04FX1
+  rotate: true
+  xy: 1190, 184
+  size: 7, 6
+  orig: 15, 15
+  offset: 4, 5
+  index: -1
+04FX2
+  rotate: false
+  xy: 1198, 185
+  size: 6, 6
+  orig: 14, 14
+  offset: 4, 4
+  index: -1
+04FX3
+  rotate: false
+  xy: 1198, 177
+  size: 5, 6
+  orig: 13, 14
+  offset: 4, 4
+  index: -1
+4FX1
+  rotate: true
+  xy: 1167, 176
+  size: 12, 10
+  orig: 20, 18
+  offset: 4, 4
+  index: -1
+4FX2
+  rotate: false
+  xy: 1199, 196
+  size: 6, 6
+  orig: 14, 14
+  offset: 4, 4
+  index: -1
+4FX3
+  rotate: false
+  xy: 1190, 193
+  size: 7, 9
+  orig: 15, 17
+  offset: 4, 4
+  index: -1
+4FX4
+  rotate: false
+  xy: 1167, 190
+  size: 12, 12
+  orig: 20, 20
+  offset: 4, 4
+  index: -1
+4FX5
+  rotate: true
+  xy: 1179, 175
+  size: 13, 9
+  orig: 21, 17
+  offset: 4, 4
+  index: -1
+4FX6
+  rotate: false
+  xy: 1190, 175
+  size: 6, 7
+  orig: 14, 15
+  offset: 4, 4
+  index: -1
+4FX7
+  rotate: true
+  xy: 1181, 192
+  size: 10, 7
+  orig: 18, 15
+  offset: 4, 4
+  index: -1
+

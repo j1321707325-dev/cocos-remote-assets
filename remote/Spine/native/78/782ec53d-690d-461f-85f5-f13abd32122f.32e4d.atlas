@@ -1,0 +1,55 @@
+
+22_plant.png
+size: 512,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1
+  rotate: false
+  xy: 2, 9
+  size: 148, 52
+  orig: 150, 54
+  offset: 1, 1
+  index: -1
+body2
+  rotate: true
+  xy: 190, 5
+  size: 24, 38
+  orig: 26, 40
+  offset: 1, 1
+  index: -1
+body3
+  rotate: true
+  xy: 152, 2
+  size: 27, 36
+  orig: 29, 38
+  offset: 1, 1
+  index: -1
+body4
+  rotate: true
+  xy: 230, 9
+  size: 23, 33
+  orig: 25, 35
+  offset: 1, 1
+  index: -1
+body5
+  rotate: true
+  xy: 228, 34
+  size: 27, 33
+  orig: 29, 35
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: false
+  xy: 152, 47
+  size: 74, 14
+  orig: 76, 16
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 152, 31
+  size: 74, 14
+  orig: 76, 16
+  offset: 1, 1
+  index: -1

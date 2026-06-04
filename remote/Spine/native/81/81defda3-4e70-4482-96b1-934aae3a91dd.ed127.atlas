@@ -1,0 +1,447 @@
+
+02_plant.png
+size: 488,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1bead
+  rotate: false
+  xy: 139, 5
+  size: 45, 39
+  orig: 45, 39
+  offset: 0, 0
+  index: -1
+1body
+  rotate: false
+  xy: 80, 3
+  size: 19, 33
+  orig: 19, 33
+  offset: 0, 0
+  index: -1
+1cloak
+  rotate: true
+  xy: 261, 48
+  size: 59, 50
+  orig: 59, 50
+  offset: 0, 0
+  index: -1
+1hair1
+  rotate: false
+  xy: 186, 9
+  size: 46, 36
+  orig: 46, 37
+  offset: 0, 0
+  index: -1
+1hair2
+  rotate: false
+  xy: 80, 38
+  size: 21, 69
+  orig: 21, 69
+  offset: 0, 0
+  index: -1
+1hair3
+  rotate: true
+  xy: 234, 13
+  size: 32, 59
+  orig: 32, 59
+  offset: 0, 0
+  index: -1
+1head
+  rotate: true
+  xy: 169, 47
+  size: 60, 44
+  orig: 60, 44
+  offset: 0, 0
+  index: -1
+1leaf1
+  rotate: true
+  xy: 103, 46
+  size: 61, 31
+  orig: 61, 31
+  offset: 0, 0
+  index: -1
+1leaf2
+  rotate: true
+  xy: 345, 3
+  size: 46, 20
+  orig: 46, 20
+  offset: 0, 0
+  index: -1
+1mouth
+  rotate: false
+  xy: 2, 2
+  size: 41, 13
+  orig: 41, 13
+  offset: 0, 0
+  index: -1
+1mouth3
+  rotate: true
+  xy: 122, 3
+  size: 41, 15
+  orig: 41, 15
+  offset: 0, 0
+  index: -1
+1petals1
+  rotate: true
+  xy: 45, 2
+  size: 13, 33
+  orig: 13, 33
+  offset: 0, 0
+  index: -1
+1petals10
+  rotate: true
+  xy: 252, 2
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+1petals11
+  rotate: false
+  xy: 423, 74
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+1petals12
+  rotate: true
+  xy: 473, 29
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+1petals13
+  rotate: true
+  xy: 409, 11
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+1petals14
+  rotate: false
+  xy: 269, 2
+  size: 15, 9
+  orig: 15, 9
+  offset: 0, 0
+  index: -1
+1petals15
+  rotate: false
+  xy: 438, 27
+  size: 15, 10
+  orig: 15, 10
+  offset: 0, 0
+  index: -1
+1petals16
+  rotate: false
+  xy: 438, 80
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+1petals17
+  rotate: false
+  xy: 453, 2
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+1petals18
+  rotate: false
+  xy: 474, 45
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+1petals19
+  rotate: true
+  xy: 472, 17
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+1petals2
+  rotate: true
+  xy: 381, 31
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+1petals20
+  rotate: true
+  xy: 438, 66
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+1petals21
+  rotate: true
+  xy: 456, 51
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+1petals3
+  rotate: true
+  xy: 367, 9
+  size: 19, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+1petals4
+  rotate: false
+  xy: 438, 94
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+1petals5
+  rotate: false
+  xy: 456, 34
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+1petals6
+  rotate: false
+  xy: 475, 73
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+1petals7
+  rotate: false
+  xy: 476, 91
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+1petals8
+  rotate: false
+  xy: 411, 31
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+1petals9
+  rotate: true
+  xy: 393, 2
+  size: 7, 13
+  orig: 7, 13
+  offset: 0, 0
+  index: -1
+1red
+  rotate: false
+  xy: 103, 40
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+1yun
+  rotate: false
+  xy: 313, 51
+  size: 108, 56
+  orig: 108, 56
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 101, 3
+  size: 19, 33
+  orig: 19, 33
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 295, 18
+  size: 28, 13
+  orig: 28, 13
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 310, 18
+  size: 28, 10
+  orig: 28, 14
+  offset: 0, 1
+  index: -1
+eye3
+  rotate: false
+  xy: 186, 3
+  size: 26, 4
+  orig: 26, 10
+  offset: 0, 3
+  index: -1
+fx1
+  rotate: true
+  xy: 2, 17
+  size: 90, 76
+  orig: 92, 78
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 215, 47
+  size: 60, 44
+  orig: 60, 44
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: true
+  xy: 136, 46
+  size: 61, 31
+  orig: 61, 31
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 322, 3
+  size: 46, 21
+  orig: 46, 21
+  offset: 0, 0
+  index: -1
+petals1
+  rotate: false
+  xy: 422, 12
+  size: 14, 17
+  orig: 14, 33
+  offset: 0, 0
+  index: -1
+petals10
+  rotate: true
+  xy: 455, 22
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+petals11
+  rotate: false
+  xy: 423, 57
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+petals12
+  rotate: true
+  xy: 423, 40
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+petals13
+  rotate: true
+  xy: 397, 31
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+petals14
+  rotate: false
+  xy: 234, 2
+  size: 16, 9
+  orig: 16, 9
+  offset: 0, 0
+  index: -1
+petals15
+  rotate: false
+  xy: 438, 15
+  size: 15, 10
+  orig: 15, 10
+  offset: 0, 0
+  index: -1
+petals16
+  rotate: true
+  xy: 423, 91
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+petals17
+  rotate: true
+  xy: 474, 60
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+petals18
+  rotate: true
+  xy: 438, 2
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+petals19
+  rotate: false
+  xy: 466, 2
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+petals2
+  rotate: false
+  xy: 301, 2
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+petals20
+  rotate: true
+  xy: 457, 95
+  size: 12, 17
+  orig: 12, 17
+  offset: 0, 0
+  index: -1
+petals21
+  rotate: true
+  xy: 438, 52
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+petals3
+  rotate: true
+  xy: 367, 30
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+petals4
+  rotate: true
+  xy: 393, 11
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+petals5
+  rotate: false
+  xy: 457, 78
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+petals6
+  rotate: true
+  xy: 456, 64
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+petals7
+  rotate: true
+  xy: 438, 39
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+petals8
+  rotate: false
+  xy: 380, 9
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+petals9
+  rotate: true
+  xy: 286, 3
+  size: 8, 13
+  orig: 8, 13
+  offset: 0, 0
+  index: -1

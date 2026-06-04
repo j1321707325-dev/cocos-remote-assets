@@ -1,0 +1,160 @@
+
+62_plant_hybrid.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1fx1
+  rotate: false
+  xy: 2, 60
+  size: 186, 180
+  orig: 190, 184
+  offset: 2, 2
+  index: -1
+1hair1
+  rotate: false
+  xy: 458, 106
+  size: 46, 29
+  orig: 46, 29
+  offset: 0, 0
+  index: -1
+1hat1
+  rotate: true
+  xy: 443, 2
+  size: 70, 61
+  orig: 70, 61
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 190, 122
+  size: 132, 118
+  orig: 136, 122
+  offset: 2, 2
+  index: -1
+1pi1
+  rotate: false
+  xy: 190, 53
+  size: 119, 67
+  orig: 119, 67
+  offset: 0, 0
+  index: -1
+1pi2
+  rotate: false
+  xy: 322, 50
+  size: 119, 64
+  orig: 119, 64
+  offset: 0, 0
+  index: -1
+1pi3
+  rotate: false
+  xy: 324, 116
+  size: 132, 58
+  orig: 132, 58
+  offset: 0, 0
+  index: -1
+1pi4
+  rotate: false
+  xy: 324, 176
+  size: 132, 64
+  orig: 132, 64
+  offset: 0, 0
+  index: -1
+1pihou1
+  rotate: false
+  xy: 2, 4
+  size: 92, 54
+  orig: 92, 54
+  offset: 0, 0
+  index: -1
+1pihou2
+  rotate: true
+  xy: 458, 137
+  size: 103, 48
+  orig: 104, 49
+  offset: 0, 0
+  index: -1
+1pihou3
+  rotate: false
+  xy: 96, 20
+  size: 87, 38
+  orig: 88, 39
+  offset: 0, 0
+  index: -1
+1pihou4
+  rotate: false
+  xy: 185, 13
+  size: 75, 38
+  orig: 77, 38
+  offset: 2, 0
+  index: -1
+biyan1
+  rotate: true
+  xy: 506, 119
+  size: 7, 3
+  orig: 8, 3
+  offset: 1, 0
+  index: -1
+biyan2
+  rotate: true
+  xy: 506, 119
+  size: 7, 3
+  orig: 8, 3
+  offset: 1, 0
+  index: -1
+shengti
+  rotate: false
+  xy: 443, 74
+  size: 13, 40
+  orig: 20, 48
+  offset: 5, 4
+  index: -1
+yanji1
+  rotate: true
+  xy: 311, 86
+  size: 7, 8
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+yanji2
+  rotate: true
+  xy: 311, 86
+  size: 7, 8
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+youyue
+  rotate: false
+  xy: 262, 26
+  size: 41, 25
+  orig: 52, 42
+  offset: 7, 7
+  index: -1
+zhayanjing1
+  rotate: true
+  xy: 506, 128
+  size: 7, 4
+  orig: 8, 4
+  offset: 1, 0
+  index: -1
+zhayanjing2
+  rotate: true
+  xy: 506, 128
+  size: 7, 4
+  orig: 8, 4
+  offset: 1, 0
+  index: -1
+zui
+  rotate: true
+  xy: 311, 95
+  size: 25, 9
+  orig: 30, 13
+  offset: 3, 2
+  index: -1
+zuoyue
+  rotate: false
+  xy: 458, 79
+  size: 42, 25
+  orig: 57, 41
+  offset: 7, 8
+  index: -1

@@ -1,0 +1,69 @@
+
+35_plant.png
+size: 289,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 5
+  size: 148, 150
+  orig: 148, 150
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 252, 2
+  size: 10, 10
+  orig: 12, 12
+  offset: 1, 1
+  index: -1
+eye11
+  rotate: true
+  xy: 252, 14
+  size: 32, 27
+  orig: 34, 29
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 152, 4
+  size: 12, 11
+  orig: 14, 14
+  offset: 1, 1
+  index: -1
+eye22
+  rotate: false
+  xy: 211, 9
+  size: 39, 37
+  orig: 41, 39
+  offset: 1, 1
+  index: -1
+s
+  rotate: false
+  xy: 211, 48
+  size: 65, 44
+  orig: 67, 46
+  offset: 1, 1
+  index: -1
+xg
+  rotate: false
+  xy: 152, 17
+  size: 57, 75
+  orig: 59, 77
+  offset: 1, 1
+  index: -1
+ys
+  rotate: false
+  xy: 152, 94
+  size: 73, 61
+  orig: 75, 63
+  offset: 1, 1
+  index: -1
+yz
+  rotate: false
+  xy: 227, 94
+  size: 60, 61
+  orig: 62, 63
+  offset: 1, 1
+  index: -1

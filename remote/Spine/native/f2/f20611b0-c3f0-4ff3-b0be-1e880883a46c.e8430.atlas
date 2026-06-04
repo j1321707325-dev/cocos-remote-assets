@@ -1,0 +1,34 @@
+
+34_plant_hybrid.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1pen1
+  rotate: true
+  xy: 235, 23
+  size: 100, 82
+  orig: 100, 82
+  offset: 0, 0
+  index: -1
+1pen2
+  rotate: true
+  xy: 135, 2
+  size: 121, 98
+  orig: 121, 99
+  offset: 0, 0
+  index: -1
+1pen3
+  rotate: true
+  xy: 319, 23
+  size: 100, 82
+  orig: 104, 86
+  offset: 2, 2
+  index: -1
+flower
+  rotate: false
+  xy: 2, 15
+  size: 131, 108
+  orig: 131, 108
+  offset: 0, 0
+  index: -1

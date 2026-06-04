@@ -1,0 +1,139 @@
+
+26_zombie_hybrid.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1bed1
+  rotate: false
+  xy: 2, 123
+  size: 263, 131
+  orig: 263, 131
+  offset: 0, 0
+  index: -1
+1bed2
+  rotate: false
+  xy: 267, 123
+  size: 263, 131
+  orig: 263, 131
+  offset: 0, 0
+  index: -1
+1bed3
+  rotate: false
+  xy: 532, 124
+  size: 256, 130
+  orig: 256, 130
+  offset: 0, 0
+  index: -1
+1body1
+  rotate: false
+  xy: 621, 52
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+1car1
+  rotate: false
+  xy: 624, 4
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+1car2
+  rotate: false
+  xy: 672, 4
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+1car3
+  rotate: false
+  xy: 693, 76
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+1car4
+  rotate: false
+  xy: 720, 28
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+1eye1
+  rotate: false
+  xy: 464, 34
+  size: 74, 87
+  orig: 74, 87
+  offset: 0, 0
+  index: -1
+1hand1
+  rotate: false
+  xy: 203, 4
+  size: 23, 24
+  orig: 25, 24
+  offset: 2, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 102, 14
+  size: 99, 107
+  orig: 99, 107
+  offset: 0, 0
+  index: -1
+1pr1
+  rotate: false
+  xy: 576, 7
+  size: 46, 40
+  orig: 46, 40
+  offset: 0, 0
+  index: -1
+1put1
+  rotate: true
+  xy: 2, 13
+  size: 108, 98
+  orig: 108, 98
+  offset: 0, 0
+  index: -1
+1quilt1
+  rotate: true
+  xy: 203, 30
+  size: 91, 85
+  orig: 94, 85
+  offset: 0, 0
+  index: -1
+1quilt2
+  rotate: true
+  xy: 290, 30
+  size: 91, 85
+  orig: 94, 85
+  offset: 0, 0
+  index: -1
+1quilt3
+  rotate: true
+  xy: 377, 30
+  size: 91, 85
+  orig: 94, 85
+  offset: 0, 0
+  index: -1
+Z
+  rotate: true
+  xy: 102, 2
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+fx1
+  rotate: false
+  xy: 576, 49
+  size: 43, 73
+  orig: 43, 78
+  offset: 0, 0
+  index: -1
+fx2
+  rotate: true
+  xy: 540, 41
+  size: 81, 34
+  orig: 81, 34
+  offset: 0, 0
+  index: -1

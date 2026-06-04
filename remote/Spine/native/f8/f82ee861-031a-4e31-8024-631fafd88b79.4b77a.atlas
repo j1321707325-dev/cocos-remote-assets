@@ -1,0 +1,146 @@
+
+13_plant_hybrid.png
+size: 448,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 91, 32
+  size: 44, 80
+  orig: 44, 80
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 173, 33
+  size: 43, 77
+  orig: 43, 77
+  offset: 0, 0
+  index: -1
+arm1
+  rotate: false
+  xy: 381, 23
+  size: 65, 53
+  orig: 65, 53
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 162, 13
+  size: 17, 46
+  orig: 17, 46
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 407, 6
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 422, 7
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 162, 5
+  size: 27, 6
+  orig: 27, 6
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 3
+  size: 73, 87
+  orig: 73, 87
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: true
+  xy: 210, 2
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 333, 47
+  size: 29, 25
+  orig: 29, 25
+  offset: 0, 0
+  index: -1
+light
+  rotate: false
+  xy: 277, 2
+  size: 67, 36
+  orig: 69, 38
+  offset: 1, 1
+  index: -1
+love1
+  rotate: true
+  xy: 346, 22
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1
+love2
+  rotate: true
+  xy: 249, 3
+  size: 28, 26
+  orig: 28, 26
+  offset: 0, 0
+  index: -1
+love3
+  rotate: false
+  xy: 346, 2
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+love4
+  rotate: true
+  xy: 360, 54
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+love5
+  rotate: false
+  xy: 383, 2
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+love6
+  rotate: true
+  xy: 366, 4
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 191, 2
+  size: 9, 5
+  orig: 9, 5
+  offset: 0, 0
+  index: -1
+pr1
+  rotate: false
+  xy: 91, 3
+  size: 69, 27
+  orig: 69, 27
+  offset: 0, 0
+  index: -1
+pr2
+  rotate: true
+  xy: 252, 40
+  size: 36, 79
+  orig: 36, 79
+  offset: 0, 0
+  index: -1

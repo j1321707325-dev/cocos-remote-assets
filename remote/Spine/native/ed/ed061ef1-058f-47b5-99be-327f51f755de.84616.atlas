@@ -1,0 +1,76 @@
+
+50_plant.png
+size: 256,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2body
+  rotate: true
+  xy: 2, 5
+  size: 25, 63
+  orig: 29, 66
+  offset: 2, 2
+  index: -1
+2ye1
+  rotate: true
+  xy: 93, 5
+  size: 25, 23
+  orig: 31, 30
+  offset: 3, 4
+  index: -1
+2ye2
+  rotate: true
+  xy: 67, 3
+  size: 27, 24
+  orig: 31, 29
+  offset: 2, 1
+  index: -1
+2ye3
+  rotate: false
+  xy: 118, 6
+  size: 22, 24
+  orig: 29, 30
+  offset: 4, 3
+  index: -1
+s1
+  rotate: true
+  xy: 179, 13
+  size: 17, 14
+  orig: 17, 16
+  offset: 0, 2
+  index: -1
+s2
+  rotate: true
+  xy: 195, 17
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+s3
+  rotate: true
+  xy: 142, 6
+  size: 24, 17
+  orig: 24, 17
+  offset: 0, 0
+  index: -1
+s4
+  rotate: true
+  xy: 161, 10
+  size: 20, 16
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+s5
+  rotate: false
+  xy: 161, 2
+  size: 9, 6
+  orig: 9, 6
+  offset: 0, 0
+  index: -1
+s6
+  rotate: true
+  xy: 195, 2
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1

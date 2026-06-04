@@ -1,0 +1,62 @@
+
+05_light.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light1
+  rotate: false
+  xy: 2, 176
+  size: 221, 221
+  orig: 231, 231
+  offset: 5, 5
+  index: -1
+light2
+  rotate: false
+  xy: 195, 48
+  size: 218, 126
+  orig: 231, 138
+  offset: 6, 6
+  index: -1
+light3
+  rotate: false
+  xy: 2, 2
+  size: 191, 172
+  orig: 203, 185
+  offset: 6, 6
+  index: -1
+stars1
+  rotate: false
+  xy: 392, 345
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+stars2
+  rotate: false
+  xy: 392, 355
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+stars3
+  rotate: false
+  xy: 392, 383
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+stars4
+  rotate: true
+  xy: 392, 368
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+white
+  rotate: false
+  xy: 225, 232
+  size: 165, 165
+  orig: 171, 171
+  offset: 3, 3
+  index: -1

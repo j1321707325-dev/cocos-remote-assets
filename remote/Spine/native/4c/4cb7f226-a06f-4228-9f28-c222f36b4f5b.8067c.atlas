@@ -1,0 +1,160 @@
+
+B17_zombie2.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10pr
+  rotate: true
+  xy: 2, 50
+  size: 73, 68
+  orig: 74, 70
+  offset: 1, 1
+  index: -1
+1hand3
+  rotate: true
+  xy: 72, 50
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+1hat1
+  rotate: true
+  xy: 72, 71
+  size: 52, 31
+  orig: 52, 31
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 40, 4
+  size: 53, 44
+  orig: 53, 44
+  offset: 0, 0
+  index: -1
+1mouth
+  rotate: true
+  xy: 141, 87
+  size: 36, 22
+  orig: 36, 22
+  offset: 0, 0
+  index: -1
+arm1
+  rotate: true
+  xy: 208, 68
+  size: 24, 32
+  orig: 24, 32
+  offset: 0, 0
+  index: -1
+arm2
+  rotate: false
+  xy: 189, 32
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1
+arm3
+  rotate: false
+  xy: 165, 87
+  size: 16, 36
+  orig: 16, 36
+  offset: 0, 0
+  index: -1
+arm4
+  rotate: true
+  xy: 132, 50
+  size: 20, 30
+  orig: 20, 30
+  offset: 0, 0
+  index: -1
+arm5
+  rotate: false
+  xy: 172, 23
+  size: 15, 25
+  orig: 15, 25
+  offset: 0, 0
+  index: -1
+body1
+  rotate: true
+  xy: 95, 5
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 105, 72
+  size: 51, 34
+  orig: 51, 34
+  offset: 0, 0
+  index: -1
+foot1
+  rotate: true
+  xy: 147, 10
+  size: 38, 23
+  orig: 38, 23
+  offset: 0, 0
+  index: -1
+foot2
+  rotate: true
+  xy: 164, 50
+  size: 35, 23
+  orig: 35, 23
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: true
+  xy: 208, 94
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+hand2
+  rotate: false
+  xy: 183, 89
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+hand4
+  rotate: true
+  xy: 189, 2
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: true
+  xy: 208, 38
+  size: 28, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: true
+  xy: 100, 51
+  size: 18, 30
+  orig: 18, 30
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: true
+  xy: 218, 11
+  size: 25, 28
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+leg4
+  rotate: false
+  xy: 189, 63
+  size: 17, 24
+  orig: 19, 34
+  offset: 0, 0
+  index: -1
+pr2
+  rotate: true
+  xy: 2, 3
+  size: 45, 36
+  orig: 45, 36
+  offset: 0, 0
+  index: -1

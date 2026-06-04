@@ -1,0 +1,69 @@
+
+01FX_blow2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+17pra3
+  rotate: false
+  xy: 2, 2
+  size: 254, 199
+  orig: 254, 199
+  offset: 0, 0
+  index: -1
+17prb3
+  rotate: true
+  xy: 258, 111
+  size: 90, 140
+  orig: 90, 140
+  offset: 0, 0
+  index: -1
+17prz1
+  rotate: false
+  xy: 400, 85
+  size: 103, 116
+  orig: 103, 116
+  offset: 0, 0
+  index: -1
+17prz6
+  rotate: true
+  xy: 342, 42
+  size: 67, 55
+  orig: 67, 55
+  offset: 0, 0
+  index: -1
+17prz7
+  rotate: false
+  xy: 258, 41
+  size: 82, 68
+  orig: 82, 68
+  offset: 0, 0
+  index: -1
+1teats
+  rotate: false
+  xy: 399, 15
+  size: 33, 29
+  orig: 33, 29
+  offset: 0, 0
+  index: -1
+yanwu0
+  rotate: false
+  xy: 399, 46
+  size: 47, 37
+  orig: 47, 37
+  offset: 0, 0
+  index: -1
+yanwu1
+  rotate: false
+  xy: 342, 17
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+yanwu2
+  rotate: false
+  xy: 448, 46
+  size: 38, 37
+  orig: 39, 37
+  offset: 0, 0
+  index: -1

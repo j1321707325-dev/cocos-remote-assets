@@ -1,0 +1,104 @@
+
+84_plant_hybrid.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 38, 9
+  size: 17, 46
+  orig: 17, 46
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 92, 19
+  size: 27, 7
+  orig: 27, 7
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 38, 2
+  size: 26, 5
+  orig: 26, 5
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 66, 3
+  size: 26, 4
+  orig: 26, 4
+  offset: 0, 0
+  index: -1
+hair1
+  rotate: true
+  xy: 191, 65
+  size: 61, 36
+  orig: 61, 36
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: false
+  xy: 121, 6
+  size: 45, 54
+  orig: 45, 54
+  offset: 0, 0
+  index: -1
+hand2
+  rotate: false
+  xy: 138, 63
+  size: 51, 63
+  orig: 52, 65
+  offset: 1, 0
+  index: -1
+hand3
+  rotate: false
+  xy: 168, 11
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+hand4
+  rotate: false
+  xy: 93, 62
+  size: 43, 64
+  orig: 43, 65
+  offset: 0, 0
+  index: -1
+head1
+  rotate: true
+  xy: 211, 14
+  size: 49, 47
+  orig: 49, 47
+  offset: 0, 0
+  index: -1
+head2
+  rotate: true
+  xy: 2, 28
+  size: 98, 89
+  orig: 98, 89
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: true
+  xy: 2, 4
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 20, 4
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: true
+  xy: 86, 17
+  size: 9, 4
+  orig: 9, 4
+  offset: 0, 0
+  index: -1

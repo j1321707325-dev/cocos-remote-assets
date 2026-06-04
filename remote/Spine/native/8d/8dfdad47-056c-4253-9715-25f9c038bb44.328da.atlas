@@ -1,0 +1,139 @@
+
+24FX_Ginders.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+car1
+  rotate: false
+  xy: 2, 302
+  size: 291, 208
+  orig: 291, 208
+  offset: 0, 0
+  index: -1
+car10
+  rotate: false
+  xy: 187, 63
+  size: 97, 97
+  orig: 98, 97
+  offset: 1, 0
+  index: -1
+car11
+  rotate: true
+  xy: 836, 8
+  size: 44, 50
+  orig: 46, 51
+  offset: 1, 1
+  index: -1
+car12
+  rotate: false
+  xy: 187, 2
+  size: 36, 28
+  orig: 37, 29
+  offset: 1, 1
+  index: -1
+car2
+  rotate: false
+  xy: 295, 303
+  size: 290, 207
+  orig: 291, 208
+  offset: 1, 1
+  index: -1
+car3
+  rotate: true
+  xy: 587, 220
+  size: 290, 183
+  orig: 291, 184
+  offset: 1, 1
+  index: -1
+car4
+  rotate: true
+  xy: 295, 11
+  size: 290, 173
+  orig: 291, 173
+  offset: 1, 0
+  index: -1
+car5
+  rotate: true
+  xy: 2, 17
+  size: 283, 183
+  orig: 284, 183
+  offset: 1, 0
+  index: -1
+car6
+  rotate: false
+  xy: 586, 54
+  size: 251, 164
+  orig: 252, 165
+  offset: 1, 1
+  index: -1
+car7
+  rotate: true
+  xy: 772, 292
+  size: 218, 146
+  orig: 219, 147
+  offset: 1, 1
+  index: -1
+car8
+  rotate: true
+  xy: 470, 135
+  size: 166, 114
+  orig: 167, 115
+  offset: 1, 1
+  index: -1
+car9
+  rotate: true
+  xy: 187, 162
+  size: 138, 104
+  orig: 138, 105
+  offset: 0, 1
+  index: -1
+di1
+  rotate: true
+  xy: 839, 195
+  size: 95, 61
+  orig: 96, 61
+  offset: 0, 0
+  index: -1
+di2
+  rotate: false
+  xy: 187, 32
+  size: 100, 29
+  orig: 100, 29
+  offset: 0, 0
+  index: -1
+di6
+  rotate: false
+  xy: 568, 30
+  size: 266, 22
+  orig: 267, 22
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 772, 225
+  size: 65, 33
+  orig: 66, 33
+  offset: 1, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 839, 160
+  size: 65, 33
+  orig: 66, 33
+  offset: 1, 0
+  index: -1
+head
+  rotate: true
+  xy: 470, 27
+  size: 106, 96
+  orig: 107, 97
+  offset: 1, 1
+  index: -1
+hui1
+  rotate: true
+  xy: 568, 8
+  size: 20, 98
+  orig: 20, 98
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+08_plant_hybrid.png
+size: 245,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1eyebrow1
+  rotate: true
+  xy: 159, 2
+  size: 22, 14
+  orig: 22, 14
+  offset: 0, 0
+  index: -1
+1eyebrow2
+  rotate: true
+  xy: 224, 20
+  size: 14, 9
+  orig: 14, 9
+  offset: 0, 0
+  index: -1
+1gun1
+  rotate: true
+  xy: 124, 26
+  size: 64, 43
+  orig: 64, 43
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 3
+  size: 87, 120
+  orig: 87, 120
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 169, 32
+  size: 40, 58
+  orig: 40, 58
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: true
+  xy: 192, 3
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+shoubi
+  rotate: true
+  xy: 211, 52
+  size: 38, 32
+  orig: 38, 32
+  offset: 0, 0
+  index: -1
+you
+  rotate: false
+  xy: 169, 27
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: true
+  xy: 211, 36
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+zhayan
+  rotate: false
+  xy: 124, 4
+  size: 33, 20
+  orig: 33, 20
+  offset: 0, 0
+  index: -1
+zui
+  rotate: true
+  xy: 225, 37
+  size: 13, 7
+  orig: 13, 7
+  offset: 0, 0
+  index: -1
+zuo
+  rotate: false
+  xy: 174, 27
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: true
+  xy: 175, 5
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,160 @@
+
+B07_zombie2.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10pr
+  rotate: true
+  xy: 203, 44
+  size: 82, 77
+  orig: 84, 79
+  offset: 1, 1
+  index: -1
+1chin
+  rotate: true
+  xy: 275, 5
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: true
+  xy: 82, 38
+  size: 88, 49
+  orig: 89, 52
+  offset: 1, 0
+  index: -1
+1head2
+  rotate: true
+  xy: 133, 39
+  size: 87, 68
+  orig: 92, 72
+  offset: 5, 0
+  index: -1
+1leg1
+  rotate: true
+  xy: 126, 4
+  size: 32, 36
+  orig: 33, 38
+  offset: 1, 2
+  index: -1
+1leg4
+  rotate: true
+  xy: 41, 3
+  size: 20, 35
+  orig: 20, 35
+  offset: 0, 0
+  index: -1
+1leg7
+  rotate: false
+  xy: 202, 8
+  size: 27, 29
+  orig: 28, 29
+  offset: 0, 0
+  index: -1
+1leg8
+  rotate: true
+  xy: 317, 17
+  size: 25, 41
+  orig: 25, 45
+  offset: 0, 0
+  index: -1
+4arm1
+  rotate: false
+  xy: 302, 6
+  size: 13, 36
+  orig: 13, 36
+  offset: 0, 0
+  index: -1
+4arm2
+  rotate: false
+  xy: 102, 2
+  size: 22, 22
+  orig: 22, 28
+  offset: 0, 6
+  index: -1
+4hand1
+  rotate: true
+  xy: 328, 45
+  size: 25, 23
+  orig: 25, 24
+  offset: 0, 1
+  index: -1
+5hand2
+  rotate: false
+  xy: 78, 4
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+A5pr1
+  rotate: true
+  xy: 2, 25
+  size: 101, 78
+  orig: 101, 78
+  offset: 0, 0
+  index: -1
+arm4
+  rotate: true
+  xy: 353, 51
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+arm5
+  rotate: true
+  xy: 82, 26
+  size: 10, 30
+  orig: 10, 30
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 164, 8
+  size: 36, 29
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+kua
+  rotate: false
+  xy: 231, 5
+  size: 42, 37
+  orig: 47, 58
+  offset: 5, 0
+  index: -1
+maozi
+  rotate: false
+  xy: 282, 44
+  size: 44, 26
+  orig: 44, 26
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 282, 72
+  size: 54, 53
+  orig: 54, 53
+  offset: 0, 0
+  index: -1
+tou2
+  rotate: true
+  xy: 360, 30
+  size: 19, 18
+  orig: 19, 19
+  offset: 0, 1
+  index: -1
+youjiao
+  rotate: false
+  xy: 2, 3
+  size: 37, 20
+  orig: 37, 20
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 337, 76
+  size: 50, 24
+  orig: 50, 25
+  offset: 0, 1
+  index: -1

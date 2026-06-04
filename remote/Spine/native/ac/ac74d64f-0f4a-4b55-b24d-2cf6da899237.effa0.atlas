@@ -1,0 +1,69 @@
+
+30_plant.png
+size: 248,106
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10
+  rotate: true
+  xy: 2, 3
+  size: 101, 106
+  orig: 101, 106
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 110, 3
+  size: 101, 103
+  orig: 101, 103
+  offset: 0, 0
+  index: -1
+eye
+  rotate: true
+  xy: 215, 44
+  size: 26, 13
+  orig: 26, 13
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 215, 16
+  size: 26, 13
+  orig: 26, 13
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 230, 44
+  size: 26, 11
+  orig: 26, 11
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: true
+  xy: 230, 16
+  size: 26, 9
+  orig: 26, 9
+  offset: 0, 0
+  index: -1
+leaf1
+  rotate: false
+  xy: 215, 72
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: false
+  xy: 234, 8
+  size: 11, 6
+  orig: 11, 6
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: false
+  xy: 215, 2
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1

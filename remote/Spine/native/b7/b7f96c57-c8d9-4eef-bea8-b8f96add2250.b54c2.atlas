@@ -1,0 +1,41 @@
+
+16_plant.png
+size: 70,213
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 32
+  size: 65, 72
+  orig: 65, 72
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 2, 14
+  size: 33, 16
+  orig: 34, 16
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 2, 2
+  size: 31, 10
+  orig: 32, 10
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 106
+  size: 105, 66
+  orig: 105, 66
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 37, 19
+  size: 17, 11
+  orig: 17, 11
+  offset: 0, 0
+  index: -1

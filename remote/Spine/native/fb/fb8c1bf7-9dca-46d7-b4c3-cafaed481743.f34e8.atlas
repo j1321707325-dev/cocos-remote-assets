@@ -1,0 +1,76 @@
+
+18_plant.png
+size: 157,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1ear1
+  rotate: false
+  xy: 51, 4
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+1ear2
+  rotate: false
+  xy: 89, 5
+  size: 34, 30
+  orig: 34, 30
+  offset: 0, 0
+  index: -1
+1hat1
+  rotate: false
+  xy: 2, 8
+  size: 47, 39
+  orig: 47, 39
+  offset: 0, 0
+  index: -1
+1yun
+  rotate: true
+  xy: 100, 37
+  size: 101, 51
+  orig: 101, 51
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 2, 49
+  size: 89, 96
+  orig: 89, 96
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 89, 43
+  size: 3, 4
+  orig: 3, 4
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 89, 38
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 125, 2
+  size: 29, 13
+  orig: 29, 13
+  offset: 0, 0
+  index: -1
+eyebrow
+  rotate: false
+  xy: 51, 32
+  size: 36, 15
+  orig: 36, 15
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 125, 17
+  size: 30, 18
+  orig: 30, 18
+  offset: 0, 0
+  index: -1

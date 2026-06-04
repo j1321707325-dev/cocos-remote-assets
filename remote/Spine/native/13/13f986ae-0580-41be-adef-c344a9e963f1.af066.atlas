@@ -1,0 +1,153 @@
+
+A03_boss.png
+size: 512,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 355, 6
+  size: 21, 26
+  orig: 21, 27
+  offset: 0, 1
+  index: -1
+arm2
+  rotate: false
+  xy: 392, 13
+  size: 15, 23
+  orig: 15, 23
+  offset: 0, 0
+  index: -1
+arm3
+  rotate: false
+  xy: 355, 34
+  size: 16, 28
+  orig: 16, 28
+  offset: 0, 0
+  index: -1
+arm4
+  rotate: false
+  xy: 373, 38
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+arm5
+  rotate: false
+  xy: 378, 12
+  size: 12, 24
+  orig: 12, 24
+  offset: 0, 0
+  index: -1
+body1
+  rotate: true
+  xy: 2, 2
+  size: 60, 66
+  orig: 60, 66
+  offset: 0, 0
+  index: -1
+foot1
+  rotate: false
+  xy: 183, 2
+  size: 36, 16
+  orig: 36, 16
+  offset: 0, 0
+  index: -1
+foot2
+  rotate: false
+  xy: 289, 3
+  size: 30, 19
+  orig: 30, 19
+  offset: 0, 0
+  index: -1
+hair1
+  rotate: false
+  xy: 70, 2
+  size: 65, 60
+  orig: 65, 60
+  offset: 0, 0
+  index: -1
+hair2
+  rotate: false
+  xy: 296, 26
+  size: 25, 36
+  orig: 25, 36
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: false
+  xy: 247, 2
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+hand2
+  rotate: false
+  xy: 271, 2
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+hand3
+  rotate: false
+  xy: 394, 43
+  size: 16, 19
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+hand4
+  rotate: false
+  xy: 221, 2
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+head1
+  rotate: true
+  xy: 137, 8
+  size: 54, 44
+  orig: 54, 44
+  offset: 0, 0
+  index: -1
+kulou
+  rotate: false
+  xy: 323, 31
+  size: 30, 31
+  orig: 30, 31
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: false
+  xy: 279, 24
+  size: 15, 38
+  orig: 15, 38
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: false
+  xy: 183, 20
+  size: 34, 42
+  orig: 34, 42
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: false
+  xy: 219, 22
+  size: 19, 40
+  orig: 19, 40
+  offset: 0, 0
+  index: -1
+leg4
+  rotate: true
+  xy: 240, 24
+  size: 38, 37
+  orig: 38, 37
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 321, 2
+  size: 32, 22
+  orig: 32, 22
+  offset: 0, 0
+  index: -1

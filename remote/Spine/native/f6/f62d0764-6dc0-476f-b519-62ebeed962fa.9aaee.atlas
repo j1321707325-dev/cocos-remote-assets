@@ -1,0 +1,83 @@
+
+53_plant_hybrid.png
+size: 193,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2eye1
+  rotate: false
+  xy: 104, 66
+  size: 61, 23
+  orig: 61, 23
+  offset: 0, 0
+  index: -1
+2hair1
+  rotate: true
+  xy: 2, 71
+  size: 183, 65
+  orig: 183, 65
+  offset: 0, 0
+  index: -1
+2mouth1
+  rotate: true
+  xy: 104, 24
+  size: 40, 11
+  orig: 40, 11
+  offset: 0, 0
+  index: -1
+di
+  rotate: true
+  xy: 69, 91
+  size: 163, 116
+  orig: 163, 121
+  offset: 0, 5
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 100, 67
+  orig: 100, 67
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: false
+  xy: 167, 62
+  size: 24, 27
+  orig: 28, 28
+  offset: 4, 0
+  index: -1
+leg2
+  rotate: false
+  xy: 143, 36
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+leg3
+  rotate: false
+  xy: 117, 12
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+leg4
+  rotate: true
+  xy: 69, 71
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+leg5
+  rotate: false
+  xy: 117, 39
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+leg6
+  rotate: true
+  xy: 141, 15
+  size: 19, 29
+  orig: 19, 29
+  offset: 0, 0
+  index: -1

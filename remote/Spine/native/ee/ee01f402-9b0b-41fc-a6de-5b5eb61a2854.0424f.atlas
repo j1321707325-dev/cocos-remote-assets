@@ -1,0 +1,83 @@
+
+03_plant.png
+size: 203,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eye1
+  rotate: false
+  xy: 140, 7
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 63, 2
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 118, 5
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+eye4
+  rotate: false
+  xy: 79, 2
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+head1
+  rotate: true
+  xy: 63, 17
+  size: 59, 53
+  orig: 59, 53
+  offset: 0, 0
+  index: -1
+head2
+  rotate: true
+  xy: 2, 7
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+leaf2
+  rotate: true
+  xy: 168, 31
+  size: 45, 32
+  orig: 45, 32
+  offset: 0, 0
+  index: -1
+leaf4
+  rotate: false
+  xy: 172, 3
+  size: 29, 26
+  orig: 29, 26
+  offset: 0, 0
+  index: -1
+leaf5
+  rotate: true
+  xy: 118, 27
+  size: 49, 48
+  orig: 49, 48
+  offset: 0, 0
+  index: -1
+mouth1
+  rotate: true
+  xy: 94, 4
+  size: 11, 7
+  orig: 11, 7
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: true
+  xy: 156, 7
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+25_Ginders.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1
+  rotate: false
+  xy: 570, 635
+  size: 364, 289
+  orig: 365, 292
+  offset: 0, 1
+  index: -1
+body2
+  rotate: false
+  xy: 2, 592
+  size: 364, 293
+  orig: 365, 295
+  offset: 0, 0
+  index: -1
+body3
+  rotate: false
+  xy: 368, 340
+  size: 359, 293
+  orig: 363, 293
+  offset: 3, 0
+  index: -1
+body4
+  rotate: false
+  xy: 2, 297
+  size: 363, 293
+  orig: 364, 293
+  offset: 1, 0
+  index: -1
+body5
+  rotate: false
+  xy: 367, 45
+  size: 317, 293
+  orig: 322, 293
+  offset: 1, 0
+  index: -1
+body6
+  rotate: false
+  xy: 686, 39
+  size: 315, 293
+  orig: 317, 293
+  offset: 1, 0
+  index: -1
+body7
+  rotate: false
+  xy: 2, 2
+  size: 317, 293
+  orig: 319, 293
+  offset: 1, 0
+  index: -1
+body8
+  rotate: true
+  xy: 729, 334
+  size: 299, 293
+  orig: 301, 293
+  offset: 1, 0
+  index: -1
+di1
+  rotate: false
+  xy: 375, 864
+  size: 95, 60
+  orig: 96, 60
+  offset: 0, 0
+  index: -1
+di2
+  rotate: false
+  xy: 111, 895
+  size: 100, 29
+  orig: 100, 29
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 213, 887
+  size: 79, 37
+  orig: 82, 38
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 294, 887
+  size: 79, 37
+  orig: 82, 38
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 472, 835
+  size: 89, 96
+  orig: 91, 97
+  offset: 1, 1
+  index: -1
+hui1
+  rotate: true
+  xy: 2, 913
+  size: 11, 107
+  orig: 11, 107
+  offset: 0, 0
+  index: -1

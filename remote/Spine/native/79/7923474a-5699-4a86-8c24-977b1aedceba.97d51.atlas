@@ -1,0 +1,48 @@
+
+05_plant.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu1
+  rotate: false
+  xy: 2, 28
+  size: 13, 12
+  orig: 17, 19
+  offset: 2, 3
+  index: -1
+tu2
+  rotate: true
+  xy: 16, 15
+  size: 10, 12
+  orig: 17, 18
+  offset: 3, 3
+  index: -1
+tu3
+  rotate: false
+  xy: 31, 32
+  size: 9, 8
+  orig: 17, 14
+  offset: 4, 3
+  index: -1
+tu4
+  rotate: true
+  xy: 17, 27
+  size: 13, 12
+  orig: 17, 16
+  offset: 2, 2
+  index: -1
+tu5
+  rotate: true
+  xy: 2, 13
+  size: 13, 12
+  orig: 17, 16
+  offset: 2, 2
+  index: -1
+tu6
+  rotate: true
+  xy: 30, 13
+  size: 12, 10
+  orig: 17, 16
+  offset: 2, 3
+  index: -1

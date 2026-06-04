@@ -1,0 +1,48 @@
+
+47_plant.png
+size: 283,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 5
+  size: 159, 65
+  orig: 159, 65
+  offset: 0, 0
+  index: -1
+c1
+  rotate: false
+  xy: 163, 2
+  size: 60, 68
+  orig: 60, 68
+  offset: 0, 0
+  index: -1
+c2
+  rotate: false
+  xy: 163, 2
+  size: 60, 68
+  orig: 60, 68
+  offset: 0, 0
+  index: -1
+c3
+  rotate: true
+  xy: 225, 20
+  size: 50, 56
+  orig: 50, 56
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: false
+  xy: 240, 3
+  size: 11, 15
+  orig: 13, 17
+  offset: 1, 1
+  index: -1
+eye2
+  rotate: false
+  xy: 225, 2
+  size: 13, 16
+  orig: 15, 18
+  offset: 1, 1
+  index: -1

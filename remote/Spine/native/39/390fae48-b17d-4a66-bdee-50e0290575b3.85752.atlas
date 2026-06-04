@@ -1,0 +1,181 @@
+
+20_plant.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6hand1
+  rotate: false
+  xy: 951, 80
+  size: 42, 46
+  orig: 44, 48
+  offset: 1, 1
+  index: -1
+6hand2
+  rotate: false
+  xy: 940, 12
+  size: 55, 55
+  orig: 57, 58
+  offset: 1, 1
+  index: -1
+6hand3
+  rotate: false
+  xy: 830, 50
+  size: 63, 76
+  orig: 65, 78
+  offset: 1, 1
+  index: -1
+6hand4
+  rotate: true
+  xy: 721, 32
+  size: 94, 61
+  orig: 96, 65
+  offset: 1, 2
+  index: -1
+6hand5
+  rotate: true
+  xy: 377, 2
+  size: 24, 31
+  orig: 26, 33
+  offset: 1, 1
+  index: -1
+6hand6
+  rotate: false
+  xy: 895, 69
+  size: 54, 57
+  orig: 58, 59
+  offset: 1, 1
+  index: -1
+6hand7
+  rotate: false
+  xy: 629, 32
+  size: 90, 94
+  orig: 92, 96
+  offset: 1, 1
+  index: -1
+6hand8
+  rotate: false
+  xy: 284, 22
+  size: 91, 104
+  orig: 93, 107
+  offset: 1, 1
+  index: -1
+6hand9
+  rotate: false
+  xy: 377, 28
+  size: 91, 98
+  orig: 93, 100
+  offset: 1, 1
+  index: -1
+bo1
+  rotate: false
+  xy: 410, 3
+  size: 136, 23
+  orig: 138, 26
+  offset: 1, 1
+  index: -1
+bo2
+  rotate: false
+  xy: 625, 7
+  size: 138, 21
+  orig: 140, 23
+  offset: 1, 1
+  index: -1
+bo3
+  rotate: false
+  xy: 765, 9
+  size: 135, 21
+  orig: 137, 23
+  offset: 1, 1
+  index: -1
+body1
+  rotate: false
+  xy: 143, 18
+  size: 139, 108
+  orig: 142, 113
+  offset: 1, 4
+  index: -1
+body2
+  rotate: false
+  xy: 2, 12
+  size: 139, 114
+  orig: 141, 116
+  offset: 1, 1
+  index: -1
+body3
+  rotate: true
+  xy: 517, 30
+  size: 96, 68
+  orig: 98, 70
+  offset: 1, 1
+  index: -1
+eye1
+  rotate: true
+  xy: 784, 40
+  size: 86, 44
+  orig: 91, 49
+  offset: 2, 2
+  index: -1
+eye2
+  rotate: true
+  xy: 470, 28
+  size: 98, 45
+  orig: 104, 50
+  offset: 3, 2
+  index: -1
+eye3
+  rotate: true
+  xy: 587, 30
+  size: 96, 40
+  orig: 102, 45
+  offset: 3, 2
+  index: -1
+hand1
+  rotate: true
+  xy: 997, 86
+  size: 40, 21
+  orig: 42, 23
+  offset: 1, 1
+  index: -1
+hand2
+  rotate: true
+  xy: 284, 4
+  size: 16, 20
+  orig: 18, 22
+  offset: 1, 1
+  index: -1
+hand3
+  rotate: true
+  xy: 604, 6
+  size: 22, 19
+  orig: 24, 21
+  offset: 1, 1
+  index: -1
+hand4
+  rotate: false
+  xy: 895, 37
+  size: 43, 30
+  orig: 45, 32
+  offset: 1, 1
+  index: -1
+hand5
+  rotate: true
+  xy: 997, 45
+  size: 39, 21
+  orig: 41, 23
+  offset: 1, 1
+  index: -1
+hand6
+  rotate: false
+  xy: 582, 5
+  size: 20, 23
+  orig: 22, 25
+  offset: 1, 1
+  index: -1
+hand7
+  rotate: true
+  xy: 548, 5
+  size: 23, 32
+  orig: 25, 34
+  offset: 1, 1
+  index: -1

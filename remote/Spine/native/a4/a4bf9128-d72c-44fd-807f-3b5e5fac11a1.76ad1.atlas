@@ -1,0 +1,97 @@
+
+28FX_pr6.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6light
+  rotate: false
+  xy: 2, 2
+  size: 128, 111
+  orig: 133, 115
+  offset: 2, 2
+  index: -1
+6light1
+  rotate: false
+  xy: 141, 94
+  size: 6, 6
+  orig: 9, 9
+  offset: 2, 2
+  index: -1
+6light2
+  rotate: false
+  xy: 141, 94
+  size: 6, 6
+  orig: 7, 7
+  offset: 1, 1
+  index: -1
+6light22
+  rotate: false
+  xy: 2, 115
+  size: 151, 127
+  orig: 153, 129
+  offset: 1, 1
+  index: -1
+6light3
+  rotate: false
+  xy: 132, 102
+  size: 11, 11
+  orig: 14, 14
+  offset: 2, 2
+  index: -1
+6light4
+  rotate: false
+  xy: 132, 102
+  size: 11, 11
+  orig: 14, 14
+  offset: 2, 2
+  index: -1
+6light5
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+6light10
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+6light11
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+6light6
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+6light7
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+6light8
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1
+6light9
+  rotate: false
+  xy: 132, 93
+  size: 7, 7
+  orig: 9, 9
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,41 @@
+
+01FX.png
+size: 128,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1FX1
+  rotate: true
+  xy: 2, 6
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+1FX2
+  rotate: false
+  xy: 56, 2
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+1FX3
+  rotate: false
+  xy: 38, 12
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+1FX4
+  rotate: false
+  xy: 38, 12
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+1FX5
+  rotate: false
+  xy: 56, 16
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1

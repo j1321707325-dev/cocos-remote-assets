@@ -1,0 +1,153 @@
+
+B12_zombie2.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10pr
+  rotate: true
+  xy: 87, 30
+  size: 96, 90
+  orig: 98, 92
+  offset: 1, 1
+  index: -1
+1arm1
+  rotate: false
+  xy: 129, 3
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: false
+  xy: 183, 21
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+1arm3
+  rotate: false
+  xy: 109, 2
+  size: 18, 13
+  orig: 18, 14
+  offset: 0, 1
+  index: -1
+1arm4
+  rotate: false
+  xy: 169, 20
+  size: 12, 8
+  orig: 12, 11
+  offset: 0, 3
+  index: -1
+1body
+  rotate: false
+  xy: 233, 33
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+1body2
+  rotate: true
+  xy: 233, 79
+  size: 47, 43
+  orig: 47, 43
+  offset: 0, 0
+  index: -1
+1foot1
+  rotate: false
+  xy: 140, 19
+  size: 14, 9
+  orig: 14, 11
+  offset: 0, 0
+  index: -1
+1foot2
+  rotate: true
+  xy: 191, 9
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+1hair
+  rotate: false
+  xy: 2, 5
+  size: 11, 4
+  orig: 11, 4
+  offset: 0, 0
+  index: -1
+1hair1
+  rotate: false
+  xy: 109, 17
+  size: 29, 11
+  orig: 29, 12
+  offset: 0, 1
+  index: -1
+1hair2
+  rotate: false
+  xy: 205, 2
+  size: 34, 29
+  orig: 34, 29
+  offset: 0, 0
+  index: -1
+1hand1
+  rotate: true
+  xy: 179, 7
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+1hand2
+  rotate: false
+  xy: 156, 19
+  size: 11, 9
+  orig: 11, 10
+  offset: 0, 1
+  index: -1
+1head
+  rotate: true
+  xy: 179, 65
+  size: 61, 52
+  orig: 61, 52
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: true
+  xy: 87, 6
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+1leg2
+  rotate: false
+  xy: 167, 5
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+1leg3
+  rotate: false
+  xy: 148, 2
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+1leg4
+  rotate: false
+  xy: 195, 22
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+1mouth
+  rotate: false
+  xy: 179, 33
+  size: 51, 30
+  orig: 51, 30
+  offset: 0, 0
+  index: -1
+A10pr1
+  rotate: true
+  xy: 2, 11
+  size: 115, 83
+  orig: 115, 83
+  offset: 0, 0
+  index: -1

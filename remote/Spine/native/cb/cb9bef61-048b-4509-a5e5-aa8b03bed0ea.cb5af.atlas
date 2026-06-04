@@ -1,0 +1,62 @@
+
+74_plant_hybrid.png
+size: 146,106
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 3
+  size: 79, 101
+  orig: 79, 101
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 113, 63
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: false
+  xy: 130, 46
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+eye3
+  rotate: true
+  xy: 130, 91
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+eye4
+  rotate: true
+  xy: 113, 44
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 83, 2
+  size: 56, 39
+  orig: 56, 39
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 113, 84
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+put
+  rotate: true
+  xy: 83, 43
+  size: 61, 28
+  orig: 61, 28
+  offset: 0, 0
+  index: -1

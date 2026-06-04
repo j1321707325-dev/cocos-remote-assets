@@ -1,0 +1,90 @@
+
+33FX.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tukua10
+  rotate: false
+  xy: 164, 34
+  size: 27, 27
+  orig: 27, 30
+  offset: 0, 2
+  index: -1
+tukua11
+  rotate: false
+  xy: 184, 98
+  size: 25, 28
+  orig: 25, 28
+  offset: 0, 0
+  index: -1
+tukua12
+  rotate: false
+  xy: 164, 7
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+tukua13
+  rotate: false
+  xy: 120, 91
+  size: 30, 35
+  orig: 39, 35
+  offset: 0, 0
+  index: -1
+tukua17
+  rotate: false
+  xy: 164, 63
+  size: 30, 30
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+tukua2
+  rotate: true
+  xy: 2, 2
+  size: 60, 57
+  orig: 61, 59
+  offset: 0, 2
+  index: -1
+tukua21
+  rotate: true
+  xy: 152, 95
+  size: 31, 30
+  orig: 39, 32
+  offset: 0, 2
+  index: -1
+tukua3
+  rotate: false
+  xy: 116, 24
+  size: 46, 46
+  orig: 71, 46
+  offset: 10, 0
+  index: -1
+tukua4
+  rotate: true
+  xy: 2, 64
+  size: 62, 61
+  orig: 62, 65
+  offset: 0, 1
+  index: -1
+tukua5
+  rotate: false
+  xy: 61, 8
+  size: 53, 54
+  orig: 60, 58
+  offset: 5, 2
+  index: -1
+tukua9
+  rotate: false
+  xy: 61, 8
+  size: 53, 54
+  orig: 53, 54
+  offset: 0, 0
+  index: -1
+tukua8
+  rotate: true
+  xy: 65, 72
+  size: 54, 53
+  orig: 57, 53
+  offset: 0, 0
+  index: -1

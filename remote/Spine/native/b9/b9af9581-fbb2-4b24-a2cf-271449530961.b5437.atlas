@@ -1,0 +1,294 @@
+
+zombieNew.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1arm1
+  rotate: false
+  xy: 1894, 1433
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: true
+  xy: 1874, 1412
+  size: 16, 34
+  orig: 16, 34
+  offset: 0, 0
+  index: -1
+1arm3
+  rotate: true
+  xy: 1947, 1412
+  size: 19, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+1arm4
+  rotate: false
+  xy: 1986, 1437
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+1arm5
+  rotate: false
+  xy: 1973, 1511
+  size: 13, 24
+  orig: 13, 24
+  offset: 0, 0
+  index: -1
+1arm6
+  rotate: false
+  xy: 1669, 1412
+  size: 8, 27
+  orig: 8, 27
+  offset: 0, 0
+  index: -1
+1arm7
+  rotate: false
+  xy: 1921, 1433
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+1body
+  rotate: true
+  xy: 1744, 1414
+  size: 54, 63
+  orig: 54, 64
+  offset: 0, 1
+  index: -1
+1chin
+  rotate: true
+  xy: 1929, 1502
+  size: 33, 22
+  orig: 33, 22
+  offset: 0, 0
+  index: -1
+1foot1
+  rotate: true
+  xy: 1856, 1492
+  size: 43, 23
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+1foot2
+  rotate: true
+  xy: 1953, 1503
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+1hand1
+  rotate: true
+  xy: 1959, 1475
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+1hand2
+  rotate: false
+  xy: 1599, 1411
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+1hand3
+  rotate: false
+  xy: 1551, 1411
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: true
+  xy: 1782, 1470
+  size: 65, 47
+  orig: 65, 47
+  offset: 0, 0
+  index: -1
+1head2
+  rotate: true
+  xy: 1716, 1470
+  size: 65, 64
+  orig: 65, 64
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: false
+  xy: 1904, 1470
+  size: 26, 21
+  orig: 26, 21
+  offset: 0, 0
+  index: -1
+1leg2
+  rotate: false
+  xy: 1994, 1412
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+1leg3
+  rotate: true
+  xy: 1577, 1411
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+1leg4
+  rotate: false
+  xy: 1905, 1501
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+1leg5
+  rotate: false
+  xy: 1644, 1411
+  size: 7, 28
+  orig: 7, 28
+  offset: 0, 0
+  index: -1
+1leg6
+  rotate: true
+  xy: 1619, 1411
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+1leg7
+  rotate: true
+  xy: 1973, 1449
+  size: 24, 13
+  orig: 24, 13
+  offset: 0, 0
+  index: -1
+1leg8
+  rotate: false
+  xy: 1881, 1493
+  size: 22, 42
+  orig: 22, 42
+  offset: 0, 0
+  index: -1
+1tie
+  rotate: false
+  xy: 1874, 1430
+  size: 18, 38
+  orig: 18, 38
+  offset: 0, 0
+  index: -1
+2arm2
+  rotate: true
+  xy: 1831, 1470
+  size: 17, 31
+  orig: 17, 31
+  offset: 0, 0
+  index: -1
+2arm5
+  rotate: false
+  xy: 1653, 1412
+  size: 14, 27
+  orig: 14, 27
+  offset: 0, 0
+  index: -1
+2body
+  rotate: true
+  xy: 1809, 1417
+  size: 51, 63
+  orig: 51, 64
+  offset: 0, 1
+  index: -1
+2foot1
+  rotate: true
+  xy: 1831, 1489
+  size: 46, 23
+  orig: 46, 23
+  offset: 0, 0
+  index: -1
+2hand2
+  rotate: false
+  xy: 1974, 1412
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+2leg4
+  rotate: false
+  xy: 1948, 1437
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+2leg6
+  rotate: true
+  xy: 1932, 1470
+  size: 30, 25
+  orig: 30, 25
+  offset: 0, 0
+  index: -1
+2leg8
+  rotate: true
+  xy: 1864, 1470
+  size: 20, 38
+  orig: 22, 38
+  offset: 0, 0
+  index: -1
+2tie
+  rotate: true
+  xy: 1910, 1412
+  size: 19, 35
+  orig: 19, 35
+  offset: 0, 0
+  index: -1
+bo1
+  rotate: true
+  xy: 1687, 1462
+  size: 73, 13
+  orig: 73, 14
+  offset: 0, 0
+  index: -1
+bo2
+  rotate: true
+  xy: 1674, 1461
+  size: 74, 11
+  orig: 75, 12
+  offset: 0, 1
+  index: -1
+bo3
+  rotate: true
+  xy: 1702, 1462
+  size: 73, 12
+  orig: 73, 12
+  offset: 0, 0
+  index: -1
+duck
+  rotate: true
+  xy: 1551, 1437
+  size: 98, 60
+  orig: 98, 60
+  offset: 0, 0
+  index: -1
+duck1
+  rotate: true
+  xy: 1613, 1441
+  size: 94, 59
+  orig: 94, 60
+  offset: 0, 1
+  index: -1
+pr4
+  rotate: true
+  xy: 1973, 1435
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 1679, 1411
+  size: 63, 48
+  orig: 68, 59
+  offset: 2, 7
+  index: -1
+

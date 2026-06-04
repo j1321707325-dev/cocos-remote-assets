@@ -1,0 +1,20 @@
+
+51_plant_hybrid.png
+size: 204,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box1
+  rotate: true
+  xy: 118, 9
+  size: 89, 84
+  orig: 96, 115
+  offset: 6, 1
+  index: -1
+box2
+  rotate: true
+  xy: 2, 2
+  size: 96, 114
+  orig: 96, 115
+  offset: 0, 0
+  index: -1

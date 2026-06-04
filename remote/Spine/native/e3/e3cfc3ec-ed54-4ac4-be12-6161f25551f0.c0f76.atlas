@@ -1,0 +1,41 @@
+
+21_plant_hybrid.png
+size: 148,106
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 3
+  size: 79, 101
+  orig: 79, 101
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 83, 10
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 104, 12
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 83, 34
+  size: 70, 63
+  orig: 70, 63
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 83, 2
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1

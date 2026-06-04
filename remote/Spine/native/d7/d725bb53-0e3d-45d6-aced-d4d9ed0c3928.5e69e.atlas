@@ -1,0 +1,244 @@
+
+41_plant_hybrid.png
+size: 535,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1body1
+  rotate: true
+  xy: 2, 6
+  size: 86, 119
+  orig: 86, 119
+  offset: 0, 0
+  index: -1
+1clothes1
+  rotate: false
+  xy: 123, 15
+  size: 63, 77
+  orig: 63, 77
+  offset: 0, 0
+  index: -1
+1clothes2
+  rotate: false
+  xy: 188, 30
+  size: 48, 62
+  orig: 48, 62
+  offset: 0, 0
+  index: -1
+1er1
+  rotate: true
+  xy: 160, 5
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1
+1er2
+  rotate: true
+  xy: 188, 16
+  size: 12, 5
+  orig: 12, 5
+  offset: 0, 0
+  index: -1
+1gun1
+  rotate: true
+  xy: 347, 45
+  size: 47, 32
+  orig: 47, 32
+  offset: 0, 0
+  index: -1
+1gun2
+  rotate: true
+  xy: 280, 42
+  size: 50, 21
+  orig: 50, 21
+  offset: 0, 0
+  index: -1
+1hair1
+  rotate: true
+  xy: 397, 4
+  size: 39, 35
+  orig: 39, 35
+  offset: 0, 0
+  index: -1
+1hair2
+  rotate: true
+  xy: 465, 22
+  size: 33, 29
+  orig: 33, 29
+  offset: 0, 0
+  index: -1
+1hair3
+  rotate: false
+  xy: 434, 11
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+1hair4
+  rotate: false
+  xy: 472, 60
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+1hair5
+  rotate: true
+  xy: 368, 3
+  size: 40, 27
+  orig: 40, 27
+  offset: 0, 0
+  index: -1
+1hair6
+  rotate: true
+  xy: 442, 57
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+1hair7
+  rotate: true
+  xy: 218, 3
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+1hair8
+  rotate: true
+  xy: 413, 50
+  size: 42, 27
+  orig: 42, 27
+  offset: 0, 0
+  index: -1
+1hair9
+  rotate: true
+  xy: 292, 2
+  size: 38, 29
+  orig: 38, 29
+  offset: 0, 0
+  index: -1
+1sheng
+  rotate: true
+  xy: 465, 5
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+2gun1
+  rotate: false
+  xy: 381, 45
+  size: 30, 47
+  orig: 30, 47
+  offset: 0, 0
+  index: -1
+2gun2
+  rotate: false
+  xy: 323, 2
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+2sheng
+  rotate: false
+  xy: 502, 4
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+gunziyidong
+  rotate: false
+  xy: 328, 43
+  size: 17, 49
+  orig: 17, 49
+  offset: 0, 0
+  index: -1
+gunziyidong2
+  rotate: false
+  xy: 303, 43
+  size: 23, 49
+  orig: 25, 49
+  offset: 1, 0
+  index: -1
+meimao
+  rotate: true
+  xy: 151, 5
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1
+mejimao2
+  rotate: false
+  xy: 139, 3
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+sheng
+  rotate: true
+  xy: 181, 8
+  size: 5, 35
+  orig: 5, 35
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 238, 35
+  size: 40, 57
+  orig: 40, 57
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 506, 62
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+shoubi
+  rotate: false
+  xy: 253, 2
+  size: 37, 31
+  orig: 37, 31
+  offset: 0, 0
+  index: -1
+you
+  rotate: false
+  xy: 2, 2
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+zuo
+  rotate: false
+  xy: 2, 2
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: false
+  xy: 123, 2
+  size: 14, 11
+  orig: 14, 11
+  offset: 0, 0
+  index: -1
+zhayan
+  rotate: true
+  xy: 496, 26
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 167, 7
+  size: 12, 6
+  orig: 12, 6
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: false
+  xy: 481, 6
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+54_plant.png
+size: 190,262
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 2, 121
+  size: 139, 186
+  orig: 141, 188
+  offset: 1, 1
+  index: -1
+eye
+  rotate: false
+  xy: 104, 2
+  size: 84, 47
+  orig: 86, 49
+  offset: 1, 1
+  index: -1
+huo
+  rotate: false
+  xy: 2, 35
+  size: 100, 84
+  orig: 102, 86
+  offset: 1, 1
+  index: -1
+yyy
+  rotate: true
+  xy: 104, 51
+  size: 68, 70
+  orig: 70, 72
+  offset: 1, 1
+  index: -1

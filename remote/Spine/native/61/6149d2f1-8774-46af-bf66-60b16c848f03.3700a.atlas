@@ -1,0 +1,70 @@
+
+zombieNew.png
+size: 512,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lunhuai
+  rotate: false
+  xy: 1383, 836
+  size: 45, 46
+  orig: 45, 46
+  offset: 0, 0
+  index: -1
+polingjian1
+  rotate: true
+  xy: 1614, 846
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+polingjian2
+  rotate: false
+  xy: 1249, 842
+  size: 72, 40
+  orig: 72, 40
+  offset: 0, 0
+  index: -1
+polingjian3
+  rotate: false
+  xy: 1573, 848
+  size: 39, 34
+  orig: 41, 34
+  offset: 1, 0
+  index: -1
+polingjian4
+  rotate: false
+  xy: 1530, 847
+  size: 41, 35
+  orig: 41, 35
+  offset: 0, 0
+  index: -1
+polingjian5
+  rotate: false
+  xy: 1653, 851
+  size: 30, 31
+  orig: 30, 31
+  offset: 0, 0
+  index: -1
+yanwu0
+  rotate: false
+  xy: 1323, 835
+  size: 58, 47
+  orig: 58, 47
+  offset: 0, 0
+  index: -1
+yanwu1
+  rotate: false
+  xy: 1430, 843
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+yanwu2
+  rotate: false
+  xy: 1481, 842
+  size: 47, 40
+  orig: 47, 40
+  offset: 0, 0
+  index: -1
+

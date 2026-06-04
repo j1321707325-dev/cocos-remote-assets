@@ -1,0 +1,286 @@
+
+10_zombie_hybrid.png
+size: 298,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1arm1
+  rotate: true
+  xy: 265, 7
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+1arm2
+  rotate: false
+  xy: 252, 33
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+1bidy2
+  rotate: true
+  xy: 188, 147
+  size: 49, 30
+  orig: 49, 30
+  offset: 0, 0
+  index: -1
+1body1
+  rotate: false
+  xy: 120, 150
+  size: 66, 46
+  orig: 67, 46
+  offset: 0, 0
+  index: -1
+1eye1
+  rotate: false
+  xy: 2, 2
+  size: 90, 41
+  orig: 90, 41
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 2, 174
+  size: 116, 91
+  orig: 116, 91
+  offset: 0, 0
+  index: -1
+1leg1
+  rotate: false
+  xy: 159, 109
+  size: 26, 39
+  orig: 26, 39
+  offset: 0, 0
+  index: -1
+1leg2
+  rotate: true
+  xy: 188, 36
+  size: 24, 39
+  orig: 24, 39
+  offset: 0, 0
+  index: -1
+1mouth1
+  rotate: false
+  xy: 102, 94
+  size: 25, 13
+  orig: 25, 13
+  offset: 0, 0
+  index: -1
+1mouth2
+  rotate: true
+  xy: 102, 151
+  size: 21, 16
+  orig: 21, 16
+  offset: 0, 0
+  index: -1
+1teats
+  rotate: false
+  xy: 262, 138
+  size: 33, 29
+  orig: 33, 29
+  offset: 0, 0
+  index: -1
+2eye1
+  rotate: false
+  xy: 2, 45
+  size: 91, 43
+  orig: 91, 43
+  offset: 0, 0
+  index: -1
+2mouth1
+  rotate: true
+  xy: 281, 220
+  size: 24, 14
+  orig: 24, 14
+  offset: 0, 0
+  index: -1
+3eye1
+  rotate: false
+  xy: 120, 198
+  size: 93, 67
+  orig: 93, 67
+  offset: 0, 0
+  index: -1
+3mouth1
+  rotate: true
+  xy: 188, 62
+  size: 37, 29
+  orig: 37, 29
+  offset: 0, 0
+  index: -1
+4eye1
+  rotate: false
+  xy: 94, 2
+  size: 90, 41
+  orig: 90, 41
+  offset: 0, 0
+  index: -1
+4eye2
+  rotate: false
+  xy: 95, 45
+  size: 91, 43
+  orig: 91, 43
+  offset: 0, 0
+  index: -1
+4mouth1
+  rotate: true
+  xy: 215, 6
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+6body1
+  rotate: false
+  xy: 102, 109
+  size: 55, 39
+  orig: 57, 41
+  offset: 1, 1
+  index: -1
+6head1
+  rotate: false
+  xy: 2, 90
+  size: 98, 82
+  orig: 103, 85
+  offset: 3, 1
+  index: -1
+6mouth1
+  rotate: false
+  xy: 171, 98
+  size: 14, 9
+  orig: 14, 9
+  offset: 0, 0
+  index: -1
+6yan1
+  rotate: true
+  xy: 187, 101
+  size: 44, 31
+  orig: 44, 31
+  offset: 0, 0
+  index: -1
+6yan10
+  rotate: false
+  xy: 241, 7
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+6yan11
+  rotate: false
+  xy: 219, 76
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+6yan12
+  rotate: true
+  xy: 229, 36
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+6yan13
+  rotate: false
+  xy: 241, 80
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+6yan14
+  rotate: false
+  xy: 241, 58
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+6yan15
+  rotate: true
+  xy: 129, 91
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+6yan16
+  rotate: false
+  xy: 281, 246
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+6yan17
+  rotate: true
+  xy: 151, 93
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+6yan18
+  rotate: false
+  xy: 279, 38
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+6yan2
+  rotate: false
+  xy: 220, 169
+  size: 47, 31
+  orig: 47, 31
+  offset: 0, 0
+  index: -1
+6yan3
+  rotate: false
+  xy: 220, 136
+  size: 40, 31
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+6yan4
+  rotate: false
+  xy: 220, 102
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+6yan5
+  rotate: false
+  xy: 269, 169
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+6yan6
+  rotate: false
+  xy: 186, 5
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+6yan7
+  rotate: true
+  xy: 262, 110
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+6yan8
+  rotate: true
+  xy: 261, 83
+  size: 25, 27
+  orig: 25, 27
+  offset: 0, 0
+  index: -1
+6yan9
+  rotate: true
+  xy: 261, 58
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+Abody6
+  rotate: false
+  xy: 215, 202
+  size: 64, 63
+  orig: 66, 65
+  offset: 1, 1
+  index: -1

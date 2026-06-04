@@ -1,0 +1,76 @@
+
+44_plant_hybrid.png
+size: 157,118
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 116, 79
+  size: 37, 31
+  orig: 37, 31
+  offset: 0, 0
+  index: -1
+1head1
+  rotate: false
+  xy: 2, 34
+  size: 112, 82
+  orig: 112, 82
+  offset: 0, 0
+  index: -1
+1mouth1
+  rotate: true
+  xy: 149, 82
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 2, 2
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 37, 6
+  size: 36, 26
+  orig: 36, 26
+  offset: 0, 0
+  index: -1
+eye
+  rotate: true
+  xy: 148, 54
+  size: 23, 7
+  orig: 23, 7
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 149, 94
+  size: 22, 5
+  orig: 22, 5
+  offset: 0, 0
+  index: -1
+eye2
+  rotate: true
+  xy: 148, 30
+  size: 22, 4
+  orig: 22, 4
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: false
+  xy: 116, 3
+  size: 30, 74
+  orig: 30, 74
+  offset: 0, 0
+  index: -1
+pr
+  rotate: true
+  xy: 75, 3
+  size: 29, 24
+  orig: 29, 24
+  offset: 0, 0
+  index: -1
